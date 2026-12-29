@@ -1,0 +1,64 @@
+{
+  "size": [
+    1440,
+    1075
+  ],
+  "detector": [],
+  "bands": [
+    {
+      "side": "top",
+      "pixels": 246,
+      "color": [
+        7,
+        13,
+        13
+      ]
+    },
+    {
+      "side": "bottom",
+      "pixels": 113,
+      "color": [
+        137,
+        21,
+        28
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "box": [
+        54,
+        1004,
+        150,
+        28
+      ],
+      "text": "iPhone 17Pro",
+      "score": 0.9361768315235773,
+      "replacement": "iPhone 28Pro",
+      "color": [
+        114,
+        7,
+        25
+      ]
+    },
+    {
+      "box": [
+        1186,
+        1005,
+        200,
+        21
+      ],
+      "text": "1770×1180JPG1.8MB",
+      "score": 0.968425757744733,
+      "replacement": "2881×2291JPG2.9MB",
+      "color": [
+        114,
+        7,
+        23
+      ]
+    }
+  ],
+  "alpha_pixels": 126298,
+  "edits": 2,
+  "asset": "layer.png"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "C04H",
+  "scene": "旋转文字",
+  "difficulty": "高",
+  "case": "多方向",
+  "source_type": "合成示意",
+  "sources": [
+    "chicky_512.png"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        142,
+        416,
+        378,
+        649
+      ],
+      "relation": "Overlay",
+      "detail": "DAYLIGHT",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 3,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        789,
+        246,
+        914,
+        388
+      ],
+      "relation": "Overlay",
+      "detail": "NIGHT",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

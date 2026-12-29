@@ -1,0 +1,81 @@
+{
+  "size": [
+    1328,
+    1920
+  ],
+  "detector": [],
+  "bands": [
+    {
+      "side": "bottom",
+      "pixels": 148,
+      "color": [
+        255,
+        255,
+        255
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "box": [
+        1156,
+        1799,
+        118,
+        31
+      ],
+      "text": "XMAGE",
+      "score": 0.9731346011161804
+    },
+    {
+      "box": [
+        56,
+        1825,
+        514,
+        42
+      ],
+      "text": "HUAWEI Mate80 ProMax",
+      "score": 0.922488322854042,
+      "replacement": "HUAWEI Mate91 ProMax",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "box": [
+        988,
+        1836,
+        285,
+        27
+      ],
+      "text": "24mm F1.4 1/50sISO125",
+      "score": 0.9283414341154552,
+      "replacement": "35mm F2.5 2/61sISO236",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "box": [
+        1079,
+        1863,
+        195,
+        29
+      ],
+      "text": "2026/12/25 09:44",
+      "score": 0.9796775877475739,
+      "replacement": "3137/23/36 10:55",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "alpha_pixels": 10987,
+  "edits": 3,
+  "asset": "layer.png"
+}

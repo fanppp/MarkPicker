@@ -1,0 +1,14 @@
+{
+  "id": "H04M",
+  "scene": "实物艺术字",
+  "difficulty": "中",
+  "case": "墙绘涂鸦",
+  "source_type": "负样本人工判读",
+  "sources": [
+    "graf1.png"
+  ],
+  "note": "忽略实物与环境中的文字、图形及边框",
+  "width": 800,
+  "height": 640,
+  "regions": []
+}

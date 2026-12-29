@@ -1,0 +1,155 @@
+{
+  "id": "E06H",
+  "scene": "图形参数",
+  "difficulty": "高",
+  "case": "多仪表刻度",
+  "source_type": "合成示意",
+  "sources": [
+    "stuff.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        125,
+        575,
+        356,
+        806
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 3,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        140,
+        590,
+        341,
+        791
+      ],
+      "relation": "Overlay",
+      "detail": "刻度",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 4,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        205,
+        677,
+        277,
+        703
+      ],
+      "relation": "Overlay",
+      "detail": "F 2.8",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 5,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        425,
+        575,
+        656,
+        806
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 6,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        440,
+        590,
+        641,
+        791
+      ],
+      "relation": "Overlay",
+      "detail": "刻度",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 7,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        489,
+        677,
+        594,
+        703
+      ],
+      "relation": "Overlay",
+      "detail": "ISO 64",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 8,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        725,
+        575,
+        956,
+        806
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 9,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        740,
+        590,
+        941,
+        791
+      ],
+      "relation": "Overlay",
+      "detail": "刻度",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 10,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        795,
+        675,
+        886,
+        705
+      ],
+      "relation": "Overlay",
+      "detail": "1/500",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

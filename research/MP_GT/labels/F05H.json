@@ -1,0 +1,113 @@
+{
+  "id": "F05H",
+  "scene": "手账",
+  "difficulty": "高",
+  "case": "多贴纸跨窗",
+  "source_type": "合成示意",
+  "sources": [
+    "local0.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "排除窗口",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 2,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        75,
+        60,
+        1005,
+        780
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 3,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        45,
+        45,
+        275,
+        275
+      ],
+      "relation": "Cross",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 4,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        113,
+        223,
+        504,
+        288
+      ],
+      "relation": "Overlay",
+      "detail": "矩形",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 5,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        225,
+        221,
+        430,
+        294
+      ],
+      "relation": "Overlay",
+      "detail": "Sunday",
+      "route": "精细抠图保留笔画"
+    },
+    {
+      "id": 6,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        786,
+        558,
+        1074,
+        846
+      ],
+      "relation": "Cross",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 7,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        700,
+        684,
+        892,
+        876
+      ],
+      "relation": "Cross",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>MarkPicker 整图标注库</title><style>
+body{background:#f3f5f8;color:#14283a;font:15px system-ui;margin:3vw}h1{letter-spacing:-1px}select,input,button,a{padding:9px;border-radius:7px;border:1px solid #ccd4de;background:white;color:#183e69;cursor:pointer;text-decoration:none}nav{position:sticky;top:0;background:#f3f5f8;padding:15px 0;z-index:2}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}article{border-radius:12px;background:white;padding:15px;cursor:pointer}article img{width:100%;height:230px;object-fit:contain;background:#edf0f4}small{color:#577084}dialog{width:94vw;border:0;border-radius:12px}dialog::backdrop{background:#15273ae6}section{display:grid;grid-template-columns:2fr 1fr;gap:20px;margin-top:15px}canvas{max-width:100%;max-height:76vh}aside{overflow:auto;max-height:75vh}aside div{padding:10px;margin:6px 0;background:#f6f7f9;cursor:pointer} @media(max-width:750px){section{display:block}} </style>
+<h1>MarkPicker　水印分流与整图复刻</h1>54 个场景 × 3 档难度　·　第一阶段 GT 模拟 · 第二阶段实际运行　·　点击样本查看整图检测模拟、区域处理与逐步换图结果
+<nav><select id=g></select> <select id=dif></select> <select id=kind></select> <select id=cat></select> <select id=compType onchange="refresh()"><option value="">全部处理方式</option><option value="empty">含空蒙版</option><option value="blank">未叠加任何素材</option><option value="weak">合成区域重叠度低于 0.1</option><option value="ocr">含 OCR 重排</option><option value="review">需重点复核</option><option value="m">含前景分离</option><option value="o">仅框体复用</option><option value="n">无水印</option></select> <input id=q placeholder="搜索场景或编号"> <b id=count></b>　<a href="清单.xlsx">Excel</a> <a href="说明.txt">说明</a> <button onclick="openScores()">旧版蒙版对照</button> <a href="分流明细.csv">分流明细</a></nav><main id=grid></main>
+<style>
+dialog{width:95vw;max-width:1560px;height:90vh;padding:0;color:#192e43}dialog::backdrop{background:#162332cf}
+header{position:sticky;top:0;background:white;padding:14px;z-index:5;border-bottom:1px solid #dae2eb;display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+#process,#anno{padding:14px 22px}#process h2{margin:2px 0 8px}#process p{line-height:1.6;margin:6px 0 12px}
+#trip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#trip a{color:#172f45;font-weight:600;border:1px solid #dde4ec;display:block}
+#trip a:last-child{border-color:#15766e;color:#126c63;background:#eefaf8}
+#trip img{margin-top:8px;width:100%;height:36vh;object-fit:contain;background:#edf0f3;display:block}
+#strip{display:flex;gap:10px;overflow:auto;padding:3px 0 9px}#strip button{min-width:140px;flex:1;text-align:left;font-weight:600}#strip img{width:100%;object-fit:contain;height:13vh;display:block;margin-bottom:8px}
+button.on{background:#14476a;color:white}#strip button.on{background:#e5f5f1;color:#086a5d;border:2px solid #158478}
+#detail{padding:10px;background:#eef4fa;border-radius:8px}#anno[hidden],#process[hidden]{display:none}
+@media(max-width:700px){#trip{grid-template-columns:1fr 1fr}#trip a:last-child{grid-column:span 2}#trip img{height:20vh}#links{display:none}#process{padding:10px}}
+#material{border-top:1px solid #d9e0e7;padding-top:11px}
+#material h3,.compose{margin:5px 0 10px;color:#143e5a}
+#picks{display:flex;gap:6px;overflow:auto;padding-bottom:6px}#picks button{white-space:nowrap}
+#parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}
+#parts button{text-align:left;padding:7px;min-width:0;color:#192e43;font-weight:bold}
+#parts img,#parts canvas{display:block;width:100%;height:17vh;object-fit:contain;background-color:#edf1f6;margin:6px 0}
+#parts small{display:block;font-weight:400;line-height:1.45}
+#parts img.alpha,#zoomView{background:repeating-conic-gradient(#939da7 0% 25%,#cdd4dc 0% 50%) 0/18px 18px}
+#methodInfo{font-size:14px;line-height:1.6;color:#254862;padding:9px 12px;background:#f0f5f9}
+#zoom{height:auto;width:fit-content;max-width:90vw;padding:12px}#zoomView>*{max-width:85vw;max-height:72vh;display:block;object-fit:contain;min-width:min(55vw,650px)}
+#trip img{height:27vh}#trip a{font-size:14px}#strip img{height:10vh}
+@media(max-width:750px){#parts{grid-template-columns:1fr 1fr}#trip img{height:17vh}}
+#detect{padding:16px 22px}#detect h2{margin:0 0 8px}#detect p{margin:8px 0 12px}#detectFlow{display:grid;grid-template-columns:1fr .52fr 1fr 1.1fr;gap:14px;align-items:center}
+#detectFlow figure{margin:0;padding:10px;border-radius:10px;background:#f2f5f8;min-width:0}
+#detectFlow img,#detectFlow canvas{display:block;width:100%;height:46vh;object-fit:contain;margin-top:10px}
+#modelBox{background:#163955;color:white;text-align:center;padding:20px 6px;border-radius:10px;line-height:1.8}
+#modelBox small{color:#c4dce9}#modelBox strong{display:block;background:#ffdf99;color:#523600;border-radius:5px;margin:10px auto;font-size:13px}
+#routePane{min-width:0}#routeList{max-height:46vh;overflow:auto;margin-top:10px}
+#routeList button{width:100%;display:block;text-align:left;margin-bottom:6px;line-height:1.5}
+#routeList button:hover,#routeList button:focus{background:#e6f4fa}
+#routeList small{display:block}#routeList em{font-style:normal;color:#116857}
+#detNote{background:#edf5fc;padding:11px;border-radius:8px}
+#nextBtn{background:#116c60;color:white;font-weight:600;padding:12px 18px}
+@media(max-width:960px){#detectFlow{grid-template-columns:1fr 1fr}#modelBox{grid-column:1/-1;grid-row:1;padding:5px}#modelBox strong{display:inline;margin:5px}#routePane{grid-column:1/-1}#detectFlow img,#detectFlow canvas{height:29vh}}
+</style><script src="routed.js"></script><script src="empty.js"></script><script src="models.js"></script><script src="trace.js"></script><script src="flow.js"></script><dialog id=pop><header><button onclick="pop.close()">关闭</button> <button onclick="move(-1)">←</button> <button onclick="move(1)">→</button> <button id=tabDet onclick="detectTab()">第一阶段 · 整图检测</button><button id=tabFlow onclick="tab(true)">第二阶段 · 区域处理与换图</button><button id=tabGT onclick="tab(false)">GT 区域标注</button><span id=links></span></header>
+<div id=detect><h2 id=detTitle></h2><p>先把完整参考图送入水印检测模型。模型的预期输出包括区域位置、类别和与照片窗口的关系。浮动图在第二阶段才参与合成。</p>
+<div id=detectFlow><figure><b>输入 · 完整参考图</b><img id=wholeRef></figure>
+<div id=modelBox>→<br><b>水印区域检测<br>与分类模型</b><strong>GT 模拟输出</strong><small>检测器未训练 · 未推理<br>不提供置信度</small><br>→</div>
+<figure><b>输出 · 整图区域框</b><canvas id=detCanvas></canvas></figure>
+<div id=routePane><b>按区域选择处理方法</b><div id=routeList></div></div></div>
+<p id=detNote></p><button id=nextBtn onclick="enterRegion(-1)">进入第二阶段 →</button>　<small>悬停列表可单独看框，点击可查看该区域的处理过程。</small></div>
+<div id=process><h2 id=sampleTitle></h2><p id=summaryText></p><div id=compareBar style="margin-bottom:10px"><button class=on id=netBtn onclick="switchRun(true)">分类处理 · 本次结果</button> <button id=oldBtn onclick="switchRun(false)">对照 · 旧版统一分割</button> <button onclick="step(routed[list[ix].id].steps.length);trip.scrollIntoView({block:&#39;center&#39;})">查看最终整图</button> <a id=finalLink target="_blank">打开本次整图 ↗</a></div><div id=material><h3>2.1　按检测区域获取素材　<small>选择区域查看来源，点击图片放大</small></h3><div id=picks></div><div id=parts></div><p id=methodInfo></p></div>
+<h3 class=compose>2.2　把素材放到浮动图上　<small id=stageInfo></small></h3><div id=trip></div><div id=ocrCase hidden style="padding:12px;background:#edf6f5;margin-top:10px"></div>
+<p><small>点击下方步骤查看整图。选择合成步骤时，上方同步显示该步的素材来源。</small></p><div id=strip></div><p id=detail></p>
+<small>第一阶段使用 GT。第二阶段使用 PP-OCRv5、候选字体渲染匹配和 ViTMatte。识别置信度与字形匹配分都不代表复刻准确率。点击图片可放大。</small></div>
+<div id=anno hidden><label><input type=checkbox id=boxes checked>组件</label> <label><input type=checkbox id=wind>窗口</label> <button onclick="focusId=0;paint()">显示全部区域</button><section><center><canvas id=cv></canvas></center><aside id=side></aside></section></div></dialog>
+<dialog id=scores><header><button onclick="scores.close()">返回</button><b>前景分离 · 逐区域对照</b><select id=scoreType onchange="showScores()"><option value="">全部类别</option></select><select id=orderView onchange="showScores()"><option value="bad">模型退步最多</option><option value="good">模型改善最多</option><option value="real">真实成片 · 无蒙版真值</option></select><a href="模型对照.csv">下载明细</a></header>
+<div style="padding:4px 20px"><p id=statline></p><p>空蒙版意味着该区域没有叠加任何像素。透明背景占比较大时，全零预测也可能获得较低误差。仅在 GT 框与照片窗口交集内比较最终使用的蒙版。分数是与合成原始图层透明度的平均绝对误差，0 为完全相同。区域重叠、绘制顺序及遮挡都会影响结果。重复图案逐块计数，不能据此估算真实照片的复刻成功率。</p>
+<div id=scoreCards style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(480px,100%),1fr));gap:14px"></div></div></dialog>
+<dialog id=zoom><button onclick="zoom.close()">关闭大图</button>　<span id=zTitle></span><div id=zoomView></div></dialog><script src="db.js"></script><script>
+let list=[],ix,focusId=0,pic=new Image(),ctx=cv.getContext('2d')
+function sel(el,t,arr){el.add(new Option(t,''));for(let x of arr)el.add(new Option(x,x));el.onchange=refresh}
+sel(g,'全部场景',['A 画框','B 摄影参数','C 文字','D 标识签名','E 色彩几何','F 主题装饰','G 特效遮挡','H 干扰']);sel(dif,'难度',[...'低中高']);sel(kind,'全部来源',[...new Set(db.map(x=>x.source_type))]);sel(cat,'全部类别',names.map((x,i)=>'T'+String(i+1).padStart(2,'0')+' '+x))
+const overlaps={"A05H_4": [0.0, 0.588], "A06H_6": [0.1999, 0.3448], "A06H_7": [0.0042, 0.0095], "A06H_8": [0.0018, 0.0183], "B02H_9": [0.9828, 0.9898], "B03H_3": [0.0, 1.0], "B03H_2": [0.0, 0.4974], "B03H_4": [0.0155, 0.5572], "B03H_5": [0.0, 0.3245], "B03H_6": [0.0007, 0.1307], "B03H_7": [0.0, 0.1632], "B03H_8": [0.0, 0.1583], "B04H_3": [0.0, 1.0], "B04H_2": [0.0, 0.881], "B04H_4": [0.0, 0.7659], "B04H_5": [0.0018, 0.2571], "B04H_6": [0.0, 0.2686], "B04H_7": [0.2711, 0.249], "B05H_3": [0.0, 1.0], "B05H_2": [0.0706, 0.0496], "B05H_4": [0.0, 0.8127], "B05H_7": [0.8159, 0.7402], "B05H_5": [0.0, 0.2757], "B05H_6": [0.0, 0.2688], "B06H_5": [0.982, 0.502], "B06H_2": [0.0273, 0.2202], "B06H_3": [0.0004, 0.4952], "B06H_4": [0.0, 0.4148], "B07H_5": [0.988, 0.8832], "B07H_2": [0.0, 0.3375], "B07H_3": [0.0, 0.4135], "B07H_4": [0.0024, 0.3091], "C01M_2": [0.0056, 0.4342], "C01H_2": [0.0, 0.0968], "C02L_2": [0.034, 0.7417], "C02L_3": [0.0, 0.3876], "C02M_2": [0.0, 0.8633], "C02M_3": [0.0038, 0.4128], "C02H_2": [0.0, 0.8767], "C02H_3": [0.0, 0.4915], "C02H_4": [0.2893, 0.8023], "C03L_2": [0.0, 0.4041], "C03M_2": [0.1071, 0.7097], "C03H_2": [0.0, 0.2001], "C04L_2": [0.0, 0.1995], "C04M_2": [0.0038, 0.2945], "C04H_2": [0.0274, 0.0911], "C04H_3": [0.8914, 0.1349], "C05L_2": [0.0605, 0.7972], "C05M_2": [0.0, 0.225], "C05H_2": [0.8896, 0.2087], "C05H_3": [0.9002, 0.6673], "C05H_4": [0.0, 0.3817], "C05H_5": [0.8871, 0.471], "C05H_6": [0.8152, 0.6944], "C05H_7": [0.3661, 0.269], "C06L_2": [0.0, 0.9172], "C06M_2": [0.0, 0.6773], "C06H_2": [0.0, 0.6488], "C07L_2": [0.0, 0.9266], "C07M_2": [0.0, 0.9266], "C07M_3": [0.0061, 0.3786], "C07M_4": [0.0001, 0.2378], "C07H_2": [0.0, 0.6445], "C07H_3": [0.0, 0.3786], "C07H_4": [0.5087, 0.3438], "D01M_2": [0.663, 0.6603], "D01H_2": [0.0, 0.3487], "D02L_2": [0.0, 0.7432], "D02M_2": [0.0, 0.9875], "D02M_3": [0.9922, 0.9972], "D02H_2": [0.0, 0.9425], "D02H_3": [0.9841, 0.9967], "D03M_2": [0.0, 0.9065], "D03H_2": [0.0, 0.5473], "D04L_2": [0.9599, 0.9842], "D04M_2": [0.5532, 0.5617], "D04H_2": [0.3725, 0.3924], "D05L_2": [0.933, 0.9276], "D05M_2": [0.0, 0.9484], "D05H_2": [0.0, 0.2746], "D06L_2": [0.0562, 0.0552], "D06L_3": [0.0, 0.1807], "D06M_3": [0.1814, 0.0], "D06M_2": [0.5372, 0.4514], "D06M_4": [0.0, 0.9401], "D06H_3": [0.2365, 0.0101], "D06H_2": [0.5023, 0.5198], "D06H_4": [0.0, 0.5021], "D07L_2": [0.0, 0.9818], "D07L_3": [0.0, 0.2273], "D07M_4": [0.7089, 0.7188], "D07M_2": [0.0, 0.9787], "D07M_3": [0.0128, 0.2315], "D07H_4": [0.732, 0.7298], "D07H_2": [0.0, 0.3426], "D07H_3": [0.0, 0.2273], "E01H_2": [0.7822, 0.9684], "E01H_3": [0.7822, 0.8306], "E01H_4": [0.7822, 0.9793], "E01H_5": [0.7822, 0.8973], "E01H_6": [0.7822, 0.9591], "E01H_7": [0.7822, 0.9808], "E02H_2": [0.7294, 0.0321], "E02H_3": [0.0, 1.0], "E02H_6": [0.0, 1.0], "E02H_9": [0.0, 1.0], "E02H_12": [0.0, 1.0], "E02H_4": [0.0, 0.3397], "E02H_5": [0.0, 0.4044], "E02H_7": [0.0, 0.39], "E02H_8": [0.0, 0.4466], "E02H_10": [0.0, 0.7314], "E02H_11": [0.0, 0.4028], "E02H_13": [0.0, 0.7638], "E02H_14": [0.0, 0.3679], "E04L_2": [0.2007, 0.7598], "E04M_2": [0.2595, 0.4059], "E04M_3": [0.2723, 0.2998], "E04M_4": [0.1107, 0.0548], "E04M_5": [0.0, 1.0], "E04H_2": [0.1388, 0.01], "E04H_3": [0.2586, 0.0024], "E04H_4": [0.1867, 0.0052], "E04H_5": [0.1355, 0.0046], "E04H_6": [0.0237, 0.0225], "E04H_7": [0.0222, 0.0156], "E04H_8": [0.0523, 0.0067], "E04H_9": [0.0546, 0.0019], "E04H_10": [0.0, 1.0], "E05L_2": [0.0, 0.1151], "E05M_2": [0.6096, 0.5089], "E05M_3": [0.0001, 0.0679], "E05H_2": [0.0, 0.5121], "E05H_3": [0.0, 0.0445], "E05H_4": [0.0, 0.1056], "E05H_5": [0.0, 0.5713], "E05H_6": [0.0, 0.3436], "E06L_2": [0.2867, 0.9382], "E06L_3": [0.0, 0.9939], "E06M_2": [0.774, 0.5143], "E06M_3": [0.0, 0.846], "E06H_2": [0.4771, 0.605], "E06H_3": [0.0, 0.0], "E06H_5": [0.0859, 0.7047], "E06H_6": [0.0, 0.0], "E06H_8": [0.4587, 0.7237], "E06H_9": [0.0, 0.0], "E06H_4": [0.0, 0.5394], "E06H_7": [0.0, 0.4731], "E06H_10": [0.0, 0.4174], "F01H_3": [0.8835, 0.8878], "F01H_4": [0.9577, 0.8651], "F01H_6": [0.0, 0.8498], "F02L_2": [0.9549, 0.963], "F02L_3": [0.001, 0.8459], "F02M_4": [0.887, 0.8891], "F02M_5": [0.7761, 0.8089], "F02M_6": [0.6113, 0.8165], "F02M_7": [0.7768, 0.8305], "F02M_8": [0.8734, 0.9067], "F02M_2": [0.9718, 0.9789], "F02M_3": [0.4565, 0.8459], "F02H_4": [0.0, 0.1745], "F02H_5": [0.0, 0.4039], "F02H_6": [0.0, 0.4155], "F02H_7": [0.0, 0.4342], "F02H_8": [0.5136, 0.5148], "F02H_9": [0.0, 0.1998], "F02H_2": [0.3375, 0.3652], "F02H_3": [0.0, 0.3199], "F03M_3": [0.024, 0.9985], "F03M_4": [0.0, 0.0205], "F03M_2": [0.2474, 0.7431], "F03H_3": [0.9916, 0.9972], "F03H_4": [0.006, 0.007], "F03H_5": [0.0157, 0.0382], "F03H_2": [0.0, 0.822], "F04L_2": [0.0, 0.3004], "F04M_4": [0.3292, 0.9562], "F04M_3": [0.0, 0.9985], "F04M_2": [0.0, 0.2548], "F04H_5": [0.0148, 0.0], "F04H_4": [0.2869, 0.9287], "F04H_3": [0.0, 0.9964], "F04H_6": [0.4114, 0.6689], "F04H_7": [0.0, 0.7451], "F04H_2": [0.0, 0.2548], "F05L_2": [0.9676, 0.972], "F05M_2": [0.9546, 0.957], "F05M_3": [0.0068, 0.1819], "F05M_4": [0.0, 0.2567], "F05H_3": [0.933, 0.934], "F05H_4": [0.0, 0.2103], "F05H_6": [0.956, 0.9533], "F05H_7": [0.4215, 0.9278], "F05H_5": [0.0, 0.2327], "F07L_2": [0.9944, 0.9945], "F07L_3": [0.9826, 0.9852], "F07M_2": [0.9945, 0.9971], "F07M_3": [0.9834, 0.9846], "F07M_4": [0.992, 0.9979], "F07M_5": [0.9831, 0.985], "F07M_6": [0.9913, 0.9956], "F07M_7": [0.9817, 0.9804], "F07H_2": [0.9938, 0.9962], "F07H_3": [0.9808, 0.9785], "F07H_4": [0.9944, 0.9958], "F07H_5": [0.9834, 0.9821], "F07H_6": [0.9353, 0.9954], "F07H_7": [0.9823, 0.9836], "F07H_8": [0.9909, 0.9961], "F07H_9": [0.9832, 0.9851], "G01L_2": [0.0, 0.1813], "G01M_2": [0.0, 0.1106], "G01H_2": [0.0, 0.0237], "G02L_2": [0.3405, 0.3407], "G02M_2": [0.0, 0.7366], "G02H_2": [0.0, 0.7942], "G03L_2": [0.0, 0.5015], "G03M_3": [0.0951, 0.1352], "G03M_2": [0.0, 0.4573], "G03H_3": [0.0, 0.1414], "G03H_4": [0.0, 0.0406], "G03H_2": [0.0, 0.342], "G04L_2": [0.9819, 0.9957], "G04L_3": [0.9814, 0.9957], "G04M_2": [0.0, 0.3702], "G04M_3": [0.0, 0.3166], "G04M_4": [0.0, 0.5146], "G04M_5": [0.0, 0.0662], "G04M_6": [0.0, 0.127], "G04M_7": [0.0, 0.0303], "G04M_8": [0.0, 0.1806], "G04M_9": [0.0, 0.0617], "G04M_10": [0.0175, 0.1438], "G04M_11": [0.0, 0.1524], "G04M_12": [0.0, 0.1456], "G04M_13": [0.0, 0.2057], "G04M_14": [0.0, 0.2615], "G04M_15": [0.0, 0.1225], "G04M_16": [0.0, 0.1091], "G04M_17": [0.0, 0.0816], "G04M_18": [0.0, 0.0778], "G04M_19": [0.0, 0.1192], "G04M_20": [0.0, 0.0963], "G04M_21": [0.0, 0.1921], "G04H_2": [0.0003, 0.0185], "G04H_3": [0.0, 0.0087], "G04H_4": [0.0854, 0.0074], "G04H_5": [0.0, 0.0729], "G04H_6": [0.0, 0.0638], "G04H_7": [0.0, 0.0392], "G04H_8": [0.0, 0.0246], "G04H_9": [0.0, 0.0234], "G04H_10": [0.0, 0.0191], "G04H_11": [0.0317, 0.012], "G04H_12": [0.0, 0.0195], "G04H_13": [0.0, 0.0184], "G04H_14": [0.0, 0.0795], "G04H_15": [0.0, 0.0523], "G04H_16": [0.0, 0.0209], "G04H_17": [0.0, 0.0235], "G04H_18": [0.0205, 0.0148], "G04H_19": [0.0261, 0.0314], "G04H_20": [0.0, 0.0181], "G04H_21": [0.0, 0.0232], "G04H_22": [0.0, 0.0505], "G04H_23": [0.0, 0.0195], "G04H_24": [0.0, 0.0188], "G04H_25": [0.0, 0.0197], "G04H_26": [0.0, 0.0203], "G04H_27": [0.0, 0.0289], "G04H_28": [0.0061, 0.0185], "G04H_29": [0.0, 0.1362], "G04H_30": [0.0, 0.0207], "G04H_31": [0.0, 0.0077], "G04H_32": [0.0, 0.02], "G04H_33": [0.0001, 0.0195], "G04H_34": [0.0, 0.1604], "G04H_35": [0.0, 0.0639], "G04H_36": [0.0, 0.0714], "G04H_37": [0.0, 0.0164], "G04H_38": [0.0, 0.0163], "G04H_39": [0.0, 0.0211], "G04H_40": [0.0, 0.0198], "G04H_41": [0.0, 0.2101], "G04H_42": [0.0, 0.1188], "G04H_43": [0.0, 0.0597], "G05L_2": [0.0, 0.4785], "G05M_2": [0.0, 0.4785], "G05M_3": [0.0, 0.4595], "G05H_4": [0.9919, 0.999], "G05H_5": [0.0, 0.4154], "G05H_2": [0.0, 0.4785], "G05H_3": [0.0, 0.4595], "G06L_2": [0.9902, 0.9983], "G06L_3": [0.0188, 0.8822], "G06M_2": [0.9869, 0.9971], "G06M_4": [0.0, 0.766], "G06M_3": [0.0, 0.8822], "G06M_5": [0.1459, 0.8376], "G06H_2": [0.9844, 0.993], "G06H_6": [0.1059, 0.1055], "G06H_4": [0.0, 0.0248], "G06H_3": [0.0, 0.2835], "G06H_5": [0.0, 0.8376], "H04H_2": [0.0, 0.7314], "H06L_2": [0.077, 0.4302], "H06M_2": [0.0, 0.506]}
+function refresh(){
+ list=db.filter(x=>{
+ let t=routed[x.id]
+ return (!compType.value||{weak:Object.keys(t.regions).some(j=>overlaps[x.id+"_"+j]?.[1]<.1),empty:t.empty,blank:t.blank,m:t.seg,ocr:t.ocr,review:t.review,o:x.regions.length&&!t.seg&&!t.ocr,n:!x.regions.length}[compType.value])&&(!g.value||x.id[0]===g.value[0])&&(!dif.value||x.difficulty===dif.value)&&(!kind.value||x.source_type===kind.value)&&(!cat.value||x.regions.some(a=>a.category===cat.value.slice(0,3)))&&(x.id+x.scene+x.case+x.note).toLowerCase().includes(q.value.toLowerCase())
+ })
+ count.textContent=list.length+' 张'
+ grid.innerHTML=list.map((x,i)=>{
+ let t=routed[x.id],final=t.steps.at(-1)[2]
+ return '<article onclick="show('+i+')"><div style="display:flex;gap:4px"><img style="width:49%;height:164px" loading=lazy src="thumb/'+x.id+'.jpg"><img style="width:49%;height:164px" loading=lazy src="'+final+'"></div><small>左 · 参考图　　右 · 最终整图</small><p><b>'+x.id+'　'+x.scene+'</b> · '+x.difficulty+'</p>'+x.case+'<p><small>'+x.source_type+' · '+(t.ocr||t.seg?'OCR '+t.ocr+' / 分离 '+t.seg:x.regions.length?'框体复用':'无水印')+'</small></p>'+(t.empty?' <b style="color:#ab3030">空蒙版 '+t.empty+'</b>':'')+(t.review?' · 需复核 '+t.review:'')+'</article>'
+ }).join('')
+}
+function paint(){ctx.drawImage(pic,0,0);for(let a of list[ix].regions){if(focusId?focusId!=a.id:!(a.category=='T01'?wind:boxes).checked)continue;let [x,y,u,v]=a.bbox_xyxy;ctx.lineWidth=Math.max(2,cv.width/360);ctx.strokeStyle=colors[+a.category.slice(1)-1];ctx.strokeRect(x,y,u-x,v-y)}}
+let currentStep=0,flowMode=true
+let evaluated=db.flatMap(x=>traces[x.id].filter(b=>b[2]==='contrast').map(([id])=>({x,id,name:x.regions[id-1].name,...modelRuns[x.id]?.[id]})))
+for(let n of new Set(evaluated.map(y=>y.name)))scoreType.add(new Option(n,n))
+function openScores(){showScores();scores.showModal()}
+function showScores(){
+ const real=orderView.value==='real'
+ let rows=evaluated.filter(y=>(!scoreType.value||y.name===scoreType.value)&&((y.model==null)===real))
+ let good=rows.filter(y=>y.model<y.old).length,bad=rows.filter(y=>y.model>y.old).length
+ rows.sort((a,b)=>(a.model-a.old-b.model+b.old)*(orderView.value==='bad'?-1:1))
+ statline.textContent=rows.length+' 个区域 · '+new Set(rows.map(y=>y.x.id)).size+' 张整图 · 空蒙版 '+rows.filter(y=>!y.pixels).length+' 个'+(real?' · 可目视比较，不打分':' · 模型误差降低 '+good+' 个，升高 '+bad+' 个，显示值相同 '+(rows.length-good-bad)+' 个')
+ const panel=(url,title)=>'<span style="flex:1;min-width:0"><img loading="lazy" style="display:block;width:100%;height:105px;object-fit:contain;background:#f0f3f6;margin-bottom:5px" src="'+url+'">'+title+'</span>'
+ scoreCards.innerHTML=rows.map(y=>{
+ let key=y.x.id+'_'+y.id
+ return '<button style="text-align:left;line-height:1.8" onclick="reviewRegion(&quot;'+y.x.id+'&quot;,'+y.id+')"><b>'+y.x.id+' · '+y.name+' #'+y.id+(y.pixels?'':'（空蒙版）')+'　</b>查看完整过程 →<div style="display:flex;gap:8px">'+panel('thumb/'+y.x.id+'.jpg','参考图')+(real?'':panel('bir/truth/'+key+'.png','原层透明度'))+panel('trace/'+key+'_m.png','色差 '+(real?'':y.old.toFixed(4)))+panel('bir/'+key+'_m.png','模型 '+(real?'':y.model.toFixed(4)))+'</div></button>'
+ }).join('')
+ scores.scrollTop=0
+}
+function reviewRegion(key,id){
+ scores.close();for(let el of [g,dif,kind,cat,compType,q])el.value=''
+ refresh();show(list.findIndex(y=>y.id===key));enterRegion(id);switchRun(false)
+}
+let pendingSecond=false
+function detectTab(){
+ flowMode=false;detect.hidden=false;anno.hidden=true;document.getElementById('process').hidden=true
+ tabDet.classList.add('on');tabFlow.classList.remove('on');tabGT.classList.remove('on');pop.scrollTop=0
+}
+function enterRegion(id){
+ tab(true)
+ if(id<0)return
+ let j=traces[list[ix].id].findIndex(a=>a[0]===id)
+ if(j>=0){origin(j);picks.scrollLeft=picks.children[j].offsetLeft-picks.children[0].offsetLeft}
+ else step(1)
+}
+function markRegion(id=0){
+ let x=list[ix],c=detCanvas.getContext('2d'),w=x.width,h=x.height
+ if(!wholeRef.naturalWidth)return
+ c.drawImage(wholeRef,0,0,w,h)
+ let sz=Math.max(11,Math.round(Math.max(w,h)/25))
+ if(id){c.fillStyle='rgba(0,0,0,.52)';c.fillRect(0,0,w,h)}
+ for(let a of x.regions){
+  if(id&&id!==a.id)continue
+  let [l,t,u,v]=a.bbox_xyxy,clr=colors[+a.category.slice(1)-1]
+  if(id)c.drawImage(wholeRef,l,t,u-l,v-t,l,t,u-l,v-t)
+  c.strokeStyle=clr;c.lineWidth=Math.max(2,sz/7);c.setLineDash(a.category==='T01'?[sz/2,sz/4]:[]);c.strokeRect(l,t,u-l,v-t)
+  if(!id&&(a.category==='T01'||x.regions.length>15))continue
+  let left=Math.min(w-sz*1.5,l),top=t>=sz?t-sz:t
+  c.fillStyle=clr;c.fillRect(left,top,sz*1.45,sz);c.fillStyle='white';c.font='bold '+Math.floor(sz*.77)+'px Arial';c.fillText(a.id,left+sz*.15,top+sz*.79)
+ }
+}
+function setupDetect(x){
+ detectTab();detTitle.textContent=x.id+'　'+x.scene+' · '+x.case
+ detCanvas.width=x.width;detCanvas.height=x.height;wholeRef.onload=()=>markRegion();wholeRef.src='images/'+x.id+'.jpg'
+ let nw=x.regions.filter(a=>a.category==='T01').length
+ detNote.textContent=x.regions.length?'GT 模拟结果包含 '+nw+' 个照片窗口和 '+(x.regions.length-nw)+' 个水印相关区域。窗口用于定位换图位置。画框和内部组件可重叠，随框复用的组件无需重复叠加。':'GT 模拟结果为 0 个水印区域。流程在此结束，浮动原图保持不变。'
+ nextBtn.textContent=x.regions.length?'进入第二阶段 · 查看素材提取与换图 →':'查看未改变的浮动图 →'
+ routeList.innerHTML=x.regions.map(a=>{
+ let kind=traces[x.id].find(r=>r[0]===a.id)?.[2]
+ let how=routed[x.id].regions[a.id]?.title||'裁切适配浮动图'
+ let rel={Window:'照片窗口',Frame:'框内',Overlay:'图内',Cross:'跨边界'}[a.relation]
+ return '<button onmouseenter="markRegion('+a.id+')" onmouseleave="markRegion()" onclick="enterRegion('+a.id+')" style="border-left:5px solid '+colors[+a.category.slice(1)-1]+'"><b>'+a.id+' · '+a.name+'</b>　'+rel+'<small>位置 ['+a.bbox_xyxy.join(', ')+']</small><em>→ '+how+'</em></button>'
+ }).join('')||'未发现目标，无需提取。'
+ routeList.scrollTop=0
+}
+function tab(on){
+ detect.hidden=true;tabDet.classList.remove('on')
+ if(on&&pendingSecond){
+  let arr=traces[list[ix].id],first=arr.findIndex(r=>r[2]==='contrast'||r[2]==='block')
+  origin(Math.max(first,0),false);step(routed[list[ix].id].steps.length,false);pendingSecond=false
+ }
+ flowMode=on;document.getElementById('process').hidden=!on;anno.hidden=on;tabFlow.classList.toggle('on',on);tabGT.classList.toggle('on',!on);pop.scrollTop=0
+}
+function frame(label,url){return '<a target="_blank" href="'+url+'">'+label+'<img alt="'+label+'" src="'+url+'"></a>'}
+let selected=-1
+function enlarge(btn){
+ let a=btn.querySelector('canvas,img'),b=a.cloneNode(true)
+ if(a.tagName==='CANVAS')b.getContext('2d').drawImage(a,0,0)
+ zoomView.replaceChildren(b);zTitle.textContent=btn.firstChild.textContent;zoom.showModal()
+}
+let neural=true
+function stepURL(x,n){
+ if(!n||!x.regions.length)return 'sources/'+flow[x.id].target
+ if(neural)return routed[x.id].steps[n-1][2]
+ let byModel=Object.values(modelRuns[x.id]||{}).some(d=>d.stage===n)
+ return (byModel?'bir/':'steps/')+flow[x.id].steps[n-1][2]
+}
+function switchRun(on){
+ let j=selected,n=currentStep;neural=on;pipeline(list[ix],true);origin(j,false);step(n,false)
+}
+function origin(j,sync=true){
+ let x=list[ix],rows=traces[x.id],r=rows[j]
+ selected=j
+ Array.from(picks.children).forEach((b,k)=>b.classList.toggle('on',k===j))
+ if(!r){parts.innerHTML='';methodInfo.textContent='GT 未标出水印，跳过素材提取，浮动图保持原样。';return}
+ let [id,n,type,cnt]=r,b=x.regions.find(a=>a.id===id),[l,t,u,v]=b.bbox_xyxy,w=u-l,h=v-t
+ let z=routed[x.id].regions[id],isFrame=['frame','inside'].includes(z.kind),old=modelRuns[x.id]?.[id]
+ let prefix=(isFrame?'trace/':neural?'routes/':old?'bir/':'trace/')+x.id+'_'+id+'_'
+ let tile=(name,media,desc)=>'<button onclick="enlarge(this)">'+name+media+'<small>'+desc+'</small></button>'
+ let img=(suffix,cls='')=>'<img class="'+cls+'" src="'+prefix+suffix+'">'
+ let html=tile('① 参考图定位','<canvas id="locate"></canvas>','GT 提供位置和类别')+tile('② 参考区域','<canvas id="crop"></canvas>',w+' × '+h+' 像素')
+ let msg=''
+ if(isFrame){
+  html+=tile('③ 窗口外蒙版',img('m.png'),'窗口内不复制')+tile('④ 保留素材',img('a.png','alpha'),'随框整体复用')
+  msg=type==='inside'?'只展示框内局部。该区域已随底栏复制，不重复识别、提取或叠加。':'按矩形窗口扣除照片部分，保留框体、底纹和框内文字。旋转与异形边缘采用矩形近似。'
+ }else if(!neural){
+  if(type==='contrast')html+=tile('③ 旧模型预测',img('raw.png'),'BiRefNet Lite')
+  html+=tile('旧版蒙版',img('m.png'),'窗口内可用像素')+tile('旧版素材',img('a.png','alpha'),'参考图颜色')
+  msg=type==='contrast'?(old.pixels?'旧版以模型权重保留参考图像素。':'旧版空蒙版，未能提取。'):'旧版直接复制色块矩形。'
+ }else if(z.kind==='ocr'){
+  z.fonts.forEach(([name,score],n)=>html+=tile(n?'候选 '+(n+1):'③ 选中字体',img('f'+n+'.png'),name+' · '+score))
+  html+=tile('④ 重排素材',img('asset.png','alpha'),z.effect||'识别失败')
+  msg='PP-OCRv5 识别「'+z.txt+'」　置信度 '+z.conf+'　旋转校正 '+z.angle+'°　'+(z.fonts.length?'匹配 '+z.fonts[0][0]+'　取色 '+z.color:'无可用字形')+'　'+z.state+'。文字按区域重排，未重建原始字距、曲线路径和发光效果。'
+ }else{
+  html+=tile('③ 前景引导',img('seed.png'),z.seed)+tile('④ 三值图',img('tri.png'),'黑为背景，灰为待估，白为前景')+tile('⑤ 模型蒙版',img('matte.png'),'ViTMatte 估计透明度')+tile('⑥ 提取素材',img('asset.png','alpha'),'仅在窗口内叠加')
+  msg=z.seed+'生成三值图，ViTMatte 估计边缘透明度。颜色沿用成片像素，可能残留原背景。'+(b.relation==='Cross'?'窗口外部分随框复制。':'')+'　'+z.state+' · '+z.cnt+' 个非零像素。'
+ }
+ let pair=overlaps[x.id+'_'+id]
+ if(pair&&neural){
+ msg+='　合成原层对照 · 软 IoU '+pair[1].toFixed(3)+'，旧版 '+pair[0].toFixed(3)+'。仅衡量蒙版重叠，不评价颜色及文字正确性。'
+ }
+ parts.innerHTML=html;methodInfo.textContent=msg
+ methodInfo.style.color=(neural?['极淡','待核对','空蒙版','近整框保留'].includes(z.state):old?.pixels===0)?'#a6331b':''
+ const loc=document.getElementById('locate'),cut=document.getElementById('crop'),photo=new Image()
+ photo.onload=()=>{
+  loc.width=x.width;loc.height=x.height;cut.width=w;cut.height=h
+  let c=loc.getContext('2d');c.drawImage(photo,0,0);c.fillStyle='rgba(0,0,0,.42)';c.fillRect(0,0,x.width,x.height);c.drawImage(photo,l,t,w,h,l,t,w,h)
+  c.strokeStyle='#ffca28';c.lineWidth=Math.max(3,x.width/100);c.strokeRect(l,t,w,h)
+  if(type==='frame')for(let a of x.regions.filter(a=>a.category==='T01')){let [x1,y1,x2,y2]=a.bbox_xyxy;c.strokeStyle='#16beba';c.strokeRect(x1,y1,x2-x1,y2-y1)}
+  cut.getContext('2d').drawImage(photo,l,t,w,h,0,0,w,h)
+ }
+ photo.src='images/'+x.id+'.jpg'
+ if(sync)step(n,false)
+}
+function step(n,link=true){
+ let x=list[ix],f=flow[x.id],arr=neural?routed[x.id].steps:f.steps,final=n===arr.length
+ currentStep=n
+ let rows=traces[x.id],match=rows.findIndex(r=>r[1]===n)
+ if(link&&match>=0&&rows[selected]?.[1]!==n)origin(match,false)
+ let blank=neural?routed[x.id].blank:!!x.regions.length&&rows.every(r=>r[2]==='contrast'&&!modelRuns[x.id][r[0]].pixels)
+ stageInfo.textContent=final?(blank?'未叠加任何素材':'最终整图'):'第 '+n+' 步'
+ let path=stepURL(x,n)
+ trip.innerHTML=frame('参考图 · '+x.id,'images/'+x.id+'.jpg')+frame('浮动原图','sources/'+f.target)+frame((final?'最终结果 · ':'中间结果 · ')+(n?arr[n-1][0]:'原图'),path)
+ detail.textContent=n?arr[n-1][1]:'浮动原图，尚未处理。'
+ if(blank&&final)detail.textContent='本例未提取到有效素材。'
+ Array.from(strip.children).forEach((b,j)=>b.classList.toggle('on',j===n))
+}
+function pipeline(x,keep=false){
+ if(!keep)neural=true
+ netBtn.classList.toggle('on',neural);oldBtn.classList.toggle('on',!neural)
+ let f=flow[x.id],res=routed[x.id],arr=neural?res.steps:f.steps
+ finalLink.href=res.steps.at(-1)[2]
+ sampleTitle.textContent=x.id+'　'+x.scene+' · '+x.case
+ summaryText.textContent=x.source_type+'　/　'+x.difficulty+'难度　/　'+(neural?'OCR '+res.ocr+' · 分离 '+res.seg+' · 空蒙版 '+res.empty+' · 需重点复核 '+res.review:'旧版 BiRefNet Lite 与矩形复制')+'　'+x.note
+ strip.innerHTML=[['浮动原图'],...arr].map((a,n)=>'<button onclick="step('+n+')"><img src="'+stepURL(x,n)+'">'+(n===arr.length?'最终 · ':n+' · ')+a[0]+'</button>').join('')
+ picks.innerHTML=traces[x.id].map(([id,n,type],j)=>{
+ let z=res.regions[id]
+ return '<button onclick="origin('+j+')">'+id+' · '+x.regions[id-1].name+(neural?' / '+z.state+(overlaps[x.id+'_'+id]?.[1]<.1?' · 低重叠':''):'')+'</button>'
+ }).join('')
+ if(!keep){setupDetect(x);pendingSecond=true;picks.scrollLeft=0;strip.scrollLeft=0}
+}
+function show(i){ix=i;focusId=0;let x=list[i];links.innerHTML='<a target=_blank href="images/'+x.id+'.jpg">整图</a> <a target=_blank href="labels/'+x.id+'.json">JSON</a>';side.innerHTML='<h2>'+x.id+'　'+x.case+'</h2>'+x.source_type+' · '+x.width+' × '+x.height+'<p>'+x.sources.join(' / ')+'</p>'+x.note+'<p>点击下方单项可独立查看</p>'+(x.regions.map(a=>'<div onclick="focusId='+a.id+';paint()" style="border-left:5px solid '+colors[+a.category.slice(1)-1]+'">'+a.id+' · '+a.category+' '+a.name+' / '+a.relation+'<br>'+a.detail+'<br><small>'+(routed[x.id].regions[a.id]?.title||a.route)+'<br>'+a.bbox_xyxy+'</small></div>').join('')||'无水印，正框为零');side.scrollTop=0;cv.width=x.width;cv.height=x.height;pic.onload=paint;pic.src='images/'+x.id+'.jpg';if(!pop.open)pop.showModal();pipeline(x)}
+function move(n){show((ix+n+list.length)%list.length)}
+q.oninput=refresh;wind.onchange=boxes.onchange=()=>{focusId=0;paint()};document.onkeydown=e=>{if(pop.open&&!zoom.open&&e.key.startsWith('Arrow')){e.preventDefault();if(flowMode&&['ArrowLeft','ArrowRight'].includes(e.key))step(Math.max(0,Math.min(strip.children.length-1,currentStep+(e.key=='ArrowLeft'?-1:1))));else move(['ArrowLeft','ArrowUp'].includes(e.key)?-1:1)}};refresh()
+let jump=db.findIndex(y=>y.id===location.hash.slice(1))
+if(jump>=0){show(jump);tab(true)}</script>

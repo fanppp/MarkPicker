@@ -1,0 +1,59 @@
+{
+  "size": [
+    1440,
+    1920
+  ],
+  "photo_window": [
+    0,
+    0,
+    1440,
+    1920
+  ],
+  "edge_scores": [
+    0.32083333333333336,
+    0.125,
+    0.13125,
+    0.2328125
+  ],
+  "fields_1920": [
+    {
+      "box": [
+        174,
+        1831,
+        199,
+        36
+      ],
+      "text": "iPhone 17 Pro",
+      "ocr_confidence": 0.9278775636966412,
+      "location": "overlay",
+      "color": [
+        233,
+        201,
+        159
+      ],
+      "replacement": "iPhone 28 Pro"
+    },
+    {
+      "box": [
+        1265,
+        1829,
+        122,
+        39
+      ],
+      "text": "极影相机",
+      "ocr_confidence": 0.9954645037651062,
+      "location": "overlay",
+      "color": [
+        251,
+        250,
+        248
+      ]
+    }
+  ],
+  "working_size": [
+    1440,
+    1920
+  ],
+  "asset": "b-layer.png",
+  "edits": 1
+}

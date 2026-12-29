@@ -1,0 +1,14 @@
+{
+  "id": "H05H",
+  "scene": "实物边框",
+  "difficulty": "高",
+  "case": "实体棋盘框",
+  "source_type": "负样本人工判读",
+  "sources": [
+    "left01.jpg"
+  ],
+  "note": "忽略实物与环境中的文字、图形及边框",
+  "width": 640,
+  "height": 480,
+  "regions": []
+}

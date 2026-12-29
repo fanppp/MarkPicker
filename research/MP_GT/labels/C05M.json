@@ -1,0 +1,43 @@
+{
+  "id": "C05M",
+  "scene": "特殊排版",
+  "difficulty": "中",
+  "case": "大字距",
+  "source_type": "合成示意",
+  "sources": [
+    "baboon.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        248,
+        421,
+        831,
+        475
+      ],
+      "relation": "Overlay",
+      "detail": "M   O   T   I   O   N",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

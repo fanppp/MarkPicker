@@ -1,0 +1,113 @@
+{
+  "id": "C05H",
+  "scene": "特殊排版",
+  "difficulty": "高",
+  "case": "弧形路径",
+  "source_type": "合成示意",
+  "sources": [
+    "local0.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        249,
+        318,
+        326,
+        396
+      ],
+      "relation": "Overlay",
+      "detail": "M",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 3,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        342,
+        243,
+        399,
+        302
+      ],
+      "relation": "Overlay",
+      "detail": "O",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 4,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        455,
+        194,
+        495,
+        253
+      ],
+      "relation": "Overlay",
+      "detail": "T",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 5,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        590,
+        197,
+        610,
+        253
+      ],
+      "relation": "Overlay",
+      "detail": "I",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 6,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        680,
+        243,
+        737,
+        301
+      ],
+      "relation": "Overlay",
+      "detail": "O",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 7,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        756,
+        323,
+        827,
+        391
+      ],
+      "relation": "Overlay",
+      "detail": "N",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

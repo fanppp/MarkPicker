@@ -1,0 +1,43 @@
+{
+  "size": [
+    3072,
+    4096
+  ],
+  "photo_window": [
+    0,
+    0,
+    3072,
+    4096
+  ],
+  "edge_scores": [
+    0.29375,
+    0.1859375,
+    0.2916666666666667,
+    0.1765625
+  ],
+  "fields_1920": [
+    {
+      "box": [
+        149,
+        1829,
+        661,
+        40
+      ],
+      "text": "HUAWEI Mate8O Pro Max I XMAGE",
+      "ocr_confidence": 0.8751109612399134,
+      "location": "overlay",
+      "color": [
+        255,
+        254,
+        254
+      ],
+      "replacement": "HUAWEI Mate9O Pro Max I XMAGE"
+    }
+  ],
+  "working_size": [
+    1440,
+    1920
+  ],
+  "asset": "c-layer.png",
+  "edits": 1
+}

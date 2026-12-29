@@ -1,0 +1,43 @@
+{
+  "id": "H06L",
+  "scene": "混合干扰",
+  "difficulty": "低",
+  "case": "路牌与日期",
+  "source_type": "合成示意",
+  "sources": [
+    "easy_thai.jpg"
+  ],
+  "note": "忽略实物与环境中的文字、图形及边框",
+  "width": 600,
+  "height": 800,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        600,
+        800
+      ],
+      "relation": "Window",
+      "detail": "",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        179,
+        664,
+        482,
+        711
+      ],
+      "relation": "Overlay",
+      "detail": "2026.06.18",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

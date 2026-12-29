@@ -1,0 +1,1 @@
+case_id,family,category,license_scope,split,target_id,aspect,sku,route,model,eligible,auto_delivered,auto_pass,assisted_pass,edit_count,abandoned,side_max_ratio,rgb_max_err,iou,hole_error,alpha_mae,edge_mae,transfer_mae,worst_pixel_p95,leakage,cer,field_correct,field_source,edit_overflow,privacy_incident,critical_defect,review_a,review_b,adjudication

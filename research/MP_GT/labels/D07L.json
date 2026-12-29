@@ -1,0 +1,57 @@
+{
+  "id": "D07L",
+  "scene": "签名组合",
+  "difficulty": "低",
+  "case": "签名文字",
+  "source_type": "合成示意",
+  "sources": [
+    "baboon.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        392,
+        634,
+        688,
+        725
+      ],
+      "relation": "Overlay",
+      "detail": "Sky Lee",
+      "route": "精细抠图保留笔画"
+    },
+    {
+      "id": 3,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        375,
+        773,
+        707,
+        796
+      ],
+      "relation": "Overlay",
+      "detail": "PHOTOGRAPHY    /    2026",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

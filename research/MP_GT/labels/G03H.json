@@ -1,0 +1,71 @@
+{
+  "id": "G03H",
+  "scene": "光效",
+  "difficulty": "高",
+  "case": "漏光光斑",
+  "source_type": "合成示意",
+  "sources": [
+    "local13.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        332,
+        497,
+        758,
+        640
+      ],
+      "relation": "Overlay",
+      "detail": "Sunset",
+      "route": "精细抠图保留笔画"
+    },
+    {
+      "id": 3,
+      "category": "T10",
+      "name": "复杂纹理特效",
+      "bbox_xyxy": [
+        0,
+        214,
+        1080,
+        792
+      ],
+      "relation": "Overlay",
+      "detail": "光晕",
+      "route": "专项处理或人工确认"
+    },
+    {
+      "id": 4,
+      "category": "T10",
+      "name": "复杂纹理特效",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        831
+      ],
+      "relation": "Overlay",
+      "detail": "光斑",
+      "route": "专项处理或人工确认"
+    }
+  ]
+}

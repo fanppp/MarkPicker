@@ -1,0 +1,57 @@
+{
+  "id": "D03L",
+  "scene": "英文签名",
+  "difficulty": "低",
+  "case": "白底签名",
+  "source_type": "合成示意",
+  "sources": [
+    "home.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        718,
+        1080,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "排除窗口",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 2,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        718
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 3,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        330,
+        765,
+        750,
+        841
+      ],
+      "relation": "Frame",
+      "detail": "M. Walker",
+      "route": "整块保留，需要编辑时再做精细抠图保留笔画"
+    }
+  ]
+}

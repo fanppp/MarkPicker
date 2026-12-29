@@ -1,0 +1,76 @@
+{
+  "size": [
+    4976,
+    4654
+  ],
+  "photo_window": [
+    184,
+    184,
+    4795,
+    3641
+  ],
+  "edge_scores": [
+    0.9265625,
+    0.7429048414023373,
+    0.9265625,
+    0.7412353923205343
+  ],
+  "fields_1920": [
+    {
+      "box": [
+        839,
+        1549,
+        243,
+        43
+      ],
+      "text": "iPhone 17 Pro",
+      "ocr_confidence": 0.9596842664938706,
+      "location": "frame",
+      "color": [
+        248,
+        206,
+        149
+      ],
+      "replacement": "iPhone 28 Pro"
+    },
+    {
+      "box": [
+        828,
+        1602,
+        266,
+        27
+      ],
+      "text": "60mm f2.20 1/190s ISO50",
+      "ocr_confidence": 0.9533159447752911,
+      "location": "frame",
+      "color": [
+        254,
+        210,
+        158
+      ],
+      "replacement": "71mm f3.31 2/201s ISO61"
+    },
+    {
+      "box": [
+        915,
+        1708,
+        91,
+        29
+      ],
+      "text": "极影相机",
+      "ocr_confidence": 0.9970167130231857,
+      "location": "frame",
+      "color": [
+        253,
+        209,
+        157
+      ]
+    }
+  ],
+  "working_size": [
+    1920,
+    1796
+  ],
+  "asset": "b-layer.png",
+  "edits": 2
+}

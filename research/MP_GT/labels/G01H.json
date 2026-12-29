@@ -1,0 +1,43 @@
+{
+  "id": "G01H",
+  "scene": "半透明",
+  "difficulty": "高",
+  "case": "极淡",
+  "source_type": "合成示意",
+  "sources": [
+    "building.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        167,
+        578,
+        916,
+        652
+      ],
+      "relation": "Overlay",
+      "detail": "© STUDIO   2026",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

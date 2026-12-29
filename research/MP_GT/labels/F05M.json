@@ -1,0 +1,71 @@
+{
+  "id": "F05M",
+  "scene": "手账",
+  "difficulty": "中",
+  "case": "胶带与手写",
+  "source_type": "合成示意",
+  "sources": [
+    "baboon.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        45,
+        45,
+        275,
+        275
+      ],
+      "relation": "Overlay",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 3,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        113,
+        223,
+        504,
+        288
+      ],
+      "relation": "Overlay",
+      "detail": "矩形",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 4,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        225,
+        221,
+        430,
+        294
+      ],
+      "relation": "Overlay",
+      "detail": "Sunday",
+      "route": "精细抠图保留笔画"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "H02H",
+  "scene": "实体标识",
+  "difficulty": "高",
+  "case": "实物图标",
+  "source_type": "负样本人工判读",
+  "sources": [
+    "ela_modified.jpg"
+  ],
+  "note": "忽略实物与环境中的文字、图形及边框",
+  "width": 897,
+  "height": 708,
+  "regions": []
+}

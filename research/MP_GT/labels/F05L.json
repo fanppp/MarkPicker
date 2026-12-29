@@ -1,0 +1,43 @@
+{
+  "id": "F05L",
+  "scene": "手账",
+  "difficulty": "低",
+  "case": "贴纸",
+  "source_type": "合成示意",
+  "sources": [
+    "butterfly.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        45,
+        45,
+        275,
+        275
+      ],
+      "relation": "Overlay",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    }
+  ]
+}

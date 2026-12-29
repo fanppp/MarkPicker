@@ -1,0 +1,10 @@
+case,method,alpha_mae,worst_rgb_mae,worst_rgb_p95,outside_alpha
+leafink,auto,0.5798,147.5483,254.9979,0.004
+leafsoft,auto,0.3475,89.4933,140.25,0.0023
+leafbird,auto,0.2881,45.4822,150.6105,0.1123
+grassink,auto,0.6358,162.1404,255.0,0.0029
+grasssoft,auto,0.3596,91.7104,140.25,0.0019
+grassbird,auto,0.1939,26.7828,66.3692,0.1261
+skyink,auto,0.1949,37.0352,106.3791,0.0469
+skysoft,auto,0.2963,43.3817,85.4329,0.0387
+skybird,auto,0.1905,27.0045,62.8522,0.2214

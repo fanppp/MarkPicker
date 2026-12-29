@@ -1,0 +1,113 @@
+{
+  "id": "B04M",
+  "scene": "OPPO哈苏",
+  "difficulty": "中",
+  "case": "品牌与分隔线",
+  "source_type": "合成示意",
+  "sources": [
+    "aloeL.jpg"
+  ],
+  "note": "品牌排版模拟，未使用厂商模板",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        718,
+        1080,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "排除窗口",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 2,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        718
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 3,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        97,
+        793,
+        388,
+        827
+      ],
+      "relation": "Frame",
+      "detail": "OPPO Find X7",
+      "route": "整块保留，需要编辑时再做匹配字标资源或分离"
+    },
+    {
+      "id": 4,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        452,
+        781,
+        455,
+        841
+      ],
+      "relation": "Frame",
+      "detail": "矩形",
+      "route": "整块保留，需要编辑时再做轮廓拟合"
+    },
+    {
+      "id": 5,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        509,
+        801,
+        660,
+        818
+      ],
+      "relation": "Frame",
+      "detail": "HASSELBLAD",
+      "route": "整块保留，需要编辑时再做匹配字标资源或分离"
+    },
+    {
+      "id": 6,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        726,
+        780,
+        994,
+        803
+      ],
+      "relation": "Frame",
+      "detail": "50 mm   f/1.8   1/250 s",
+      "route": "整块保留，需要编辑时再做OCR与内置字体近似匹配"
+    },
+    {
+      "id": 7,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        750,
+        830,
+        972,
+        846
+      ],
+      "relation": "Frame",
+      "detail": "ISO 100   ·   2026.05.06",
+      "route": "整块保留，需要编辑时再做OCR与内置字体近似匹配"
+    }
+  ]
+}

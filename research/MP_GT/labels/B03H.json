@@ -1,0 +1,127 @@
+{
+  "id": "B03H",
+  "scene": "vivoZEISS",
+  "difficulty": "高",
+  "case": "半透明组合",
+  "source_type": "合成示意",
+  "sources": [
+    "baboon.jpg"
+  ],
+  "note": "品牌排版模拟，未使用厂商模板",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        89,
+        793,
+        395,
+        827
+      ],
+      "relation": "Overlay",
+      "detail": "vivo  X100 Pro",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 3,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        452,
+        781,
+        455,
+        841
+      ],
+      "relation": "Overlay",
+      "detail": "矩形",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 4,
+      "category": "T05",
+      "name": "图形标识",
+      "bbox_xyxy": [
+        478,
+        777,
+        608,
+        844
+      ],
+      "relation": "Overlay",
+      "detail": "矩形",
+      "route": "图标前景分离"
+    },
+    {
+      "id": 5,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        503,
+        798,
+        584,
+        821
+      ],
+      "relation": "Overlay",
+      "detail": "ZEISS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 6,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        726,
+        762,
+        994,
+        785
+      ],
+      "relation": "Overlay",
+      "detail": "50 mm   f/1.8   1/250 s",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 7,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        750,
+        830,
+        972,
+        846
+      ],
+      "relation": "Overlay",
+      "detail": "ISO 100   ·   2026.05.06",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 8,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        123,
+        61,
+        278,
+        79
+      ],
+      "relation": "Overlay",
+      "detail": "RAW    24 MP",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

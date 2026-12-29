@@ -1,0 +1,73 @@
+{
+  "id": "A08M",
+  "scene": "拼贴",
+  "difficulty": "中",
+  "case": "多尺寸网格",
+  "source_type": "合成示意",
+  "sources": [
+    "local13.jpg",
+    "butterfly.jpg",
+    "home.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "排除窗口",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 2,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        20,
+        20,
+        620,
+        880
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 3,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        640,
+        20,
+        1060,
+        440
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 4,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        640,
+        460,
+        1060,
+        880
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    }
+  ]
+}

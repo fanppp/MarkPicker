@@ -1,0 +1,99 @@
+{
+  "id": "F01M",
+  "scene": "春节",
+  "difficulty": "中",
+  "case": "生肖与纹样",
+  "source_type": "原成片人工框",
+  "sources": [
+    "local8.jpg"
+  ],
+  "note": "左侧节庆纹样按组合框标记",
+  "width": 1440,
+  "height": 1274,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        552,
+        53,
+        1387,
+        1163
+      ],
+      "relation": "Window",
+      "detail": "",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        0,
+        1440,
+        1274
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 3,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        0,
+        231,
+        533,
+        1101
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "整块保留，需要编辑时再做提取装饰素材"
+    },
+    {
+      "id": 4,
+      "category": "T05",
+      "name": "图形标识",
+      "bbox_xyxy": [
+        240,
+        543,
+        312,
+        630
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "整块保留，需要编辑时再做图标前景分离"
+    },
+    {
+      "id": 5,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        182,
+        663,
+        379,
+        774
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "整块保留，需要编辑时再做OCR与内置字体近似匹配"
+    },
+    {
+      "id": 6,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        744,
+        1197,
+        1176,
+        1236
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "整块保留，需要编辑时再做OCR与内置字体近似匹配"
+    }
+  ]
+}

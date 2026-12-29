@@ -1,0 +1,143 @@
+{
+  "size": [
+    3072,
+    4096
+  ],
+  "photo_window": [
+    0,
+    0,
+    3072,
+    4096
+  ],
+  "edge_scores": [
+    0.29375,
+    0.1859375,
+    0.2916666666666667,
+    0.1796875
+  ],
+  "fields_1920": [
+    {
+      "box": [
+        353,
+        1726,
+        440,
+        42
+      ],
+      "text": "HUAWEI Mate80 Pro",
+      "ocr_confidence": 0.8843299711451811,
+      "location": "overlay",
+      "color": [
+        255,
+        255,
+        254
+      ],
+      "replacement": "HUAWEI Mate91 Pro"
+    },
+    {
+      "box": [
+        771,
+        1726,
+        117,
+        41
+      ],
+      "text": "Max",
+      "ocr_confidence": 0.9829109708468119,
+      "location": "overlay",
+      "color": [
+        254,
+        254,
+        254
+      ]
+    },
+    {
+      "box": [
+        893,
+        1725,
+        195,
+        42
+      ],
+      "text": "IXMAGE",
+      "ocr_confidence": 0.9638443390528361,
+      "location": "overlay",
+      "color": [
+        255,
+        254,
+        254
+      ]
+    },
+    {
+      "box": [
+        567,
+        1789,
+        74,
+        27
+      ],
+      "text": "24mm",
+      "ocr_confidence": 0.9987511783838272,
+      "location": "overlay",
+      "color": [
+        247,
+        242,
+        234
+      ],
+      "replacement": "35mm"
+    },
+    {
+      "box": [
+        649,
+        1788,
+        56,
+        28
+      ],
+      "text": "F1.4",
+      "ocr_confidence": 0.9983750730752945,
+      "location": "overlay",
+      "color": [
+        245,
+        239,
+        233
+      ],
+      "replacement": "F2.5"
+    },
+    {
+      "box": [
+        713,
+        1787,
+        70,
+        30
+      ],
+      "text": "1/50s",
+      "ocr_confidence": 0.9935321092605591,
+      "location": "overlay",
+      "color": [
+        247,
+        241,
+        232
+      ],
+      "replacement": "2/61s"
+    },
+    {
+      "box": [
+        789,
+        1787,
+        87,
+        30
+      ],
+      "text": "ISO125",
+      "ocr_confidence": 0.9741255839665731,
+      "location": "overlay",
+      "color": [
+        246,
+        240,
+        233
+      ],
+      "replacement": "ISO236"
+    }
+  ],
+  "working_size": [
+    1440,
+    1920
+  ],
+  "asset": "v5-layer.png",
+  "edits": 5
+}

@@ -1,0 +1,99 @@
+{
+  "id": "F01H",
+  "scene": "春节",
+  "difficulty": "高",
+  "case": "跨区节庆装饰",
+  "source_type": "合成示意",
+  "sources": [
+    "chicky_512.png"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "排除窗口",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 2,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        75,
+        60,
+        1005,
+        780
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 3,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        1,
+        578,
+        217,
+        794
+      ],
+      "relation": "Cross",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 4,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        890,
+        16,
+        1048,
+        174
+      ],
+      "relation": "Cross",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 5,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        395,
+        790,
+        689,
+        863
+      ],
+      "relation": "Frame",
+      "detail": "新春如意",
+      "route": "整块保留，需要编辑时再做精细抠图保留笔画"
+    },
+    {
+      "id": 6,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        931,
+        65,
+        993,
+        124
+      ],
+      "relation": "Overlay",
+      "detail": "福",
+      "route": "精细抠图保留笔画"
+    }
+  ]
+}

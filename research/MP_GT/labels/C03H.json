@@ -1,0 +1,43 @@
+{
+  "id": "C03H",
+  "scene": "多语言",
+  "difficulty": "高",
+  "case": "多语言符号",
+  "source_type": "合成示意",
+  "sources": [
+    "fruits.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        285,
+        762,
+        796,
+        818
+      ],
+      "relation": "Overlay",
+      "detail": "Été · 夏の日 × 24°C  |  Ω",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

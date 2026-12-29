@@ -1,0 +1,113 @@
+{
+  "id": "F04H",
+  "scene": "旅行",
+  "difficulty": "高",
+  "case": "路线与印章",
+  "source_type": "合成示意",
+  "sources": [
+    "chicky_512.png"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        240,
+        713,
+        681,
+        766
+      ],
+      "relation": "Overlay",
+      "detail": "PARIS   /   06.18",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 3,
+      "category": "T05",
+      "name": "图形标识",
+      "bbox_xyxy": [
+        776,
+        694,
+        887,
+        762
+      ],
+      "relation": "Overlay",
+      "detail": "山峰图标",
+      "route": "图标前景分离"
+    },
+    {
+      "id": 4,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        745,
+        644,
+        916,
+        815
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 5,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        78,
+        78,
+        834,
+        672
+      ],
+      "relation": "Overlay",
+      "detail": "路线",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 6,
+      "category": "T05",
+      "name": "图形标识",
+      "bbox_xyxy": [
+        47,
+        48,
+        296,
+        297
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "图标前景分离"
+    },
+    {
+      "id": 7,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        90,
+        123,
+        251,
+        217
+      ],
+      "relation": "Overlay",
+      "detail": "POST",
+      "route": "精细抠图保留笔画"
+    }
+  ]
+}

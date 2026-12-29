@@ -1,0 +1,57 @@
+{
+  "id": "F03L",
+  "scene": "圣诞",
+  "difficulty": "低",
+  "case": "节日边框",
+  "source_type": "合成示意",
+  "sources": [
+    "aloeL.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "排除窗口",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 2,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        75,
+        60,
+        1005,
+        780
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 3,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        336,
+        792,
+        729,
+        851
+      ],
+      "relation": "Frame",
+      "detail": "Merry Christmas",
+      "route": "整块保留，需要编辑时再做精细抠图保留笔画"
+    }
+  ]
+}

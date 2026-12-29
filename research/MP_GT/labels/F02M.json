@@ -1,0 +1,127 @@
+{
+  "id": "F02M",
+  "scene": "节气",
+  "difficulty": "中",
+  "case": "花卉纹样",
+  "source_type": "合成示意",
+  "sources": [
+    "baboon.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        611,
+        606,
+        855,
+        725
+      ],
+      "relation": "Overlay",
+      "detail": "立春",
+      "route": "精细抠图保留笔画"
+    },
+    {
+      "id": 3,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        683,
+        773,
+        797,
+        803
+      ],
+      "relation": "Overlay",
+      "detail": "02 / 04",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 4,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        67,
+        552,
+        163,
+        648
+      ],
+      "relation": "Overlay",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 5,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        129,
+        606,
+        225,
+        702
+      ],
+      "relation": "Overlay",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 6,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        191,
+        611,
+        287,
+        707
+      ],
+      "relation": "Overlay",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 7,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        253,
+        561,
+        349,
+        657
+      ],
+      "relation": "Overlay",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 8,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        315,
+        503,
+        411,
+        599
+      ],
+      "relation": "Overlay",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    }
+  ]
+}

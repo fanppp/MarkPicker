@@ -1,0 +1,113 @@
+{
+  "id": "E01H",
+  "scene": "色卡",
+  "difficulty": "高",
+  "case": "近色背景",
+  "source_type": "合成示意",
+  "sources": [
+    "butterfly.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        128,
+        771,
+        193,
+        836
+      ],
+      "relation": "Overlay",
+      "detail": "色卡",
+      "route": "色值与布局采样"
+    },
+    {
+      "id": 3,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        278,
+        771,
+        343,
+        836
+      ],
+      "relation": "Overlay",
+      "detail": "色卡",
+      "route": "色值与布局采样"
+    },
+    {
+      "id": 4,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        428,
+        771,
+        493,
+        836
+      ],
+      "relation": "Overlay",
+      "detail": "色卡",
+      "route": "色值与布局采样"
+    },
+    {
+      "id": 5,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        578,
+        771,
+        643,
+        836
+      ],
+      "relation": "Overlay",
+      "detail": "色卡",
+      "route": "色值与布局采样"
+    },
+    {
+      "id": 6,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        728,
+        771,
+        793,
+        836
+      ],
+      "relation": "Overlay",
+      "detail": "色卡",
+      "route": "色值与布局采样"
+    },
+    {
+      "id": 7,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        878,
+        771,
+        943,
+        836
+      ],
+      "relation": "Overlay",
+      "detail": "色卡",
+      "route": "色值与布局采样"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "H06H",
+  "scene": "混合干扰",
+  "difficulty": "高",
+  "case": "标识文字与叠加水印",
+  "source_type": "原成片人工框",
+  "sources": [
+    "messi5.jpg"
+  ],
+  "note": "右下角媒体标识为正例，球衣广告和球徽为干扰",
+  "width": 548,
+  "height": 342,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        548,
+        342
+      ],
+      "relation": "Window",
+      "detail": "",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T05",
+      "name": "图形标识",
+      "bbox_xyxy": [
+        440,
+        300,
+        482,
+        338
+      ],
+      "relation": "Overlay",
+      "detail": "",
+      "route": "图标前景分离"
+    },
+    {
+      "id": 3,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        481,
+        306,
+        538,
+        317
+      ],
+      "relation": "Overlay",
+      "detail": "",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 4,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        481,
+        317,
+        539,
+        325
+      ],
+      "relation": "Overlay",
+      "detail": "",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

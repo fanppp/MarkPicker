@@ -1,0 +1,71 @@
+{
+  "id": "D07M",
+  "scene": "签名组合",
+  "difficulty": "中",
+  "case": "签名图标日期",
+  "source_type": "合成示意",
+  "sources": [
+    "local0.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        392,
+        634,
+        688,
+        725
+      ],
+      "relation": "Overlay",
+      "detail": "Sky Lee",
+      "route": "精细抠图保留笔画"
+    },
+    {
+      "id": 3,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        375,
+        745,
+        707,
+        768
+      ],
+      "relation": "Overlay",
+      "detail": "PHOTOGRAPHY    /    2026",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 4,
+      "category": "T05",
+      "name": "图形标识",
+      "bbox_xyxy": [
+        188,
+        635,
+        299,
+        703
+      ],
+      "relation": "Overlay",
+      "detail": "山峰图标",
+      "route": "图标前景分离"
+    }
+  ]
+}

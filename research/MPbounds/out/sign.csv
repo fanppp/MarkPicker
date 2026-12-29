@@ -1,0 +1,16 @@
+case,method,alpha_mae,worst_rgb_mae,worst_rgb_p95,outside_alpha
+leafhistorical,white,0.0687,17.5116,58.995,0.0486
+leafhistorical,cf,0.2541,41.1542,91.5458,0.0568
+leafhistorical,vit,0.1298,21.3729,88.3405,0.0241
+leafhistorical,loose,0.1242,21.0535,91.1368,0.0243
+leafhistorical,local,0.0569,14.5132,54.7049,0.0392
+grasshistorical,white,0.0988,25.1843,68.7632,0.0663
+grasshistorical,cf,0.2606,46.9214,101.2989,0.0762
+grasshistorical,vit,0.1866,49.4428,112.5646,0.0141
+grasshistorical,loose,0.1843,67.6374,130.1364,0.0141
+grasshistorical,local,0.0996,25.3902,80.0604,0.1045
+skyhistorical,white,0.0276,7.0374,18.0405,0.008
+skyhistorical,cf,0.3082,43.3313,69.0506,0.0224
+skyhistorical,vit,0.2245,32.2408,57.4455,0.0486
+skyhistorical,loose,0.2173,31.59,54.2648,0.0481
+skyhistorical,local,0.0244,6.2119,15.7375,0.0025

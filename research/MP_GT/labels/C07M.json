@@ -1,0 +1,71 @@
+{
+  "id": "C07M",
+  "scene": "杂志排版",
+  "difficulty": "中",
+  "case": "主副标题正文",
+  "source_type": "合成示意",
+  "sources": [
+    "home.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        159,
+        122,
+        933,
+        306
+      ],
+      "relation": "Overlay",
+      "detail": "FOCUS",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 3,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        116,
+        662,
+        464,
+        697
+      ],
+      "relation": "Overlay",
+      "detail": "THE DAILY EDIT",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 4,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        148,
+        735,
+        433,
+        757
+      ],
+      "relation": "Overlay",
+      "detail": "ISSUE 08   /   JUNE 2026",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

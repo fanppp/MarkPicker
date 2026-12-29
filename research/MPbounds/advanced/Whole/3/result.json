@@ -1,0 +1,160 @@
+{
+  "file": "3.jpg",
+  "size": [
+    1328,
+    1920
+  ],
+  "sha": "77fea6fddc0144d72b33251b2f74d36e8fb52c5a1036ab7f8ba5b75d77b3aa3e",
+  "geom": {
+    "photo": [
+      0,
+      0,
+      1328,
+      1772
+    ],
+    "fields": [],
+    "has_layer": true,
+    "edit": null
+  },
+  "visual": {
+    "photo": [
+      0,
+      0,
+      1328,
+      1920
+    ],
+    "fields": [
+      {
+        "box": [
+          1155,
+          1797,
+          1275,
+          1829
+        ],
+        "text": "XMAGE",
+        "score": 0.9987594246864319
+      },
+      {
+        "box": [
+          54,
+          1825,
+          571,
+          1867
+        ],
+        "text": "HUAWEI Mate80 Pro Max",
+        "score": 0.9301205135527111
+      },
+      {
+        "box": [
+          987,
+          1834,
+          1274,
+          1862
+        ],
+        "text": "24mm F1.4 1/50s ISO125",
+        "score": 0.9382545920935544
+      },
+      {
+        "box": [
+          1080,
+          1864,
+          1273,
+          1889
+        ],
+        "text": "2026/12/25 09:44",
+        "score": 0.9887061230838299
+      }
+    ],
+    "has_layer": true,
+    "edit": {
+      "box": [
+        54,
+        1825,
+        571,
+        1867
+      ],
+      "text": "HUAWEI Mate80 Pro Max",
+      "score": 0.9301205135527111
+    }
+  },
+  "candidates": [
+    [
+      0.84376,
+      "more-0"
+    ],
+    [
+      1.30899,
+      "more-3"
+    ],
+    [
+      1.39336,
+      "more-4"
+    ],
+    [
+      2.14373,
+      "more-2"
+    ],
+    [
+      2.43476,
+      "more-1"
+    ]
+  ],
+  "match": {
+    "source": "more-0",
+    "distance": 0.84376,
+    "result": {
+      "photo": [
+        0,
+        0,
+        1440,
+        1440
+      ],
+      "fields": [],
+      "has_layer": true,
+      "edit": null
+    }
+  },
+  "geoedit": {
+    "box": [
+      54,
+      1825,
+      517,
+      42
+    ],
+    "text": "HUAWEI Mate80 Pro Max",
+    "ocr_confidence": 0.9301205135527111,
+    "location": "frame",
+    "color": [
+      1,
+      1,
+      1
+    ],
+    "replacement": "LUMEN 2026"
+  },
+  "hybrid": "geo",
+  "aspect": {
+    "size": [
+      1328,
+      2361
+    ],
+    "scale_y": 1.2488713318284423,
+    "crop_retained": 0.8006
+  },
+  "retedit": {
+    "box": [
+      624,
+      1456,
+      184,
+      77
+    ],
+    "text": "2026",
+    "ocr_confidence": 0.99864462018013,
+    "location": "frame",
+    "color": [
+      255,
+      252,
+      250
+    ],
+    "replacement": "LUMEN 2026"
+  }
+}

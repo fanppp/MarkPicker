@@ -1,0 +1,85 @@
+{
+  "id": "E04M",
+  "scene": "几何图形",
+  "difficulty": "中",
+  "case": "多环分隔线",
+  "source_type": "合成示意",
+  "sources": [
+    "rubberwhale1.png"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        221,
+        265,
+        592,
+        636
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 3,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        254,
+        249,
+        657,
+        652
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 4,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        287,
+        233,
+        722,
+        668
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 5,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        70,
+        450,
+        1011,
+        454
+      ],
+      "relation": "Overlay",
+      "detail": "矩形",
+      "route": "轮廓拟合"
+    }
+  ]
+}

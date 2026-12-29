@@ -1,0 +1,121 @@
+{
+  "file": "2.jpg",
+  "size": [
+    1440,
+    1920
+  ],
+  "sha": "258be4aaed29d3ca0263fe9de81864a8a2c8a3815a8523667df74b2592047416",
+  "geom": {
+    "photo": [
+      0,
+      0,
+      1440,
+      1920
+    ],
+    "fields": [],
+    "has_layer": false,
+    "edit": null
+  },
+  "visual": {
+    "photo": [
+      0,
+      0,
+      1440,
+      1920
+    ],
+    "fields": [
+      {
+        "box": [
+          59,
+          1810,
+          135,
+          1886
+        ],
+        "text": "O",
+        "score": 0.8611629605293274
+      },
+      {
+        "box": [
+          145,
+          1827,
+          810,
+          1869
+        ],
+        "text": "HUAWEI Mate8O Pro Max I XMAGE",
+        "score": 0.8804913790061556
+      }
+    ],
+    "has_layer": true,
+    "edit": {
+      "box": [
+        145,
+        1827,
+        810,
+        1869
+      ],
+      "text": "HUAWEI Mate8O Pro Max I XMAGE",
+      "score": 0.8804913790061556
+    }
+  },
+  "candidates": [
+    [
+      0.66667,
+      "more-5"
+    ]
+  ],
+  "match": {
+    "source": "more-5",
+    "distance": 0.66667,
+    "result": {
+      "photo": [
+        0,
+        0,
+        1440,
+        1920
+      ],
+      "fields": [
+        {
+          "box": [
+            176,
+            1833,
+            373,
+            1865
+          ],
+          "text": "iPhone 17 Pro",
+          "score": 0.9919636295391963
+        },
+        {
+          "box": [
+            1264,
+            1831,
+            1386,
+            1867
+          ],
+          "text": "极影相机",
+          "score": 0.9932079762220383
+        }
+      ],
+      "has_layer": true,
+      "edit": {
+        "box": [
+          176,
+          1833,
+          373,
+          1865
+        ],
+        "text": "iPhone 17 Pro",
+        "score": 0.9919636295391963
+      }
+    }
+  },
+  "geoedit": null,
+  "hybrid": "vis",
+  "aspect": {
+    "size": [
+      1440,
+      2400
+    ],
+    "scale_y": 1.25,
+    "crop_retained": 0.8
+  }
+}

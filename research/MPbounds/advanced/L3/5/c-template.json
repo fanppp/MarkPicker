@@ -1,0 +1,60 @@
+{
+  "size": [
+    3312,
+    4828
+  ],
+  "photo_window": [
+    121,
+    121,
+    3191,
+    4217
+  ],
+  "edge_scores": [
+    0.9271070615034168,
+    0.846875,
+    0.929384965831435,
+    0.8453125
+  ],
+  "fields_1920": [
+    {
+      "box": [
+        350,
+        1761,
+        618,
+        34
+      ],
+      "text": "HUAWEIMate8OProMaxIXMAGE",
+      "ocr_confidence": 0.9499564046661059,
+      "location": "frame",
+      "color": [
+        5,
+        5,
+        5
+      ],
+      "replacement": "HUAWEIMate9OProMaxIXMAGE"
+    },
+    {
+      "box": [
+        423,
+        1813,
+        472,
+        24
+      ],
+      "text": "24mm F1.4 1/50sISO125 1 2026/12/2509:44",
+      "ocr_confidence": 0.9287970860799154,
+      "location": "frame",
+      "color": [
+        151,
+        151,
+        151
+      ],
+      "replacement": "35mm F2.5 2/61sISO236 2 3137/23/3610:55"
+    }
+  ],
+  "working_size": [
+    1317,
+    1920
+  ],
+  "asset": "c-layer.png",
+  "edits": 2
+}

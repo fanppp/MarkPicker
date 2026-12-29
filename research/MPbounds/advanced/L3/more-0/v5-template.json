@@ -1,0 +1,225 @@
+{
+  "size": [
+    1440,
+    1627
+  ],
+  "photo_window": [
+    0,
+    0,
+    1440,
+    1440
+  ],
+  "edge_scores": [
+    0.14583333333333334,
+    0.23572744014732966,
+    0.9333333333333333,
+    0.17495395948434622
+  ],
+  "fields_1920": [
+    {
+      "box": [
+        624,
+        1456,
+        184,
+        77
+      ],
+      "text": "2026",
+      "ocr_confidence": 0.99864462018013,
+      "location": "frame",
+      "color": [
+        255,
+        252,
+        250
+      ],
+      "replacement": "3137"
+    },
+    {
+      "box": [
+        36,
+        1488,
+        174,
+        36
+      ],
+      "text": "Iwoeix",
+      "ocr_confidence": 0.8039982368548712,
+      "location": "frame",
+      "color": [
+        255,
+        248,
+        243
+      ]
+    },
+    {
+      "box": [
+        214,
+        1488,
+        43,
+        36
+      ],
+      "text": "17",
+      "ocr_confidence": 0.9993581473827362,
+      "location": "frame",
+      "color": [
+        255,
+        240,
+        231
+      ],
+      "replacement": "28"
+    },
+    {
+      "box": [
+        262,
+        1487,
+        89,
+        38
+      ],
+      "text": "Ultra",
+      "ocr_confidence": 0.999318528175354,
+      "location": "frame",
+      "color": [
+        255,
+        239,
+        236
+      ]
+    },
+    {
+      "box": [
+        1108,
+        1486,
+        298,
+        39
+      ],
+      "text": "2026.02.17 00:01",
+      "ocr_confidence": 0.9855638928711414,
+      "location": "frame",
+      "color": [
+        255,
+        237,
+        228
+      ]
+    },
+    {
+      "box": [
+        588,
+        1520,
+        261,
+        83
+      ],
+      "text": "会更好",
+      "ocr_confidence": 0.9609270095825195,
+      "location": "frame",
+      "color": [
+        255,
+        248,
+        245
+      ]
+    },
+    {
+      "box": [
+        35,
+        1546,
+        82,
+        29
+      ],
+      "text": "35mm",
+      "ocr_confidence": 0.9994620084762573,
+      "location": "frame",
+      "color": [
+        255,
+        215,
+        196
+      ],
+      "replacement": "46mm"
+    },
+    {
+      "box": [
+        124,
+        1544,
+        80,
+        32
+      ],
+      "text": "f/1.44",
+      "ocr_confidence": 0.9980712334314982,
+      "location": "frame",
+      "color": [
+        255,
+        213,
+        198
+      ],
+      "replacement": "f/2.55"
+    },
+    {
+      "box": [
+        214,
+        1547,
+        105,
+        26
+      ],
+      "text": "1/3800s",
+      "ocr_confidence": 0.9993138909339905,
+      "location": "frame",
+      "color": [
+        255,
+        210,
+        201
+      ]
+    },
+    {
+      "box": [
+        326,
+        1546,
+        85,
+        29
+      ],
+      "text": "ISO50",
+      "ocr_confidence": 0.9686888217926025,
+      "location": "frame",
+      "color": [
+        255,
+        206,
+        201
+      ],
+      "replacement": "ISO61"
+    },
+    {
+      "box": [
+        1116,
+        1545,
+        140,
+        32
+      ],
+      "text": "40°2′43\"N",
+      "ocr_confidence": 0.8999526898066202,
+      "location": "frame",
+      "color": [
+        255,
+        215,
+        204
+      ],
+      "replacement": "51°3′54\"N"
+    },
+    {
+      "box": [
+        1258,
+        1544,
+        150,
+        34
+      ],
+      "text": "116°18′41\"E",
+      "ocr_confidence": 0.9224219538948752,
+      "location": "frame",
+      "color": [
+        255,
+        215,
+        202
+      ],
+      "replacement": "227°29′52\"E"
+    }
+  ],
+  "working_size": [
+    1440,
+    1627
+  ],
+  "asset": "v5-layer.png",
+  "edits": 7
+}

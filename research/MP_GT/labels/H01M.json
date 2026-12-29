@@ -1,0 +1,14 @@
+{
+  "id": "H01M",
+  "scene": "无水印",
+  "difficulty": "中",
+  "case": "建筑",
+  "source_type": "负样本人工判读",
+  "sources": [
+    "home.jpg"
+  ],
+  "note": "忽略实物与环境中的文字、图形及边框",
+  "width": 512,
+  "height": 384,
+  "regions": []
+}

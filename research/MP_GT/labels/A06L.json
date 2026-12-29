@@ -1,0 +1,71 @@
+{
+  "id": "A06L",
+  "scene": "胶片",
+  "difficulty": "低",
+  "case": "黑框齿孔",
+  "source_type": "合成示意",
+  "sources": [
+    "rubberwhale1.png"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "排除窗口",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 2,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        82,
+        18,
+        998,
+        882
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 3,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        17,
+        20,
+        64,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "连续齿孔",
+      "route": "整块保留，需要编辑时再做轮廓拟合"
+    },
+    {
+      "id": 4,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        1014,
+        20,
+        1061,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "连续齿孔",
+      "route": "整块保留，需要编辑时再做轮廓拟合"
+    }
+  ]
+}

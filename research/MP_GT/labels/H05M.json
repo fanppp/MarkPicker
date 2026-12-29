@@ -1,0 +1,14 @@
+{
+  "id": "H05M",
+  "scene": "实物边框",
+  "difficulty": "中",
+  "case": "建筑围边",
+  "source_type": "负样本人工判读",
+  "sources": [
+    "china.jpg"
+  ],
+  "note": "建筑外沿与窗框",
+  "width": 640,
+  "height": 427,
+  "regions": []
+}

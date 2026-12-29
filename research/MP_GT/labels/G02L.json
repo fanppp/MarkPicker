@@ -1,0 +1,43 @@
+{
+  "id": "G02L",
+  "scene": "渐隐",
+  "difficulty": "低",
+  "case": "单方向",
+  "source_type": "合成示意",
+  "sources": [
+    "graf1.png"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        176,
+        557,
+        917,
+        693
+      ],
+      "relation": "Overlay",
+      "detail": "LUMINA",
+      "route": "精细抠图保留笔画"
+    }
+  ]
+}

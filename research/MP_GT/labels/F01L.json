@@ -1,0 +1,113 @@
+{
+  "id": "F01L",
+  "scene": "春节",
+  "difficulty": "低",
+  "case": "红底栏",
+  "source_type": "原成片人工框",
+  "sources": [
+    "local7.jpg"
+  ],
+  "note": "",
+  "width": 1440,
+  "height": 1627,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1440,
+        1440
+      ],
+      "relation": "Window",
+      "detail": "",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        1440,
+        1440,
+        1627
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 3,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        34,
+        1483,
+        173,
+        1531
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "整块保留，需要编辑时再做匹配字标资源或分离"
+    },
+    {
+      "id": 4,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        178,
+        1483,
+        322,
+        1531
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "整块保留，需要编辑时再做OCR与内置字体近似匹配"
+    },
+    {
+      "id": 5,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        29,
+        1545,
+        422,
+        1584
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "整块保留，需要编辑时再做OCR与内置字体近似匹配"
+    },
+    {
+      "id": 6,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        581,
+        1459,
+        854,
+        1622
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "整块保留，需要编辑时再做精细抠图保留笔画"
+    },
+    {
+      "id": 7,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        1104,
+        1483,
+        1411,
+        1584
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "整块保留，需要编辑时再做OCR与内置字体近似匹配"
+    }
+  ]
+}

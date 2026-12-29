@@ -1,0 +1,71 @@
+{
+  "id": "A02H",
+  "scene": "创意画框",
+  "difficulty": "高",
+  "case": "偏置窗口与多处装饰",
+  "source_type": "合成示意",
+  "sources": [
+    "home.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "排除窗口",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 2,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        50,
+        110,
+        790,
+        850
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 3,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        832,
+        72,
+        1008,
+        248
+      ],
+      "relation": "Frame",
+      "detail": "花饰",
+      "route": "整块保留，需要编辑时再做提取装饰素材"
+    },
+    {
+      "id": 4,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        902,
+        469,
+        943,
+        652
+      ],
+      "relation": "Frame",
+      "detail": "BLOOM",
+      "route": "整块保留，需要编辑时再做OCR与内置字体近似匹配"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "F07M",
+  "scene": "插画",
+  "difficulty": "中",
+  "case": "多角装饰",
+  "source_type": "合成示意",
+  "sources": [
+    "home.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        82,
+        695,
+        193,
+        763
+      ],
+      "relation": "Overlay",
+      "detail": "山峰图标",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 3,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        64,
+        623,
+        134,
+        693
+      ],
+      "relation": "Overlay",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 4,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        872,
+        93,
+        983,
+        161
+      ],
+      "relation": "Overlay",
+      "detail": "山峰图标",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 5,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        854,
+        21,
+        924,
+        91
+      ],
+      "relation": "Overlay",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 6,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        892,
+        722,
+        1003,
+        790
+      ],
+      "relation": "Overlay",
+      "detail": "山峰图标",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 7,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        874,
+        650,
+        944,
+        720
+      ],
+      "relation": "Overlay",
+      "detail": "花饰",
+      "route": "提取装饰素材"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "D02H",
+  "scene": "品牌字标",
+  "difficulty": "高",
+  "case": "连写变形",
+  "source_type": "合成示意",
+  "sources": [
+    "rubberwhale1.png"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        428,
+        686,
+        650,
+        780
+      ],
+      "relation": "Overlay",
+      "detail": "Aurora",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 3,
+      "category": "T05",
+      "name": "图形标识",
+      "bbox_xyxy": [
+        256,
+        695,
+        367,
+        763
+      ],
+      "relation": "Overlay",
+      "detail": "山峰图标",
+      "route": "图标前景分离"
+    }
+  ]
+}

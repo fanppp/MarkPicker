@@ -1,0 +1,37 @@
+{
+  "size": [
+    1440,
+    1920
+  ],
+  "detector": [
+    [
+      31,
+      1785,
+      803,
+      115,
+      0.5299724340438843
+    ]
+  ],
+  "bands": [],
+  "fields": [
+    {
+      "box": [
+        149,
+        1829,
+        661,
+        40
+      ],
+      "text": "HUAWEI Mate8O Pro Max I XMAGE",
+      "score": 0.8751109612399134,
+      "replacement": "HUAWEI Mate9O Pro Max I XMAGE",
+      "color": [
+        255,
+        255,
+        255
+      ]
+    }
+  ],
+  "alpha_pixels": 12027,
+  "edits": 1,
+  "asset": "layer.png"
+}

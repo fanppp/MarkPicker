@@ -1,0 +1,60 @@
+{
+  "size": [
+    3072,
+    4096
+  ],
+  "photo_window": [
+    0,
+    0,
+    3072,
+    4096
+  ],
+  "edge_scores": [
+    0.29375,
+    0.1859375,
+    0.2916666666666667,
+    0.1796875
+  ],
+  "fields_1920": [
+    {
+      "box": [
+        355,
+        1727,
+        732,
+        40
+      ],
+      "text": "HUAWEI Mate8O Pro MaX I XMAGE",
+      "ocr_confidence": 0.8819580489191515,
+      "location": "overlay",
+      "color": [
+        255,
+        254,
+        254
+      ],
+      "replacement": "HUAWEI Mate9O Pro MaX I XMAGE"
+    },
+    {
+      "box": [
+        567,
+        1788,
+        308,
+        28
+      ],
+      "text": "24mmF1.41/50sISO125",
+      "ocr_confidence": 0.9559517941976848,
+      "location": "overlay",
+      "color": [
+        247,
+        241,
+        233
+      ],
+      "replacement": "35mmF2.52/61sISO236"
+    }
+  ],
+  "working_size": [
+    1440,
+    1920
+  ],
+  "asset": "b-layer.png",
+  "edits": 2
+}

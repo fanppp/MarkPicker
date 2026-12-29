@@ -1,0 +1,43 @@
+{
+  "id": "D03M",
+  "scene": "英文签名",
+  "difficulty": "中",
+  "case": "图内签名",
+  "source_type": "合成示意",
+  "sources": [
+    "chicky_512.png"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        330,
+        765,
+        750,
+        841
+      ],
+      "relation": "Overlay",
+      "detail": "M. Walker",
+      "route": "精细抠图保留笔画"
+    }
+  ]
+}

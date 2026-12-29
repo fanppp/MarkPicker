@@ -1,0 +1,58 @@
+{
+  "size": [
+    1440,
+    1920
+  ],
+  "detector": [],
+  "bands": [
+    {
+      "side": "top",
+      "pixels": 371,
+      "color": [
+        9,
+        7,
+        3
+      ]
+    },
+    {
+      "side": "bottom",
+      "pixels": 442,
+      "color": [
+        7,
+        4,
+        1
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "box": [
+        174,
+        1831,
+        199,
+        36
+      ],
+      "text": "iPhone 17 Pro",
+      "score": 0.9278775636966412,
+      "replacement": "iPhone 28 Pro",
+      "color": [
+        17,
+        6,
+        0
+      ]
+    },
+    {
+      "box": [
+        1265,
+        1829,
+        122,
+        39
+      ],
+      "text": "极影相机",
+      "score": 0.9954645037651062
+    }
+  ],
+  "alpha_pixels": 550382,
+  "edits": 1,
+  "asset": "layer.png"
+}

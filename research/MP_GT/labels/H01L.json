@@ -1,0 +1,14 @@
+{
+  "id": "H01L",
+  "scene": "无水印",
+  "difficulty": "低",
+  "case": "风景",
+  "source_type": "负样本人工判读",
+  "sources": [
+    "local13.jpg"
+  ],
+  "note": "忽略实物与环境中的文字、图形及边框",
+  "width": 1440,
+  "height": 2400,
+  "regions": []
+}

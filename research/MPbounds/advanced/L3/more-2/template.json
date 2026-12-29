@@ -1,0 +1,60 @@
+{
+  "size": [
+    1920,
+    1796
+  ],
+  "detector": [],
+  "bands": [
+    {
+      "side": "top",
+      "pixels": 70,
+      "color": [
+        124,
+        9,
+        26
+      ]
+    },
+    {
+      "side": "right",
+      "pixels": 70,
+      "color": [
+        124,
+        9,
+        26
+      ]
+    },
+    {
+      "side": "bottom",
+      "pixels": 159,
+      "color": [
+        124,
+        9,
+        26
+      ]
+    },
+    {
+      "side": "left",
+      "pixels": 70,
+      "color": [
+        124,
+        9,
+        26
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "box": [
+        915,
+        1708,
+        91,
+        29
+      ],
+      "text": "极影相机",
+      "score": 0.9970167130231857
+    }
+  ],
+  "alpha_pixels": 49868,
+  "edits": 0,
+  "asset": "layer.png"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "H04L",
+  "scene": "实物艺术字",
+  "difficulty": "低",
+  "case": "纸面数字（替代）",
+  "source_type": "负样本人工判读",
+  "sources": [
+    "sudoku.png"
+  ],
+  "note": "纸面印刷数字替代手写签名",
+  "width": 558,
+  "height": 563,
+  "regions": []
+}

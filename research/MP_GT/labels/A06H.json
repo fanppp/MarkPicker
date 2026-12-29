@@ -1,0 +1,127 @@
+{
+  "id": "A06H",
+  "scene": "胶片",
+  "difficulty": "高",
+  "case": "漏光颗粒与破损",
+  "source_type": "合成示意",
+  "sources": [
+    "baboon.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "排除窗口",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 2,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        82,
+        18,
+        998,
+        882
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 3,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        17,
+        20,
+        64,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "连续齿孔",
+      "route": "整块保留，需要编辑时再做轮廓拟合"
+    },
+    {
+      "id": 4,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        1014,
+        20,
+        1061,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "连续齿孔",
+      "route": "整块保留，需要编辑时再做轮廓拟合"
+    },
+    {
+      "id": 5,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        67,
+        334,
+        78,
+        569
+      ],
+      "relation": "Frame",
+      "detail": "PORTRA 400   ▸   28   2026.05.06",
+      "route": "整块保留，需要编辑时再做OCR与内置字体近似匹配"
+    },
+    {
+      "id": 6,
+      "category": "T10",
+      "name": "复杂纹理特效",
+      "bbox_xyxy": [
+        0,
+        0,
+        417,
+        859
+      ],
+      "relation": "Cross",
+      "detail": "漏光",
+      "route": "专项处理或人工确认"
+    },
+    {
+      "id": 7,
+      "category": "T10",
+      "name": "复杂纹理特效",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Cross",
+      "detail": "颗粒",
+      "route": "专项处理或人工确认"
+    },
+    {
+      "id": 8,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        964,
+        0,
+        1011,
+        900
+      ],
+      "relation": "Cross",
+      "detail": "破损",
+      "route": "提取装饰素材"
+    }
+  ]
+}

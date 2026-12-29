@@ -1,0 +1,85 @@
+{
+  "id": "B04L",
+  "scene": "OPPO哈苏",
+  "difficulty": "低",
+  "case": "纯色参数栏",
+  "source_type": "合成示意",
+  "sources": [
+    "local13.jpg"
+  ],
+  "note": "品牌排版模拟，未使用厂商模板",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        718,
+        1080,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "排除窗口",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 2,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        718
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 3,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        97,
+        793,
+        388,
+        827
+      ],
+      "relation": "Frame",
+      "detail": "OPPO Find X7",
+      "route": "整块保留，需要编辑时再做匹配字标资源或分离"
+    },
+    {
+      "id": 4,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        509,
+        801,
+        660,
+        818
+      ],
+      "relation": "Frame",
+      "detail": "HASSELBLAD",
+      "route": "整块保留，需要编辑时再做匹配字标资源或分离"
+    },
+    {
+      "id": 5,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        726,
+        798,
+        994,
+        821
+      ],
+      "relation": "Frame",
+      "detail": "50 mm   f/1.8   1/250 s",
+      "route": "整块保留，需要编辑时再做OCR与内置字体近似匹配"
+    }
+  ]
+}

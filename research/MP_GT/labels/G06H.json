@@ -1,0 +1,99 @@
+{
+  "id": "G06H",
+  "scene": "共存",
+  "difficulty": "高",
+  "case": "多重叠加",
+  "source_type": "合成示意",
+  "sources": [
+    "local13.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T05",
+      "name": "图形标识",
+      "bbox_xyxy": [
+        98,
+        128,
+        209,
+        196
+      ],
+      "relation": "Overlay",
+      "detail": "山峰图标",
+      "route": "图标前景分离"
+    },
+    {
+      "id": 3,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        727,
+        750,
+        977,
+        792
+      ],
+      "relation": "Overlay",
+      "detail": "© STUDIO",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 4,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        566,
+        698,
+        868,
+        803
+      ],
+      "relation": "Overlay",
+      "detail": "Michael",
+      "route": "精细抠图保留笔画"
+    },
+    {
+      "id": 5,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        804,
+        117,
+        930,
+        143
+      ],
+      "relation": "Overlay",
+      "detail": "2026.06",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 6,
+      "category": "T05",
+      "name": "图形标识",
+      "bbox_xyxy": [
+        670,
+        600,
+        941,
+        871
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "图标前景分离"
+    }
+  ]
+}

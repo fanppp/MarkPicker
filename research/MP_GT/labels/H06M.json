@@ -1,0 +1,43 @@
+{
+  "id": "H06M",
+  "scene": "混合干扰",
+  "difficulty": "中",
+  "case": "包装与签名",
+  "source_type": "合成示意",
+  "sources": [
+    "box_in_scene.png"
+  ],
+  "note": "忽略实物与环境中的文字、图形及边框",
+  "width": 512,
+  "height": 384,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        512,
+        384
+      ],
+      "relation": "Window",
+      "detail": "",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        187,
+        308,
+        376,
+        352
+      ],
+      "relation": "Overlay",
+      "detail": "M. Taylor",
+      "route": "精细抠图保留笔画"
+    }
+  ]
+}

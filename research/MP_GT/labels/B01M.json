@@ -1,0 +1,85 @@
+{
+  "id": "B01M",
+  "scene": "华为XMAGE",
+  "difficulty": "中",
+  "case": "照片内双行参数",
+  "source_type": "原成片人工框",
+  "sources": [
+    "local6.jpg"
+  ],
+  "note": "",
+  "width": 1500,
+  "height": 2000,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1500,
+        2000
+      ],
+      "relation": "Window",
+      "detail": "",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        365,
+        1795,
+        580,
+        1845
+      ],
+      "relation": "Overlay",
+      "detail": "",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 3,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        580,
+        1795,
+        920,
+        1845
+      ],
+      "relation": "Overlay",
+      "detail": "",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 4,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        950,
+        1795,
+        1135,
+        1845
+      ],
+      "relation": "Overlay",
+      "detail": "",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 5,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        585,
+        1855,
+        920,
+        1895
+      ],
+      "relation": "Overlay",
+      "detail": "",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MarkPicker · 文字编辑实测</title><style>
+*{box-sizing:border-box}body{margin:auto;max-width:1540px;padding:2vw 3vw;color:#1b2532;font:15px/1.6 "Microsoft YaHei",sans-serif;background:#f5f6f8}h1,h2,p{margin:6px 0 12px}h1{font-size:29px}h2{font-size:20px}small,footer{color:#5d6778}b{color:#ab1f2a}section{margin:18px 0;padding:20px;background:white;border-radius:12px}header,.nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}button,select,a{font:inherit;color:#334155;border-radius:7px;border:1px solid #ddd;background:white;padding:7px 12px;text-decoration:none;cursor:pointer}select{max-width:100%}button:hover,a:hover,.on{background:#971827;color:white}#photos,#zoom,#score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}#zoom{grid-template-columns:1fr 1fr}figure{margin:0;min-width:0}figure img{display:block;width:100%;height:clamp(220px,31vw,520px);object-fit:contain;background:#f1f2f4;cursor:zoom-in}figcaption{font-weight:bold;margin:8px 0}canvas{width:100%;height:118px;object-fit:contain;background:#eceff3}strong{font-size:24px;display:block}article{min-width:0;overflow-wrap:anywhere}summary{cursor:pointer}dialog{max-width:96vw;max-height:96vh;padding:4px;border:none}dialog img{max-width:90vw;max-height:90vh;display:block;cursor:zoom-out}dialog::backdrop{background:#111c}#rows{margin-top:15px}#rows>div{padding:14px 0;border-top:1px solid #eee}.bad{color:#b32228}.ok{color:#197655}#figs a{padding:0;border:0}#mode{margin-top:12px}@media(max-width:900px){#photos,#score{grid-template-columns:1fr 1fr}#zoom{grid-template-columns:1fr}canvas{height:95px}}
+</style><header><b>MarkPicker　/　文字编辑实测</b><a style="margin-left:auto" href="逐框读回.csv">下载逐框数据</a></header><h1>水印改字后，内容和排版保留了多少？</h1>
+<p>先看真实日期水印，再用下拉菜单查看全部案例。所有结果都来自离线运行。点击图片查看整图。</p>
+<section><div class="nav"><button onclick="go(-1)">上一张</button><select id="pick"></select><button onclick="go(1)">下一张</button><label><input type="checkbox" id="only">仅看当前模式有读回差异的整图</label><small id="count"></small></div><div class="nav" id="mode"></div>
+<p id="intro"></p><div id="photos"></div><h2 style="margin-top:22px">逐框检查</h2><div id="rows"></div></section>
+<section><h2>统一压力测试 · 90 个普通文字区域</h2><div id="score"></div><p>所有普通文字框统一改写为 MAY 2027，再换成 Times New Roman。长句使用 A WALK BY THE LAKE IN MAY 2027。统一文案用于测试字形覆盖与排版，未按字段含义生成文字。日期中文测试单独展示，不计入批量统计。</p>
+<details open><summary>实验条件与局限</summary><p>窗口、位置和类别由人工或合成标注给定。原文识别使用 PP-OCRv5，日期样本重新运行，其余复用已保存的识别和匹配结果。原文沿用此前的字形重排。改字根据已有方向、位置与采样色，在原框内等比缩放、左对齐、垂直居中。光效、斜排和字距没有单独建模。</p><p>每次更换内容均从干净目标照片与已提取素材重组成片，不涂抹原图。用 PP-OCRv4 从导出整图的已知框读回，忽略空白，其余字符逐字比较。原文模式对照的是首次识别文本，未校验参考图真值。未识别或缺字均计入未通过。读回差异既可能来自渲染，也可能来自复核模型。字高为合成前文字层的墨迹高度，未计窗口遮挡。</p></details></section>
+<dialog id="light" onclick="this.close()"><img id="big"></dialog><script>
+const [db,rows]=DATAJSON,$=s=>document.getElementById(s),keys=Object.keys(db),labels={custom:'改日期',kai:'换楷体',zhlong:'增加地点',base:'原文重建',edit:'统一改字',switch:'统一换字体',long:'英文长句'},batch=['base','edit','switch','long'],special=['custom','kai','zhlong'];
+let id=keys[0],mode='custom',active=keys,serial=0;
+const get=(k,m)=>rows.filter(x=>x.id===k&&x.mode===m);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+function go(n){if(active.length){id=active[(active.indexOf(id)+active.length+n)%active.length];show()}}
+function show(){
+ if(!db[id].sets.includes(mode))mode='edit';
+ const token=++serial;
+ active=keys.filter(k=>!$('only').checked||get(k,mode).some(x=>!x.exact));
+ if(!active.includes(id)&&active.length)id=active[0];
+ if(!active.length){$('only').checked=false;active=keys;alert('该模式下没有读回差异。')}
+ $('pick').innerHTML=active.map(k=>'<option value="'+k+'">'+esc(db[k].title)+'</option>').join('');$('pick').value=id;
+ $('count').textContent=(active.indexOf(id)+1)+' / '+active.length+'　'+db[id].kind;
+ $('mode').innerHTML=(id===keys[0]?[...special,...batch]:batch).map(m=>'<button data-m="'+m+'" class="'+(m===mode?'on':'')+'">'+labels[m]+'</button>').join('');
+ $('mode').querySelectorAll('button').forEach(el=>el.onclick=()=>{mode=el.dataset.m;show()});
+ let prev=({kai:'custom',zhlong:'custom',switch:'edit',base:'edit'})[mode]||'base';
+ $('intro').textContent=mode==='base'?'原文重建在最右侧，可与改字输出比较。':mode==='kai'||mode==='switch'?'右侧两张使用相同的新文字，替换字体并重新适配原框。':'右侧两张使用相同目标照片，比较原框中的排版变化。';
+ let path=id+'/';
+ $('photos').innerHTML=['input','target',prev,mode].map((m,i)=>'<figure><figcaption>'+(['参考成片','目标照片'][i]||labels[m])+'</figcaption><img alt="整图" src="'+path+m+'.webp"></figure>').join('');
+ $('photos').querySelectorAll('img').forEach(im=>im.onclick=()=>{$('big').src=im.src;$('light').showModal()});
+ $('rows').innerHTML='';
+ get(id,mode).forEach((e,j)=>{
+ let div=document.createElement('div');div.innerHTML='<b>区域 '+(j+1)+'</b>　原始识别　'+esc(e.source||'未识别')+'<div class="crops" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px"></div>';$('rows').append(div);
+ for(let variant of [prev,mode]){
+ let row=get(id,variant)[j],a=document.createElement('article');div.lastChild.append(a);
+ a.innerHTML='<figcaption>'+labels[variant]+' · '+esc(row.font||row.status)+' · 字高 '+row.ink_height+' px</figcaption><canvas></canvas>写入　'+esc(row.expected||'无')+'<br>读回　'+esc(row.readback||'空')+'　<span class="'+(row.exact?'ok':'bad')+'">'+(row.exact?'一致':row.status==='已绘制'?'存在差异':row.status)+'</span>';
+ let im=new Image(),cv=a.querySelector('canvas'),[l,t,r,b]=row.bbox;im.onload=()=>{if(token!==serial)return;cv.width=r-l;cv.height=b-t;cv.getContext('2d').drawImage(im,l,t,r-l,b-t,0,0,r-l,b-t)};im.src=path+variant+'.webp'
+ }
+ })
+}
+$('pick').onchange=()=>{id=$('pick').value;show()};$('only').onchange=show;
+$('score').innerHTML=batch.map(k=>{let a=rows.filter(r=>r.mode===k),b=a.filter(r=>r.exact);return '<article>'+labels[k]+' · 读回一致<strong>'+b.length+' / '+a.length+'</strong><small>整张所有框一致 '+keys.filter(i=>get(i,k).every(x=>x.exact)).length+' / '+keys.length+'</small></article>'}).join('');show()
+</script></html>

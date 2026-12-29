@@ -1,0 +1,211 @@
+{
+  "id": "E02H",
+  "scene": "色号",
+  "difficulty": "高",
+  "case": "渐变与色号",
+  "source_type": "合成示意",
+  "sources": [
+    "aloeL.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        0,
+        734,
+        1080,
+        886
+      ],
+      "relation": "Overlay",
+      "detail": "渐变",
+      "route": "色值与布局采样"
+    },
+    {
+      "id": 3,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        46,
+        744,
+        235,
+        783
+      ],
+      "relation": "Overlay",
+      "detail": "色块",
+      "route": "色值与布局采样"
+    },
+    {
+      "id": 4,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        78,
+        800,
+        202,
+        822
+      ],
+      "relation": "Overlay",
+      "detail": "#F3AC64",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 5,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        57,
+        848,
+        222,
+        863
+      ],
+      "relation": "Overlay",
+      "detail": "RGB 243 172 100",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 6,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        310,
+        744,
+        499,
+        783
+      ],
+      "relation": "Overlay",
+      "detail": "色块",
+      "route": "色值与布局采样"
+    },
+    {
+      "id": 7,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        340,
+        800,
+        468,
+        822
+      ],
+      "relation": "Overlay",
+      "detail": "#CD5654",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 8,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        333,
+        848,
+        475,
+        863
+      ],
+      "relation": "Overlay",
+      "detail": "RGB 205 86 84",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 9,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        574,
+        744,
+        763,
+        783
+      ],
+      "relation": "Overlay",
+      "detail": "色块",
+      "route": "色值与布局采样"
+    },
+    {
+      "id": 10,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        605,
+        800,
+        730,
+        822
+      ],
+      "relation": "Overlay",
+      "detail": "#42374A",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 11,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        603,
+        848,
+        733,
+        863
+      ],
+      "relation": "Overlay",
+      "detail": "RGB 66 55 74",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 12,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        838,
+        744,
+        1027,
+        783
+      ],
+      "relation": "Overlay",
+      "detail": "色块",
+      "route": "色值与布局采样"
+    },
+    {
+      "id": 13,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        869,
+        800,
+        994,
+        822
+      ],
+      "relation": "Overlay",
+      "detail": "#20878A",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 14,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        855,
+        848,
+        1008,
+        863
+      ],
+      "relation": "Overlay",
+      "detail": "RGB 32 135 138",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

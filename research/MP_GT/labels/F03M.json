@@ -1,0 +1,71 @@
+{
+  "id": "F03M",
+  "scene": "圣诞",
+  "difficulty": "中",
+  "case": "雪花与树",
+  "source_type": "合成示意",
+  "sources": [
+    "graf1.png"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        336,
+        792,
+        729,
+        851
+      ],
+      "relation": "Overlay",
+      "detail": "Merry Christmas",
+      "route": "精细抠图保留笔画"
+    },
+    {
+      "id": 3,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        45,
+        460,
+        212,
+        737
+      ],
+      "relation": "Overlay",
+      "detail": "松树",
+      "route": "提取装饰素材"
+    },
+    {
+      "id": 4,
+      "category": "T10",
+      "name": "复杂纹理特效",
+      "bbox_xyxy": [
+        10,
+        33,
+        1019,
+        892
+      ],
+      "relation": "Overlay",
+      "detail": "飘雪",
+      "route": "专项处理或人工确认"
+    }
+  ]
+}

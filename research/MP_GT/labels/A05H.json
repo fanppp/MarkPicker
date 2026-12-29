@@ -1,0 +1,72 @@
+{
+  "id": "A05H",
+  "scene": "拍立得",
+  "difficulty": "高",
+  "case": "叠放与胶带",
+  "source_type": "合成示意",
+  "sources": [
+    "local13.jpg",
+    "home.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "排除窗口",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 2,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        119,
+        64,
+        981,
+        816
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度-8° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 3,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        102,
+        42,
+        978,
+        753
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度8° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 4,
+      "category": "T09",
+      "name": "装饰素材",
+      "bbox_xyxy": [
+        390,
+        35,
+        691,
+        106
+      ],
+      "relation": "Cross",
+      "detail": "矩形",
+      "route": "提取装饰素材"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+﻿case,rank,file,family,tracking_at72,weight,blur,source_softIoU,edit_top_left,edit_size_normalized,width,gt_width
+HW,1,tahoma.ttf,Tahoma Regular,0,0.18,0,0.7049,0.4519,0.561,131,126
+HW,2,REFSAN.TTF,MS Reference Sans Serif Regular,-2,0.4,0,0.6959,0.4387,0.5845,133,126
+HW,3,verdana.ttf,Verdana Regular,-2,0.4,0,0.6959,0.4387,0.5845,133,126
+HW,4,phagspab.ttf,Microsoft PhagsPa Bold,-1,-0.25,0,0.6956,0.6579,0.7922,126,126
+HW,5,mmrtextb.ttf,Myanmar Text Bold,-1,-0.25,0,0.6821,0.6673,0.7974,126,126
+HW,6,ntailub.ttf,Microsoft New Tai Lue Bold,-1,-0.25,0,0.6821,0.6673,0.7974,126,126
+HW,7,taileb.ttf,Microsoft Tai Le Bold,-1,-0.25,0,0.6821,0.6673,0.7974,126,126
+HW,8,gadugib.ttf,Gadugi Bold,-1,-0.25,0,0.6739,0.6512,0.7904,126,126
+HW,9,LeelaUIb.ttf,Leelawadee UI Bold,-1,-0.25,0,0.6739,0.6512,0.7904,126,126
+HW,10,segoeuib.ttf,Segoe UI Bold,-1,-0.25,0,0.672,0.6535,0.7945,126,126
+HW,11,HGF6_CNKI.ttf,HGF6_CNKI Regular,0,0,0,0.67,0.5753,0.7188,124,126
+HW,12,ebrimabd.ttf,Ebrima Bold,-1,-0.25,0,0.6687,0.6621,0.7874,126,126
+HW,13,malgunbd.ttf,Malgun Gothic Bold,-2,0,0,0.6606,0.6865,0.825,126,126
+HW,14,Livvic-SemiBold.ttf,Livvic SemiBold,2,0,0,0.6554,0.6989,0.7143,127,126
+HW,15,NanumGothic-Bold.ttf,NanumGothic Bold,1,0.18,0,0.5624,0.4367,0.6849,129,126
+HW,16,HindColombo-Medium.ttf,Hind Colombo Medium,5,0.4,0,0.5543,0.469,0.6233,132,126
+HW,17,HindJalandhar-Medium.ttf,Hind Jalandhar Medium,3,0.4,0,0.5506,0.4719,0.659,133,126
+HW,18,HindGuntur-Medium.ttf,Hind Guntur Medium,5,0.4,0,0.5254,0.4473,0.622,132,126
+HW,19,OPPOSans.ttf,OPPOSans-S Medium,6,0.4,0,0.4065,0.3947,0.541,132,126
+HW,20,EncodeSansSemiCondensed-Medium.ttf,Encode Sans Semi Condensed Medium,6,0.4,0,0.3949,0.3122,0.6073,144,126
+HW,21,RopaSans-Regular.ttf,Ropa Sans Regular,6,0.4,0.55,0.2673,0.2694,0.5057,137,126
+OP,1,swisski.ttf,Swis721 Blk BT Black Italic,0,-0.25,0,0.5515,0.4605,0.3975,160,157
+OP,2,HGF9X_CNKI.ttf,HGF9X_CNKI Regular,1,-0.25,0,0.5401,0.3831,0.3771,159,157
+OP,3,Swis721 Blk BT Black.ttf,Swis721 Blk BT Black,2,-0.25,0,0.5284,0.4899,0.4359,160,157
+OP,4,swissk.ttf,Swis721 Blk BT Black,2,-0.25,0,0.5284,0.4899,0.4359,160,157
+OP,5,HGF9_CNKI.ttf,HGF9_CNKI Regular,1,-0.25,0,0.5276,0.4301,0.3748,160,157
+OP,6,Swis721 Hv BT Heavy.ttf,Swis721 Hv BT Heavy,1,0,0.55,0.5245,0.4643,0.4314,160,157
+OP,7,HGHP_CNKI.TTF,HGHP_CNKI Regular,2,-0.25,0,0.523,0.4735,0.478,158,157
+OP,8,Humnst777 BlkCn BT Black.ttf,Humnst777 BlkCn BT Black,-1,0,0.55,0.5229,0.4406,0.4437,160,157
+OP,9,Artifakt Element Bold Italic.ttf,Artifakt Element Bold Italic,3,0.18,0,0.522,0.3083,0.4864,155,157
+OP,10,Swis721 BT Bold Italic.ttf,Swis721 BT Bold Italic,1,0,0.55,0.5199,0.4577,0.3993,160,157
+OP,11,Swis721 WGL4 BT Bold Italic.ttf,Swis721 WGL4 BT Bold Italic,1,0,0.55,0.5199,0.4577,0.3993,160,157
+OP,12,swissbi.ttf,Swis721 BT Bold Italic,1,0,0.55,0.5199,0.4578,0.3993,160,157
+OP,13,Geometr415 Blk BT Black.ttf,Geometr415 Blk BT Black,0,0,0.55,0.5191,0.4188,0.3666,160,157
+OP,14,Artifakt Element Bold.ttf,Artifakt Element Bold,2,0.18,0,0.5143,0.4052,0.5234,156,157
+OP,15,OPPOSans.ttf,OPPOSans-S Medium,6,0.4,0,0.4972,0.383,0.4809,158,157
+OP,16,ComicNeue-Bold.ttf,Comic Neue Bold,0,0.4,0,0.4849,0.4965,0.4965,157,157
+OP,17,Palanquin-SemiBold.ttf,Palanquin SemiBold,4,0.18,0,0.4781,0.3418,0.4714,155,157
+OP,18,Livvic-SemiBold.ttf,Livvic SemiBold,3,0.4,0.55,0.458,0.4514,0.458,160,157
+OP,19,Niramit-SemiBold.ttf,Niramit SemiBold,6,0.4,0.55,0.4322,0.3879,0.3879,157,157
+OP,20,ZenMaruGothic-Bold.ttf,Zen Maru Gothic Bold,-4,0.18,0.55,0.3942,0.3909,0.4024,156,157
+OP,21,ZenMaruGothic-Black.ttf,Zen Maru Gothic Black,-4,0.18,0.55,0.3926,0.3885,0.4114,158,157
+OPname,1,calibrib.ttf,Calibri Bold,1,0,0,0.7273,,,233,
+OPname,2,HGZY_CNKI.TTF,HGZY_CNKI Regular,0,0,0,0.7138,,,233,
+OPname,3,Futura Md BT Bold.ttf,Futura Md BT Bold,0,-0.25,0,0.7126,,,232,
+OPname,4,MontserratAlternates-Bold.ttf,Montserrat Alternates Bold,5,0.18,0,0.709,,,233,
+OPname,5,phagspab.ttf,Microsoft PhagsPa Bold,1,0,0,0.7078,,,231,
+OPname,6,HGF6_CNKI.ttf,HGF6_CNKI Regular,0,0,0,0.7075,,,232,
+OPname,7,HGDH2_CNKI.TTF,HGDH2_CNKI Regular,0,0,0,0.706,,,233,
+OPname,8,HGDH_CNKI.TTF,HGDH_CNKI Regular,0,0,0,0.706,,,233,
+OPname,9,segoeuib.ttf,Segoe UI Bold,1,0,0,0.7042,,,231,
+OPname,10,gadugib.ttf,Gadugi Bold,1,0,0,0.7039,,,231,
+OPname,11,LeelaUIb.ttf,Leelawadee UI Bold,1,0,0,0.7039,,,231,
+OPname,12,mmrtextb.ttf,Myanmar Text Bold,1,0,0,0.7039,,,231,
+OPname,13,ntailub.ttf,Microsoft New Tai Lue Bold,1,0,0,0.7039,,,231,
+OPname,14,taileb.ttf,Microsoft Tai Le Bold,1,0,0,0.7039,,,231,
+OPname,15,ebrimabd.ttf,Ebrima Bold,1,0,0,0.7016,,,231,
+OPname,16,WixMadeforText-Bold.ttf,Wix Madefor Text Bold,5,0.18,0,0.6971,,,231,
+OPname,17,BeVietnamPro-SemiBold.ttf,Be Vietnam Pro SemiBold,2,0.18,0,0.6895,,,232,
+OPname,18,PalanquinDark-Regular.ttf,Palanquin Dark Regular,2,0.18,0,0.6781,,,231,
+OPname,19,REM[wght].ttf,REM Medium,4,0.18,0,0.6643,,,233,
+OPname,20,YsabeauSC[wght].ttf,Ysabeau SC Bold,2,0.4,0,0.566,,,241,
+OPname,21,OPPOSans.ttf,OPPOSans-S Medium,-1,0.4,0,0.5596,,,232,
+HWname,1,SansSerifCollection.ttf,Sans Serif Collection Regular,-3,0,0,0.7389,,,549,
+HWname,2,swisse.ttf,Swis721 Ex BT Roman,-1,0,0,0.7309,,,547,
+HWname,3,Humnst777 Cn BT.ttf,Humnst777 Cn BT Regular,-2,0,0,0.7224,,,548,
+HWname,4,Heebo-Regular.ttf,Heebo Regular,-2,0,0,0.6912,,,544,
+HWname,5,Humnst777 BT Roman.ttf,Humnst777 BT Roman,-1,0,0,0.6817,,,553,
+HWname,6,Dengb.ttf,DengXian Bold,-1,0,0,0.6645,,,548,
+HWname,7,Humnst777 Cn BT Bold.ttf,Humnst777 Cn BT Bold,-2,-0.25,0,0.6599,,,554,
+HWname,8,seguisb.ttf,Segoe UI Semibold,-2,0,0,0.6597,,,548,
+HWname,9,Swis721 LtEx BT Light.ttf,Swis721 LtEx BT Light,0,0.4,0,0.6467,,,542,
+HWname,10,swissel.ttf,Swis721 LtEx BT Light,0,0.4,0,0.6467,,,542,
+HWname,11,NanumGothic-Bold.ttf,NanumGothic Bold,-1,0,0,0.6362,,,548,
+HWname,12,LeelawUI.ttf,Leelawadee UI Regular,-1,0.4,0,0.6331,,,547,
+HWname,13,seguihis.ttf,Segoe UI Historic Regular,-1,0.4,0,0.6331,,,547,
+HWname,14,seguisym.ttf,Segoe UI Symbol Regular,-1,0.4,0,0.6331,,,547,
+HWname,15,OPPOSans.ttf,OPPOSans-S Medium,-1,0.4,0,0.6206,,,558,
+HWname,16,Sarabun-Light.ttf,Sarabun Light,-4,0.4,0,0.5071,,,561,
+HWname,17,GFSNeohellenic.ttf,GFS Neohellenic Regular,-4,0.4,0.95,0.2626,,,540,

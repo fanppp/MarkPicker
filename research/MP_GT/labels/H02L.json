@@ -1,0 +1,14 @@
+{
+  "id": "H02L",
+  "scene": "实体标识",
+  "difficulty": "低",
+  "case": "包装",
+  "source_type": "负样本人工判读",
+  "sources": [
+    "box.png"
+  ],
+  "note": "忽略实物与环境中的文字、图形及边框",
+  "width": 324,
+  "height": 223,
+  "regions": []
+}

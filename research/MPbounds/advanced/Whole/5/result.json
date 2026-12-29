@@ -1,0 +1,109 @@
+{
+  "file": "5.jpg",
+  "size": [
+    1317,
+    1920
+  ],
+  "sha": "74bc8536f342d800d3cbf33e3952d2fd345478150dbc521e96b9d5e63cde51c4",
+  "geom": {
+    "photo": [
+      48,
+      48,
+      1269,
+      1677
+    ],
+    "fields": [],
+    "has_layer": true,
+    "edit": null
+  },
+  "visual": {
+    "photo": [
+      0,
+      0,
+      1317,
+      1920
+    ],
+    "fields": [
+      {
+        "box": [
+          347,
+          1757,
+          971,
+          1795
+        ],
+        "text": "HUAWEI Mate80 Pro Max |XMAGE",
+        "score": 0.9228694428290639
+      },
+      {
+        "box": [
+          423,
+          1811,
+          894,
+          1836
+        ],
+        "text": "24mm F1.4 1/50s ISO125 | 2026/12/25 09:44",
+        "score": 0.9324235930675413
+      }
+    ],
+    "has_layer": true,
+    "edit": {
+      "box": [
+        347,
+        1757,
+        971,
+        1795
+      ],
+      "text": "HUAWEI Mate80 Pro Max |XMAGE",
+      "score": 0.9228694428290639
+    }
+  },
+  "candidates": [
+    [
+      1.29893,
+      "more-0"
+    ],
+    [
+      1.72012,
+      "more-2"
+    ],
+    [
+      1.95788,
+      "more-3"
+    ],
+    [
+      1.96208,
+      "more-4"
+    ],
+    [
+      2.05907,
+      "more-1"
+    ]
+  ],
+  "match": null,
+  "geoedit": {
+    "box": [
+      347,
+      1757,
+      624,
+      38
+    ],
+    "text": "HUAWEI Mate80 Pro Max |XMAGE",
+    "ocr_confidence": 0.9228694428290639,
+    "location": "frame",
+    "color": [
+      5,
+      5,
+      5
+    ],
+    "replacement": "LUMEN 2026"
+  },
+  "hybrid": "geo",
+  "aspect": {
+    "size": [
+      1317,
+      2326
+    ],
+    "scale_y": 1.249232658072437,
+    "crop_retained": 0.8005
+  }
+}

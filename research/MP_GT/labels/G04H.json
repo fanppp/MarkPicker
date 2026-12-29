@@ -1,0 +1,617 @@
+{
+  "id": "G04H",
+  "scene": "平铺",
+  "difficulty": "高",
+  "case": "密集低对比",
+  "source_type": "合成示意",
+  "sources": [
+    "building.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        46,
+        42,
+        148,
+        109
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 3,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        46,
+        168,
+        148,
+        235
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 4,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        46,
+        294,
+        148,
+        361
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 5,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        46,
+        420,
+        148,
+        487
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 6,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        46,
+        546,
+        148,
+        613
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 7,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        46,
+        672,
+        148,
+        739
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 8,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        46,
+        798,
+        148,
+        865
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 9,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        227,
+        42,
+        329,
+        109
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 10,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        227,
+        168,
+        329,
+        235
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 11,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        227,
+        294,
+        329,
+        361
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 12,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        227,
+        420,
+        329,
+        487
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 13,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        227,
+        546,
+        329,
+        613
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 14,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        227,
+        672,
+        329,
+        739
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 15,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        227,
+        798,
+        329,
+        865
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 16,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        408,
+        42,
+        510,
+        109
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 17,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        408,
+        168,
+        510,
+        235
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 18,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        408,
+        294,
+        510,
+        361
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 19,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        408,
+        420,
+        510,
+        487
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 20,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        408,
+        546,
+        510,
+        613
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 21,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        408,
+        672,
+        510,
+        739
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 22,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        408,
+        798,
+        510,
+        865
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 23,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        589,
+        42,
+        691,
+        109
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 24,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        589,
+        168,
+        691,
+        235
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 25,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        589,
+        294,
+        691,
+        361
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 26,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        589,
+        420,
+        691,
+        487
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 27,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        589,
+        546,
+        691,
+        613
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 28,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        589,
+        672,
+        691,
+        739
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 29,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        589,
+        798,
+        691,
+        865
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 30,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        770,
+        42,
+        872,
+        109
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 31,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        770,
+        168,
+        872,
+        235
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 32,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        770,
+        294,
+        872,
+        361
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 33,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        770,
+        420,
+        872,
+        487
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 34,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        770,
+        546,
+        872,
+        613
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 35,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        770,
+        672,
+        872,
+        739
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 36,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        770,
+        798,
+        872,
+        865
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 37,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        951,
+        42,
+        1053,
+        109
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 38,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        951,
+        168,
+        1053,
+        235
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 39,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        951,
+        294,
+        1053,
+        361
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 40,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        951,
+        420,
+        1053,
+        487
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 41,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        951,
+        546,
+        1053,
+        613
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 42,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        951,
+        672,
+        1053,
+        739
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    },
+    {
+      "id": 43,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        951,
+        798,
+        1053,
+        865
+      ],
+      "relation": "Overlay",
+      "detail": "© LENS",
+      "route": "匹配字标资源或分离"
+    }
+  ]
+}

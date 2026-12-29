@@ -1,0 +1,60 @@
+{
+  "size": [
+    1440,
+    1075
+  ],
+  "photo_window": [
+    0,
+    0,
+    1440,
+    961
+  ],
+  "edge_scores": [
+    0.22708333333333333,
+    0.1894150417827298,
+    1.0,
+    0.14206128133704735
+  ],
+  "fields_1920": [
+    {
+      "box": [
+        54,
+        1004,
+        150,
+        28
+      ],
+      "text": "iPhone 17Pro",
+      "ocr_confidence": 0.9361768315235773,
+      "location": "frame",
+      "color": [
+        255,
+        197,
+        162
+      ],
+      "replacement": "iPhone 28Pro"
+    },
+    {
+      "box": [
+        1186,
+        1005,
+        200,
+        21
+      ],
+      "text": "1770×1180JPG1.8MB",
+      "ocr_confidence": 0.968425757744733,
+      "location": "frame",
+      "color": [
+        255,
+        195,
+        165
+      ],
+      "replacement": "2881×2291JPG2.9MB"
+    }
+  ],
+  "working_size": [
+    1440,
+    1075
+  ],
+  "asset": "c-layer.png",
+  "edits": 2
+}

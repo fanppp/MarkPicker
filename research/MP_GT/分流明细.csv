@@ -1,0 +1,504 @@
+﻿样本,区域,标签,位置,算法,状态,像素,OCR,置信度,字体,引导来源
+A01L,1,画框与底栏,Frame,整框复用,原像素保留,180864,,,,
+A01M,1,画框与底栏,Frame,整框复用,原像素保留,275100,,,,
+A01H,1,画框与底栏,Frame,整框复用,原像素保留,180864,,,,
+A02L,1,画框与底栏,Frame,整框复用,原像素保留,309000,,,,
+A02M,1,画框与底栏,Frame,整框复用,原像素保留,318400,,,,
+A02H,1,画框与底栏,Frame,整框复用,原像素保留,424400,,,,
+A02H,3,装饰素材,Frame,随框复用,原像素保留,30976,,,,
+A02H,4,普通文字,Frame,随框复用,原像素保留,7503,,,,
+A03L,1,画框与底栏,Frame,整框复用,原像素保留,180864,,,,
+A03M,1,画框与底栏,Frame,整框复用,原像素保留,180864,,,,
+A03H,1,画框与底栏,Frame,整框复用,原像素保留,180864,,,,
+A04L,1,画框与底栏,Frame,整框复用,原像素保留,180864,,,,
+A04M,1,画框与底栏,Frame,整框复用,原像素保留,180864,,,,
+A04H,1,画框与底栏,Frame,整框复用,原像素保留,180864,,,,
+A05L,1,画框与底栏,Frame,整框复用,原像素保留,488000,,,,
+A05M,1,画框与底栏,Frame,整框复用,原像素保留,384270,,,,
+A05H,1,画框与底栏,Frame,整框复用,原像素保留,292791,,,,
+A05H,4,装饰素材,Cross,ViTMatte 前景分离,已分离,14622,,,,主色距离
+A06L,1,画框与底栏,Frame,整框复用,原像素保留,180576,,,,
+A06L,3,几何图形,Frame,随框复用,原像素保留,41360,,,,
+A06L,4,几何图形,Frame,随框复用,原像素保留,41360,,,,
+A06M,1,画框与底栏,Frame,整框复用,原像素保留,180576,,,,
+A06M,3,几何图形,Frame,随框复用,原像素保留,41360,,,,
+A06M,4,几何图形,Frame,随框复用,原像素保留,41360,,,,
+A06M,5,普通文字,Frame,随框复用,原像素保留,2585,,,,
+A06H,1,画框与底栏,Frame,整框复用,原像素保留,180576,,,,
+A06H,3,几何图形,Frame,随框复用,原像素保留,41360,,,,
+A06H,4,几何图形,Frame,随框复用,原像素保留,41360,,,,
+A06H,5,普通文字,Frame,随框复用,原像素保留,2585,,,,
+A06H,6,复杂纹理特效,Cross,ViTMatte 前景分离,已分离,220008,,,,形态学笔画
+A06H,7,复杂纹理特效,Cross,ViTMatte 前景分离,已分离,578924,,,,形态学笔画
+A06H,8,装饰素材,Cross,ViTMatte 前景分离,已分离,17777,,,,BiRefNet 预估
+A07L,1,画框与底栏,Frame,整框复用,原像素保留,180864,,,,
+A07M,1,画框与底栏,Frame,整框复用,原像素保留,180864,,,,
+A07H,1,画框与底栏,Frame,整框复用,原像素保留,180864,,,,
+A08L,1,画框与底栏,Frame,整框复用,原像素保留,102304,,,,
+A08M,1,画框与底栏,Frame,整框复用,原像素保留,103200,,,,
+A08H,1,画框与底栏,Frame,整框复用,原像素保留,279228,,,,
+B01L,2,画框与底栏,Frame,整框复用,原像素保留,217288,,,,
+B01L,3,品牌字标,Frame,随框复用,原像素保留,11165,,,,
+B01L,4,普通文字,Frame,随框复用,原像素保留,18260,,,,
+B01L,5,品牌字标,Frame,随框复用,原像素保留,3840,,,,
+B01L,6,普通文字,Frame,随框复用,原像素保留,19520,,,,
+B01M,2,品牌字标,Overlay,ViTMatte 前景分离,已分离,3832,,,,亮色笔画
+B01M,4,品牌字标,Overlay,ViTMatte 前景分离,已分离,3184,,,,亮色笔画
+B01M,3,普通文字,Overlay,OCR 与字体匹配,已重排,5308,Mate80 Pro Max,0.9639,Calibri Regular,
+B01M,5,普通文字,Overlay,OCR 与字体匹配,待核对,3734,24mm F1.4 1/50s ISO125,0.8782,Calibri Regular,
+B01H,2,几何图形,Overlay,ViTMatte 前景分离,已分离,3059,,,,形态学笔画
+B01H,3,品牌字标,Overlay,ViTMatte 前景分离,已分离,3159,,,,亮色笔画
+B01H,5,品牌字标,Overlay,ViTMatte 前景分离,已分离,2590,,,,亮色笔画
+B01H,4,普通文字,Overlay,OCR 与字体匹配,待核对,7553,Mate80 Pro Max,0.9437,Impact Regular,
+B02L,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+B02L,3,品牌字标,Frame,随框复用,原像素保留,11492,,,,
+B02L,4,图形标识,Frame,随框复用,原像素保留,8710,,,,
+B02L,5,品牌字标,Frame,随框复用,原像素保留,1160,,,,
+B02L,6,普通文字,Frame,随框复用,原像素保留,6164,,,,
+B02M,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+B02M,3,品牌字标,Frame,随框复用,原像素保留,11492,,,,
+B02M,4,几何图形,Frame,随框复用,原像素保留,180,,,,
+B02M,5,图形标识,Frame,随框复用,原像素保留,8710,,,,
+B02M,6,品牌字标,Frame,随框复用,原像素保留,1160,,,,
+B02M,7,普通文字,Frame,随框复用,原像素保留,6164,,,,
+B02M,8,普通文字,Frame,随框复用,原像素保留,3552,,,,
+B02H,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+B02H,3,品牌字标,Frame,随框复用,原像素保留,11492,,,,
+B02H,4,几何图形,Frame,随框复用,原像素保留,180,,,,
+B02H,5,图形标识,Frame,随框复用,原像素保留,8710,,,,
+B02H,6,品牌字标,Frame,随框复用,原像素保留,1160,,,,
+B02H,7,普通文字,Frame,随框复用,原像素保留,6164,,,,
+B02H,8,普通文字,Frame,随框复用,原像素保留,3552,,,,
+B02H,9,装饰素材,Cross,ViTMatte 前景分离,已分离,3601,,,,BiRefNet 预估
+B03L,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+B03L,3,品牌字标,Frame,随框复用,原像素保留,10404,,,,
+B03L,4,图形标识,Frame,随框复用,原像素保留,8710,,,,
+B03L,5,品牌字标,Frame,随框复用,原像素保留,1863,,,,
+B03L,6,普通文字,Frame,随框复用,原像素保留,6164,,,,
+B03M,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+B03M,3,品牌字标,Frame,随框复用,原像素保留,10404,,,,
+B03M,4,几何图形,Frame,随框复用,原像素保留,180,,,,
+B03M,5,图形标识,Frame,随框复用,原像素保留,8710,,,,
+B03M,6,品牌字标,Frame,随框复用,原像素保留,1863,,,,
+B03M,7,普通文字,Frame,随框复用,原像素保留,6164,,,,
+B03M,8,普通文字,Frame,随框复用,原像素保留,3552,,,,
+B03H,3,几何图形,Overlay,ViTMatte 前景分离,近整框保留,180,,,,近纯色区域
+B03H,2,品牌字标,Overlay,ViTMatte 前景分离,已分离,5549,,,,亮色笔画
+B03H,4,图形标识,Overlay,ViTMatte 前景分离,已分离,8145,,,,主色距离
+B03H,5,品牌字标,Overlay,ViTMatte 前景分离,已分离,1035,,,,形态学笔画
+B03H,6,普通文字,Overlay,OCR 与字体匹配,已重排,4564,50mmf/1.81/250s,0.9926,Impact Regular,
+B03H,7,普通文字,Overlay,OCR 与字体匹配,已重排,2905,SO1002026.05.06,0.9679,Impact Regular,
+B03H,8,普通文字,Overlay,OCR 与字体匹配,已重排,2408,RAW24MP,0.9646,Impact Regular,
+B04L,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+B04L,3,品牌字标,Frame,随框复用,原像素保留,9894,,,,
+B04L,4,品牌字标,Frame,随框复用,原像素保留,2567,,,,
+B04L,5,普通文字,Frame,随框复用,原像素保留,6164,,,,
+B04M,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+B04M,3,品牌字标,Frame,随框复用,原像素保留,9894,,,,
+B04M,4,几何图形,Frame,随框复用,原像素保留,180,,,,
+B04M,5,品牌字标,Frame,随框复用,原像素保留,2567,,,,
+B04M,6,普通文字,Frame,随框复用,原像素保留,6164,,,,
+B04M,7,普通文字,Frame,随框复用,原像素保留,3552,,,,
+B04H,3,几何图形,Overlay,ViTMatte 前景分离,近整框保留,180,,,,近纯色区域
+B04H,2,品牌字标,Overlay,ViTMatte 前景分离,已分离,5502,,,,亮色笔画
+B04H,4,品牌字标,Overlay,ViTMatte 前景分离,已分离,2044,,,,亮色笔画
+B04H,5,普通文字,Overlay,OCR 与字体匹配,待核对,2582,50 mmf/1.8 1/250 s,0.9526,Segoe UI Semibold,
+B04H,6,普通文字,Overlay,OCR 与字体匹配,待核对,2529,SO100·2026.05.00,0.9057,Impact Regular,
+B04H,7,普通文字,Overlay,OCR 与字体匹配,待核对,1570,RAW24MP,0.9919,Microsoft YaHei Bold,
+B05L,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+B05L,3,品牌字标,Frame,随框复用,原像素保留,4512,,,,
+B05M,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+B05M,3,品牌字标,Frame,随框复用,原像素保留,4512,,,,
+B05M,4,几何图形,Frame,随框复用,原像素保留,180,,,,
+B05M,5,品牌字标,Frame,随框复用,原像素保留,2783,,,,
+B05M,6,普通文字,Frame,随框复用,原像素保留,6164,,,,
+B05M,7,普通文字,Frame,随框复用,原像素保留,3552,,,,
+B05H,3,几何图形,Overlay,ViTMatte 前景分离,近整框保留,180,,,,近纯色区域
+B05H,2,品牌字标,Overlay,ViTMatte 前景分离,已分离,218,,,,BiRefNet 预估
+B05H,4,品牌字标,Overlay,ViTMatte 前景分离,已分离,2059,,,,亮色笔画
+B05H,7,品牌字标,Overlay,ViTMatte 前景分离,已分离,2235,,,,BiRefNet 预估
+B05H,5,普通文字,Overlay,OCR 与字体匹配,待核对,2062,50 mm f/1.8 1/250 s,0.9511,Microsoft YaHei Regular,
+B05H,6,普通文字,Overlay,OCR 与字体匹配,待核对,1085,SO100·2026.05.06,0.9756,Noto Sans SC Thin,
+B06L,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+B06L,3,普通文字,Frame,随框复用,原像素保留,17754,,,,
+B06M,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+B06M,3,普通文字,Frame,随框复用,原像素保留,17754,,,,
+B06M,4,普通文字,Frame,随框复用,原像素保留,5900,,,,
+B06H,5,几何图形,Overlay,ViTMatte 前景分离,已分离,2244,,,,形态学笔画
+B06H,2,普通文字,Overlay,OCR 与字体匹配,待核对,7996,35mmF2.81/125sISO 100,0.9725,Microsoft YaHei Bold,
+B06H,3,普通文字,Overlay,OCR 与字体匹配,已重排,3073,2026.06.187THURSDAY,0.9635,Segoe UI Semibold,
+B06H,4,普通文字,Overlay,OCR 与字体匹配,已重排,1370,RAW4:3,0.9512,KaiTi Regular,
+B07L,2,普通文字,Overlay,OCR 与字体匹配,已重排,8473,2026年12月25日星期五10:25:44,0.9717,Microsoft YaHei Regular,
+B07M,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+B07M,3,普通文字,Frame,随框复用,原像素保留,10325,,,,
+B07M,4,普通文字,Frame,随框复用,原像素保留,5900,,,,
+B07H,5,几何图形,Overlay,ViTMatte 前景分离,已分离,885,,,,形态学笔画
+B07H,2,普通文字,Overlay,OCR 与字体匹配,已重排,4485,18:45 杭州·西湖,0.9453,OPPOSans-S Medium,
+B07H,3,普通文字,Overlay,OCR 与字体匹配,已重排,2649,2026.06.18THURSDAY,0.9629,Calibri Regular,
+B07H,4,普通文字,Overlay,OCR 与字体匹配,已重排,3632,30°15N120°08'E,0.8802,Impact Regular,
+C01L,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+C01L,3,普通文字,Frame,随框复用,原像素保留,12635,,,,
+C01M,2,普通文字,Overlay,OCR 与字体匹配,已重排,4695,AFTER THERAIN,0.9592,Tahoma Regular,
+C01H,2,普通文字,Overlay,OCR 与字体匹配,已重排,1694,AFTERTHERAIN,0.9824,Impact Regular,
+C02L,2,普通文字,Overlay,OCR 与字体匹配,已重排,2252,山海之间,0.9984,Microsoft YaHei Regular,
+C02L,3,普通文字,Overlay,OCR 与字体匹配,已重排,3214,LANDAND SEA,0.9431,Verdana Regular,
+C02M,2,普通文字,Overlay,OCR 与字体匹配,已重排,6500,山海之间,0.9974,Microsoft YaHei Bold,
+C02M,3,普通文字,Overlay,OCR 与字体匹配,已重排,2722,LANDANDSEA,0.9888,HarmonyOS Sans Condensed Black,
+C02H,2,普通文字,Overlay,OCR 与字体匹配,已重排,11114,山海之间,0.9958,Microsoft YaHei Bold,
+C02H,3,普通文字,Overlay,OCR 与字体匹配,已重排,1341,LANDANDSEA,0.9959,HarmonyOS Sans Regular,
+C02H,4,普通文字,Overlay,OCR 与字体匹配,已重排,1860,VOL.27,0.986,Microsoft YaHei Regular,
+C03L,2,普通文字,Overlay,OCR 与字体匹配,已重排,8675,SUMMER2026,0.9913,Impact Regular,
+C03M,2,普通文字,Overlay,OCR 与字体匹配,已重排,5775,夏日/SUMMER,0.9922,Microsoft YaHei Regular,
+C03H,2,普通文字,Overlay,OCR 与字体匹配,待核对,9230,Été・夏の日×24℃Ω,0.9646,Microsoft YaHei Bold,
+C04L,2,普通文字,Overlay,OCR 与字体匹配,待核对,12991,DAYLIGHT,0.9943,Impact Regular,
+C04M,2,普通文字,Overlay,OCR 与字体匹配,已重排,6484,DAYLIGHT,0.9979,Microsoft YaHei Bold,
+C04H,2,普通文字,Overlay,OCR 与字体匹配,待核对,24665,DAYLGHT,0.7249,Impact Regular,
+C04H,3,普通文字,Overlay,OCR 与字体匹配,待核对,8190,NIGHT,0.8298,Impact Regular,
+C05L,2,普通文字,Overlay,OCR 与字体匹配,已重排,7775,MOTION,0.9967,Segoe UI Semibold,
+C05M,2,普通文字,Overlay,OCR 与字体匹配,待核对,9202,MOTON,0.9927,KaiTi Regular,
+C05H,2,普通文字,Overlay,OCR 与字体匹配,待核对,2976,公,0.2596,Microsoft YaHei Bold,
+C05H,3,普通文字,Overlay,OCR 与字体匹配,已重排,1778,O,0.7564,Segoe UI Semibold,
+C05H,4,普通文字,Overlay,OCR 与字体匹配,已重排,996,T,0.9892,Impact Regular,
+C05H,5,普通文字,Overlay,OCR 与字体匹配,已重排,972,_,0.9211,OPPOSans-S Medium,
+C05H,6,普通文字,Overlay,OCR 与字体匹配,已重排,1748,O,0.8959,Segoe UI Semibold,
+C05H,7,普通文字,Overlay,OCR 与字体匹配,待核对,2433,2,0.4973,HarmonyOS Sans Condensed Black,
+C06L,2,普通文字,Overlay,OCR 与字体匹配,已重排,26758,GOLDEN,0.9968,Microsoft YaHei Regular,
+C06M,2,普通文字,Overlay,OCR 与字体匹配,已重排,30382,GOLDEN,0.9939,Segoe UI Semibold,
+C06H,2,普通文字,Overlay,OCR 与字体匹配,已重排,36130,GOLDEN,0.9904,Segoe UI Semibold,
+C07L,2,普通文字,Overlay,OCR 与字体匹配,已重排,73395,FOCUS,0.994,Microsoft YaHei Bold,
+C07M,2,普通文字,Overlay,OCR 与字体匹配,已重排,73395,FOCUS,0.9962,Microsoft YaHei Bold,
+C07M,3,普通文字,Overlay,OCR 与字体匹配,已重排,4612,THEDAILYEDIT,0.9959,Calibri Regular,
+C07M,4,普通文字,Overlay,OCR 与字体匹配,待核对,3154,ISSUE08JUNE2026,0.9877,Microsoft YaHei Bold,
+C07H,2,普通文字,Overlay,OCR 与字体匹配,已重排,71444,FOCUS,0.9914,Microsoft YaHei Bold,
+C07H,3,普通文字,Overlay,OCR 与字体匹配,已重排,4612,THEDAILYEDIT,0.9957,Calibri Regular,
+C07H,4,普通文字,Overlay,OCR 与字体匹配,已重排,2894,ISSUE08/JUNE2026,0.9883,Microsoft YaHei Bold,
+D01L,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+D01L,3,图形标识,Frame,随框复用,原像素保留,7548,,,,
+D01M,2,图形标识,Overlay,ViTMatte 前景分离,已分离,6051,,,,BiRefNet 预估
+D01H,2,图形标识,Overlay,ViTMatte 前景分离,已分离,4833,,,,主色距离
+D02L,2,品牌字标,Overlay,ViTMatte 前景分离,已分离,14973,,,,亮色笔画
+D02M,2,品牌字标,Overlay,ViTMatte 前景分离,已分离,10543,,,,亮色笔画
+D02M,3,图形标识,Overlay,ViTMatte 前景分离,已分离,4140,,,,BiRefNet 预估
+D02H,2,品牌字标,Overlay,ViTMatte 前景分离,已分离,5503,,,,亮色笔画
+D02H,3,图形标识,Overlay,ViTMatte 前景分离,已分离,4127,,,,BiRefNet 预估
+D03L,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+D03L,3,艺术文字,Frame,随框复用,原像素保留,31920,,,,
+D03M,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,13897,,,,亮色笔画
+D03H,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,16841,,,,形态学笔画
+D04L,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,8729,,,,BiRefNet 预估
+D04M,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,6482,,,,BiRefNet 预估
+D04H,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,7762,,,,BiRefNet 预估
+D05L,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,5653,,,,BiRefNet 预估
+D05M,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,20078,,,,亮色笔画
+D05H,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,87461,,,,形态学笔画
+D06L,2,图形标识,Overlay,ViTMatte 前景分离,已分离,3438,,,,BiRefNet 预估
+D06L,3,艺术文字,Overlay,ViTMatte 前景分离,已分离,702,,,,BiRefNet 预估
+D06M,3,几何图形,Overlay,ViTMatte 前景分离,已分离,3254,,,,亮色笔画
+D06M,2,图形标识,Overlay,ViTMatte 前景分离,已分离,20418,,,,BiRefNet 预估
+D06M,4,艺术文字,Overlay,ViTMatte 前景分离,已分离,3473,,,,BiRefNet 预估
+D06H,3,几何图形,Overlay,ViTMatte 前景分离,已分离,9838,,,,亮色笔画
+D06H,2,图形标识,Overlay,ViTMatte 前景分离,已分离,16594,,,,BiRefNet 预估
+D06H,4,艺术文字,Overlay,ViTMatte 前景分离,已分离,4956,,,,亮色笔画
+D07L,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,8013,,,,亮色笔画
+D07L,3,普通文字,Overlay,OCR 与字体匹配,待核对,4126,PHOTOGRAPHY2026,0.9954,Microsoft YaHei Bold,
+D07M,4,图形标识,Overlay,ViTMatte 前景分离,已分离,4396,,,,BiRefNet 预估
+D07M,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,8257,,,,亮色笔画
+D07M,3,普通文字,Overlay,OCR 与字体匹配,待核对,4115,PHOTOGRAPHY2026,0.9743,Arial Bold,
+D07H,4,图形标识,Overlay,ViTMatte 前景分离,已分离,4114,,,,BiRefNet 预估
+D07H,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,10309,,,,亮色笔画
+D07H,3,普通文字,Overlay,OCR 与字体匹配,待核对,4126,PHOTOGRAPHY2026,0.992,Microsoft YaHei Bold,
+E01L,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+E01L,3,色彩组件,Frame,随框复用,原像素保留,4225,,,,
+E01L,4,色彩组件,Frame,随框复用,原像素保留,4225,,,,
+E01L,5,色彩组件,Frame,随框复用,原像素保留,4225,,,,
+E01L,6,色彩组件,Frame,随框复用,原像素保留,4225,,,,
+E01L,7,色彩组件,Frame,随框复用,原像素保留,4225,,,,
+E01L,8,色彩组件,Frame,随框复用,原像素保留,4225,,,,
+E01M,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+E01M,3,色彩组件,Frame,随框复用,原像素保留,5559,,,,
+E01M,4,色彩组件,Frame,随框复用,原像素保留,5559,,,,
+E01M,5,色彩组件,Frame,随框复用,原像素保留,5559,,,,
+E01M,6,色彩组件,Frame,随框复用,原像素保留,5559,,,,
+E01M,7,色彩组件,Frame,随框复用,原像素保留,5559,,,,
+E01M,8,色彩组件,Frame,随框复用,原像素保留,5559,,,,
+E01M,9,色彩组件,Frame,随框复用,原像素保留,5559,,,,
+E01M,10,色彩组件,Frame,随框复用,原像素保留,5559,,,,
+E01M,11,色彩组件,Frame,随框复用,原像素保留,5559,,,,
+E01M,12,色彩组件,Frame,随框复用,原像素保留,5559,,,,
+E01M,13,色彩组件,Frame,随框复用,原像素保留,5559,,,,
+E01M,14,色彩组件,Frame,随框复用,原像素保留,5559,,,,
+E01H,2,色彩组件,Overlay,ViTMatte 前景分离,已分离,3676,,,,主色距离
+E01H,3,色彩组件,Overlay,ViTMatte 前景分离,已分离,4171,,,,主色距离
+E01H,4,色彩组件,Overlay,ViTMatte 前景分离,已分离,3645,,,,主色距离
+E01H,5,色彩组件,Overlay,ViTMatte 前景分离,已分离,3883,,,,主色距离
+E01H,6,色彩组件,Overlay,ViTMatte 前景分离,已分离,3632,,,,主色距离
+E01H,7,色彩组件,Overlay,ViTMatte 前景分离,已分离,3529,,,,主色距离
+E02L,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+E02L,3,色彩组件,Frame,随框复用,原像素保留,7371,,,,
+E02L,4,普通文字,Frame,随框复用,原像素保留,2728,,,,
+E02L,5,色彩组件,Frame,随框复用,原像素保留,7371,,,,
+E02L,6,普通文字,Frame,随框复用,原像素保留,2816,,,,
+E02L,7,色彩组件,Frame,随框复用,原像素保留,7371,,,,
+E02L,8,普通文字,Frame,随框复用,原像素保留,2750,,,,
+E02L,9,色彩组件,Frame,随框复用,原像素保留,7371,,,,
+E02L,10,普通文字,Frame,随框复用,原像素保留,2750,,,,
+E02M,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+E02M,3,色彩组件,Frame,随框复用,原像素保留,7371,,,,
+E02M,4,普通文字,Frame,随框复用,原像素保留,2728,,,,
+E02M,5,普通文字,Frame,随框复用,原像素保留,2475,,,,
+E02M,6,色彩组件,Frame,随框复用,原像素保留,7371,,,,
+E02M,7,普通文字,Frame,随框复用,原像素保留,2816,,,,
+E02M,8,普通文字,Frame,随框复用,原像素保留,2130,,,,
+E02M,9,色彩组件,Frame,随框复用,原像素保留,7371,,,,
+E02M,10,普通文字,Frame,随框复用,原像素保留,2750,,,,
+E02M,11,普通文字,Frame,随框复用,原像素保留,1950,,,,
+E02M,12,色彩组件,Frame,随框复用,原像素保留,7371,,,,
+E02M,13,普通文字,Frame,随框复用,原像素保留,2750,,,,
+E02M,14,普通文字,Frame,随框复用,原像素保留,2295,,,,
+E02H,2,色彩组件,Overlay,ViTMatte 前景分离,已分离,11694,,,,亮色笔画
+E02H,3,色彩组件,Overlay,ViTMatte 前景分离,近整框保留,7371,,,,近纯色区域
+E02H,6,色彩组件,Overlay,ViTMatte 前景分离,近整框保留,7371,,,,近纯色区域
+E02H,9,色彩组件,Overlay,ViTMatte 前景分离,近整框保留,7371,,,,近纯色区域
+E02H,12,色彩组件,Overlay,ViTMatte 前景分离,近整框保留,7371,,,,近纯色区域
+E02H,4,普通文字,Overlay,OCR 与字体匹配,已重排,1234,#F3AC64,0.9988,Segoe UI Semibold,
+E02H,5,普通文字,Overlay,OCR 与字体匹配,已重排,1092,RGB243172100,0.9968,OPPOSans-S Medium,
+E02H,7,普通文字,Overlay,OCR 与字体匹配,已重排,1403,#CD5654,0.9983,Calibri Regular,
+E02H,8,普通文字,Overlay,OCR 与字体匹配,已重排,1689,RGB2058684,0.9986,Impact Regular,
+E02H,10,普通文字,Overlay,OCR 与字体匹配,已重排,1291,#42374A,0.997,Microsoft YaHei Regular,
+E02H,11,普通文字,Overlay,OCR 与字体匹配,已重排,1081,RGB665574,0.9973,Microsoft YaHei Bold,
+E02H,13,普通文字,Overlay,OCR 与字体匹配,已重排,1382,#20878A,0.9973,Microsoft YaHei Regular,
+E02H,14,普通文字,Overlay,OCR 与字体匹配,已重排,989,RGB32135138,0.9975,OPPOSans-S Medium,
+E03L,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+E03L,3,色彩组件,Frame,随框复用,原像素保留,32760,,,,
+E03L,4,色彩组件,Frame,随框复用,原像素保留,32760,,,,
+E03L,5,色彩组件,Frame,随框复用,原像素保留,32760,,,,
+E03L,6,色彩组件,Frame,随框复用,原像素保留,32760,,,,
+E03L,7,色彩组件,Frame,随框复用,原像素保留,32760,,,,
+E03L,8,色彩组件,Frame,随框复用,原像素保留,32760,,,,
+E03M,1,画框与底栏,Frame,整框复用,原像素保留,196560,,,,
+E03M,3,色彩组件,Frame,随框复用,原像素保留,16562,,,,
+E03M,4,色彩组件,Frame,随框复用,原像素保留,35854,,,,
+E03M,5,色彩组件,Frame,随框复用,原像素保留,18564,,,,
+E03M,6,色彩组件,Frame,随框复用,原像素保留,58240,,,,
+E03M,7,色彩组件,Frame,随框复用,原像素保留,52780,,,,
+E03M,8,色彩组件,Frame,随框复用,原像素保留,14560,,,,
+E03H,1,画框与底栏,Frame,整框复用,原像素保留,87906,,,,
+E03H,3,色彩组件,Frame,随框复用,原像素保留,16562,,,,
+E03H,5,色彩组件,Frame,随框复用,原像素保留,18564,,,,
+E03H,7,色彩组件,Frame,随框复用,原像素保留,52780,,,,
+E04L,2,几何图形,Overlay,ViTMatte 前景分离,已分离,34630,,,,形态学笔画
+E04M,2,几何图形,Overlay,ViTMatte 前景分离,已分离,21273,,,,形态学笔画
+E04M,3,几何图形,Overlay,ViTMatte 前景分离,已分离,29987,,,,形态学笔画
+E04M,4,几何图形,Overlay,ViTMatte 前景分离,已分离,35903,,,,形态学笔画
+E04M,5,几何图形,Overlay,ViTMatte 前景分离,近整框保留,3764,,,,近纯色区域
+E04H,2,几何图形,Overlay,ViTMatte 前景分离,已分离,23847,,,,亮色笔画
+E04H,3,几何图形,Overlay,ViTMatte 前景分离,已分离,26438,,,,亮色笔画
+E04H,4,几何图形,Overlay,ViTMatte 前景分离,已分离,33681,,,,亮色笔画
+E04H,5,几何图形,Overlay,ViTMatte 前景分离,已分离,38384,,,,亮色笔画
+E04H,6,几何图形,Overlay,ViTMatte 前景分离,已分离,44563,,,,亮色笔画
+E04H,7,几何图形,Overlay,ViTMatte 前景分离,已分离,48031,,,,亮色笔画
+E04H,8,几何图形,Overlay,ViTMatte 前景分离,已分离,48554,,,,亮色笔画
+E04H,9,几何图形,Overlay,ViTMatte 前景分离,已分离,46446,,,,亮色笔画
+E04H,10,几何图形,Overlay,ViTMatte 前景分离,近整框保留,3764,,,,近纯色区域
+E05L,2,几何图形,Overlay,ViTMatte 前景分离,已分离,5495,,,,亮色笔画
+E05M,2,几何图形,Overlay,ViTMatte 前景分离,已分离,495,,,,亮色笔画
+E05M,3,几何图形,Overlay,ViTMatte 前景分离,已分离,209783,,,,形态学笔画
+E05H,2,几何图形,Overlay,ViTMatte 前景分离,已分离,2834,,,,亮色笔画
+E05H,3,几何图形,Overlay,ViTMatte 前景分离,已分离,187346,,,,形态学笔画
+E05H,4,几何图形,Overlay,ViTMatte 前景分离,已分离,295261,,,,亮色笔画
+E05H,5,普通文字,Overlay,OCR 与字体匹配,已重排,2411,REC>00:32,0.9101,Segoe UI Regular,
+E05H,6,普通文字,Overlay,OCR 与字体匹配,已重排,2089,F2.0SO200,0.9888,SimHei Regular,
+E06L,2,几何图形,Overlay,ViTMatte 前景分离,已分离,5544,,,,亮色笔画
+E06L,3,图形标识,Overlay,ViTMatte 前景分离,已分离,6034,,,,BiRefNet 预估
+E06M,2,几何图形,Overlay,ViTMatte 前景分离,已分离,10029,,,,亮色笔画
+E06M,3,普通文字,Overlay,OCR 与字体匹配,已重排,757,F 2.8,0.9549,Microsoft YaHei Regular,
+E06H,2,几何图形,Overlay,ViTMatte 前景分离,已分离,7196,,,,亮色笔画
+E06H,3,几何图形,Overlay,ViTMatte 前景分离,已分离,3336,,,,亮色笔画
+E06H,5,几何图形,Overlay,ViTMatte 前景分离,已分离,6280,,,,亮色笔画
+E06H,6,几何图形,Overlay,ViTMatte 前景分离,已分离,3607,,,,亮色笔画
+E06H,8,几何图形,Overlay,ViTMatte 前景分离,已分离,5977,,,,亮色笔画
+E06H,9,几何图形,Overlay,ViTMatte 前景分离,已分离,3261,,,,亮色笔画
+E06H,4,普通文字,Overlay,OCR 与字体匹配,已重排,862,F2.8,0.9876,Arial Regular,
+E06H,7,普通文字,Overlay,OCR 与字体匹配,已重排,1276,SO 64,0.9769,Arial Regular,
+E06H,10,普通文字,Overlay,OCR 与字体匹配,已重排,1220,1/500,0.9991,Segoe UI Semibold,
+F01L,2,画框与底栏,Frame,整框复用,原像素保留,269280,,,,
+F01L,3,品牌字标,Frame,随框复用,原像素保留,6672,,,,
+F01L,4,普通文字,Frame,随框复用,原像素保留,6912,,,,
+F01L,5,普通文字,Frame,随框复用,原像素保留,15327,,,,
+F01L,6,艺术文字,Frame,随框复用,原像素保留,44499,,,,
+F01L,7,普通文字,Frame,随框复用,原像素保留,31007,,,,
+F01M,2,画框与底栏,Frame,整框复用,原像素保留,907710,,,,
+F01M,3,装饰素材,Frame,随框复用,原像素保留,463710,,,,
+F01M,4,图形标识,Frame,随框复用,原像素保留,6264,,,,
+F01M,5,普通文字,Frame,随框复用,原像素保留,21867,,,,
+F01M,6,普通文字,Frame,随框复用,原像素保留,16848,,,,
+F01H,1,画框与底栏,Frame,整框复用,原像素保留,302400,,,,
+F01H,5,艺术文字,Frame,随框复用,原像素保留,21462,,,,
+F01H,3,装饰素材,Cross,ViTMatte 前景分离,已分离,20654,,,,BiRefNet 预估
+F01H,4,装饰素材,Cross,ViTMatte 前景分离,已分离,9903,,,,主色距离
+F01H,6,艺术文字,Overlay,ViTMatte 前景分离,已分离,2187,,,,形态学笔画
+F02L,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,9342,,,,BiRefNet 预估
+F02L,3,普通文字,Overlay,OCR 与字体匹配,已重排,1228,02/04,0.9973,Microsoft YaHei Regular,
+F02M,4,装饰素材,Overlay,ViTMatte 前景分离,已分离,7471,,,,BiRefNet 预估
+F02M,5,装饰素材,Overlay,ViTMatte 前景分离,已分离,8068,,,,BiRefNet 预估
+F02M,6,装饰素材,Overlay,ViTMatte 前景分离,已分离,8003,,,,BiRefNet 预估
+F02M,7,装饰素材,Overlay,ViTMatte 前景分离,已分离,7888,,,,BiRefNet 预估
+F02M,8,装饰素材,Overlay,ViTMatte 前景分离,已分离,7361,,,,BiRefNet 预估
+F02M,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,9081,,,,BiRefNet 预估
+F02M,3,普通文字,Overlay,OCR 与字体匹配,已重排,1228,02/04,0.9899,Microsoft YaHei Regular,
+F02H,4,装饰素材,Overlay,ViTMatte 前景分离,已分离,3703,,,,形态学笔画
+F02H,5,装饰素材,Overlay,ViTMatte 前景分离,已分离,7466,,,,主色距离
+F02H,6,装饰素材,Overlay,ViTMatte 前景分离,已分离,7984,,,,主色距离
+F02H,7,装饰素材,Overlay,ViTMatte 前景分离,已分离,7693,,,,主色距离
+F02H,8,装饰素材,Overlay,ViTMatte 前景分离,已分离,7267,,,,BiRefNet 预估
+F02H,9,复杂纹理特效,Overlay,ViTMatte 前景分离,已分离,284418,,,,形态学笔画
+F02H,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,3950,,,,BiRefNet 预估
+F02H,3,普通文字,Overlay,OCR 与字体匹配,已重排,1302,02/04,0.9916,Verdana Regular,
+F03L,1,画框与底栏,Frame,整框复用,原像素保留,302400,,,,
+F03L,3,艺术文字,Frame,随框复用,原像素保留,23187,,,,
+F03M,3,装饰素材,Overlay,ViTMatte 前景分离,已分离,29820,,,,主色距离
+F03M,4,复杂纹理特效,Overlay,ViTMatte 前景分离,已分离,110014,,,,亮色笔画
+F03M,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,11490,,,,形态学笔画
+F03H,3,装饰素材,Overlay,ViTMatte 前景分离,已分离,30056,,,,BiRefNet 预估
+F03H,4,复杂纹理特效,Overlay,ViTMatte 前景分离,已分离,351798,,,,形态学笔画
+F03H,5,复杂纹理特效,Overlay,ViTMatte 前景分离,已分离,349865,,,,形态学笔画
+F03H,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,9659,,,,形态学笔画
+F04L,2,普通文字,Overlay,OCR 与字体匹配,已重排,7289,PARIS / 06.18,0.954,Verdana Regular,
+F04M,4,几何图形,Overlay,ViTMatte 前景分离,已分离,3280,,,,亮色笔画
+F04M,3,图形标识,Overlay,ViTMatte 前景分离,已分离,4078,,,,BiRefNet 预估
+F04M,2,普通文字,Overlay,OCR 与字体匹配,待核对,9393,PARIS/ 06.18,0.9808,Segoe UI Semibold,
+F04H,5,装饰素材,Overlay,ViTMatte 前景分离,已分离,40194,,,,亮色笔画
+F04H,4,几何图形,Overlay,ViTMatte 前景分离,已分离,3181,,,,亮色笔画
+F04H,3,图形标识,Overlay,ViTMatte 前景分离,已分离,4150,,,,BiRefNet 预估
+F04H,6,图形标识,Overlay,ViTMatte 前景分离,已分离,15424,,,,BiRefNet 预估
+F04H,7,艺术文字,Overlay,ViTMatte 前景分离,已分离,4552,,,,BiRefNet 预估
+F04H,2,普通文字,Overlay,OCR 与字体匹配,待核对,9393,PARIS/ 06.18,0.9676,Segoe UI Semibold,
+F05L,2,装饰素材,Overlay,ViTMatte 前景分离,已分离,38389,,,,BiRefNet 预估
+F05M,2,装饰素材,Overlay,ViTMatte 前景分离,已分离,39038,,,,BiRefNet 预估
+F05M,3,装饰素材,Overlay,ViTMatte 前景分离,已分离,5660,,,,主色距离
+F05M,4,艺术文字,Overlay,ViTMatte 前景分离,已分离,5750,,,,形态学笔画
+F05H,1,画框与底栏,Frame,整框复用,原像素保留,302400,,,,
+F05H,3,装饰素材,Cross,ViTMatte 前景分离,已分离,36638,,,,BiRefNet 预估
+F05H,4,装饰素材,Overlay,ViTMatte 前景分离,已分离,7316,,,,主色距离
+F05H,6,装饰素材,Cross,ViTMatte 前景分离,已分离,41200,,,,BiRefNet 预估
+F05H,7,装饰素材,Cross,ViTMatte 前景分离,已分离,14075,,,,BiRefNet 预估
+F05H,5,艺术文字,Overlay,ViTMatte 前景分离,已分离,7736,,,,形态学笔画
+F06L,1,画框与底栏,Frame,整框复用,原像素保留,302400,,,,
+F06M,1,画框与底栏,Frame,整框复用,原像素保留,302400,,,,
+F06H,1,画框与底栏,Frame,整框复用,原像素保留,302400,,,,
+F07L,2,装饰素材,Overlay,ViTMatte 前景分离,已分离,4181,,,,BiRefNet 预估
+F07L,3,装饰素材,Overlay,ViTMatte 前景分离,已分离,3659,,,,BiRefNet 预估
+F07M,2,装饰素材,Overlay,ViTMatte 前景分离,已分离,4145,,,,BiRefNet 预估
+F07M,3,装饰素材,Overlay,ViTMatte 前景分离,已分离,3666,,,,BiRefNet 预估
+F07M,4,装饰素材,Overlay,ViTMatte 前景分离,已分离,4128,,,,BiRefNet 预估
+F07M,5,装饰素材,Overlay,ViTMatte 前景分离,已分离,3647,,,,BiRefNet 预估
+F07M,6,装饰素材,Overlay,ViTMatte 前景分离,已分离,4137,,,,BiRefNet 预估
+F07M,7,装饰素材,Overlay,ViTMatte 前景分离,已分离,3696,,,,BiRefNet 预估
+F07H,2,装饰素材,Overlay,ViTMatte 前景分离,已分离,4139,,,,BiRefNet 预估
+F07H,3,装饰素材,Overlay,ViTMatte 前景分离,已分离,3698,,,,BiRefNet 预估
+F07H,4,装饰素材,Overlay,ViTMatte 前景分离,已分离,4170,,,,BiRefNet 预估
+F07H,5,装饰素材,Overlay,ViTMatte 前景分离,已分离,3699,,,,BiRefNet 预估
+F07H,6,装饰素材,Overlay,ViTMatte 前景分离,已分离,4114,,,,BiRefNet 预估
+F07H,7,装饰素材,Overlay,ViTMatte 前景分离,已分离,3674,,,,BiRefNet 预估
+F07H,8,装饰素材,Overlay,ViTMatte 前景分离,已分离,4102,,,,BiRefNet 预估
+F07H,9,装饰素材,Overlay,ViTMatte 前景分离,已分离,3650,,,,BiRefNet 预估
+G01L,2,普通文字,Overlay,OCR 与字体匹配,待核对,39967,STUDIO 2026,0.9072,Impact Regular,
+G01M,2,普通文字,Overlay,OCR 与字体匹配,已重排,38166,QSTUB1O92026,0.781,Impact Regular,
+G01H,2,普通文字,Overlay,OCR 与字体匹配,待核对,38460,005402026,0.6411,Impact Regular,
+G02L,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,46498,,,,BiRefNet 预估
+G02M,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,35977,,,,亮色笔画
+G02H,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,50602,,,,亮色笔画
+G03L,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,47038,,,,形态学笔画
+G03M,3,复杂纹理特效,Overlay,ViTMatte 前景分离,已分离,383947,,,,形态学笔画
+G03M,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,33104,,,,形态学笔画
+G03H,3,复杂纹理特效,Overlay,ViTMatte 前景分离,已分离,432248,,,,形态学笔画
+G03H,4,复杂纹理特效,Overlay,ViTMatte 前景分离,已分离,541401,,,,形态学笔画
+G03H,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,48260,,,,形态学笔画
+G04L,2,图形标识,Overlay,ViTMatte 前景分离,已分离,4053,,,,BiRefNet 预估
+G04L,3,图形标识,Overlay,ViTMatte 前景分离,已分离,4136,,,,BiRefNet 预估
+G04M,2,品牌字标,Overlay,ViTMatte 前景分离,已分离,4454,,,,形态学笔画
+G04M,3,品牌字标,Overlay,ViTMatte 前景分离,已分离,4732,,,,形态学笔画
+G04M,4,品牌字标,Overlay,ViTMatte 前景分离,已分离,3867,,,,形态学笔画
+G04M,5,品牌字标,Overlay,ViTMatte 前景分离,已分离,12224,,,,形态学笔画
+G04M,6,品牌字标,Overlay,ViTMatte 前景分离,已分离,6520,,,,形态学笔画
+G04M,7,品牌字标,Overlay,ViTMatte 前景分离,已分离,3613,,,,亮色笔画
+G04M,8,品牌字标,Overlay,ViTMatte 前景分离,已分离,7694,,,,形态学笔画
+G04M,9,品牌字标,Overlay,ViTMatte 前景分离,已分离,3841,,,,亮色笔画
+G04M,10,品牌字标,Overlay,ViTMatte 前景分离,已分离,7442,,,,形态学笔画
+G04M,11,品牌字标,Overlay,ViTMatte 前景分离,已分离,6622,,,,形态学笔画
+G04M,12,品牌字标,Overlay,ViTMatte 前景分离,已分离,8650,,,,形态学笔画
+G04M,13,品牌字标,Overlay,ViTMatte 前景分离,已分离,7125,,,,形态学笔画
+G04M,14,品牌字标,Overlay,ViTMatte 前景分离,已分离,7550,,,,形态学笔画
+G04M,15,品牌字标,Overlay,ViTMatte 前景分离,已分离,8656,,,,形态学笔画
+G04M,16,品牌字标,Overlay,ViTMatte 前景分离,已分离,7541,,,,形态学笔画
+G04M,17,品牌字标,Overlay,ViTMatte 前景分离,已分离,4664,,,,形态学笔画
+G04M,18,品牌字标,Overlay,ViTMatte 前景分离,已分离,12519,,,,形态学笔画
+G04M,19,品牌字标,Overlay,ViTMatte 前景分离,已分离,10157,,,,形态学笔画
+G04M,20,品牌字标,Overlay,ViTMatte 前景分离,已分离,9916,,,,形态学笔画
+G04M,21,品牌字标,Overlay,ViTMatte 前景分离,已分离,5466,,,,形态学笔画
+G04H,2,品牌字标,Overlay,ViTMatte 前景分离,已分离,3499,,,,形态学笔画
+G04H,3,品牌字标,Overlay,ViTMatte 前景分离,已分离,1292,,,,亮色笔画
+G04H,4,品牌字标,Overlay,ViTMatte 前景分离,已分离,56,,,,BiRefNet 预估
+G04H,5,品牌字标,Overlay,ViTMatte 前景分离,已分离,1510,,,,形态学笔画
+G04H,6,品牌字标,Overlay,ViTMatte 前景分离,已分离,5888,,,,形态学笔画
+G04H,7,品牌字标,Overlay,ViTMatte 前景分离,已分离,4346,,,,形态学笔画
+G04H,8,品牌字标,Overlay,ViTMatte 前景分离,已分离,5613,,,,形态学笔画
+G04H,9,品牌字标,Overlay,ViTMatte 前景分离,已分离,2168,,,,亮色笔画
+G04H,10,品牌字标,Overlay,ViTMatte 前景分离,已分离,5802,,,,亮色笔画
+G04H,11,品牌字标,Overlay,ViTMatte 前景分离,已分离,5457,,,,亮色笔画
+G04H,12,品牌字标,Overlay,ViTMatte 前景分离,已分离,6073,,,,亮色笔画
+G04H,13,品牌字标,Overlay,ViTMatte 前景分离,已分离,5909,,,,亮色笔画
+G04H,14,品牌字标,Overlay,ViTMatte 前景分离,已分离,4003,,,,形态学笔画
+G04H,15,品牌字标,Overlay,ViTMatte 前景分离,已分离,5705,,,,形态学笔画
+G04H,16,品牌字标,Overlay,ViTMatte 前景分离,已分离,5353,,,,亮色笔画
+G04H,17,品牌字标,Overlay,ViTMatte 前景分离,已分离,4933,,,,亮色笔画
+G04H,18,品牌字标,Overlay,ViTMatte 前景分离,已分离,85,,,,BiRefNet 预估
+G04H,19,品牌字标,Overlay,ViTMatte 前景分离,已分离,188,,,,BiRefNet 预估
+G04H,20,品牌字标,Overlay,ViTMatte 前景分离,已分离,5610,,,,亮色笔画
+G04H,21,品牌字标,Overlay,ViTMatte 前景分离,已分离,1124,,,,亮色笔画
+G04H,22,品牌字标,Overlay,ViTMatte 前景分离,已分离,5316,,,,形态学笔画
+G04H,23,品牌字标,Overlay,ViTMatte 前景分离,已分离,6097,,,,亮色笔画
+G04H,24,品牌字标,Overlay,ViTMatte 前景分离,已分离,6395,,,,亮色笔画
+G04H,25,品牌字标,Overlay,ViTMatte 前景分离,已分离,6310,,,,亮色笔画
+G04H,26,品牌字标,Overlay,ViTMatte 前景分离,已分离,6030,,,,亮色笔画
+G04H,27,品牌字标,Overlay,ViTMatte 前景分离,已分离,2522,,,,亮色笔画
+G04H,28,品牌字标,Overlay,ViTMatte 前景分离,已分离,1739,,,,亮色笔画
+G04H,29,品牌字标,Overlay,ViTMatte 前景分离,已分离,3474,,,,形态学笔画
+G04H,30,品牌字标,Overlay,ViTMatte 前景分离,已分离,4229,,,,亮色笔画
+G04H,31,品牌字标,Overlay,ViTMatte 前景分离,已分离,2962,,,,亮色笔画
+G04H,32,品牌字标,Overlay,ViTMatte 前景分离,已分离,4198,,,,亮色笔画
+G04H,33,品牌字标,Overlay,ViTMatte 前景分离,已分离,6140,,,,亮色笔画
+G04H,34,品牌字标,Overlay,ViTMatte 前景分离,已分离,4150,,,,形态学笔画
+G04H,35,品牌字标,Overlay,ViTMatte 前景分离,已分离,4721,,,,形态学笔画
+G04H,36,品牌字标,Overlay,ViTMatte 前景分离,已分离,3066,,,,形态学笔画
+G04H,37,品牌字标,Overlay,ViTMatte 前景分离,已分离,4006,,,,亮色笔画
+G04H,38,品牌字标,Overlay,ViTMatte 前景分离,已分离,5323,,,,亮色笔画
+G04H,39,品牌字标,Overlay,ViTMatte 前景分离,已分离,1520,,,,形态学笔画
+G04H,40,品牌字标,Overlay,ViTMatte 前景分离,已分离,4378,,,,亮色笔画
+G04H,41,品牌字标,Overlay,ViTMatte 前景分离,已分离,3770,,,,形态学笔画
+G04H,42,品牌字标,Overlay,ViTMatte 前景分离,已分离,3492,,,,形态学笔画
+G04H,43,品牌字标,Overlay,ViTMatte 前景分离,已分离,3355,,,,形态学笔画
+G05L,2,普通文字,Overlay,OCR 与字体匹配,已重排,26449,FIEL,0.9668,Arial Bold,
+G05M,2,普通文字,Overlay,OCR 与字体匹配,已重排,26449,FIEL,0.9668,Arial Bold,
+G05M,3,普通文字,Overlay,OCR 与字体匹配,已重排,21835,PL,0.9924,HarmonyOS Sans Condensed Black,
+G05H,4,图形标识,Overlay,ViTMatte 前景分离,已分离,4069,,,,BiRefNet 预估
+G05H,5,艺术文字,Overlay,ViTMatte 前景分离,已分离,5724,,,,亮色笔画
+G05H,2,普通文字,Overlay,OCR 与字体匹配,已重排,26449,FIEL,0.9668,Arial Bold,
+G05H,3,普通文字,Overlay,OCR 与字体匹配,已重排,21835,PL,0.9889,HarmonyOS Sans Condensed Black,
+G06L,2,图形标识,Overlay,ViTMatte 前景分离,已分离,4087,,,,BiRefNet 预估
+G06L,3,普通文字,Overlay,OCR 与字体匹配,已重排,4071,© STUDIO,0.98,Microsoft YaHei Regular,
+G06M,2,图形标识,Overlay,ViTMatte 前景分离,已分离,4129,,,,BiRefNet 预估
+G06M,4,艺术文字,Overlay,ViTMatte 前景分离,已分离,12629,,,,形态学笔画
+G06M,3,普通文字,Overlay,OCR 与字体匹配,已重排,4071,© STUDIO,0.9771,Microsoft YaHei Regular,
+G06M,5,普通文字,Overlay,OCR 与字体匹配,已重排,1635,2026.06,0.9997,Microsoft YaHei Regular,
+G06H,2,图形标识,Overlay,ViTMatte 前景分离,已分离,4145,,,,BiRefNet 预估
+G06H,6,图形标识,Overlay,ViTMatte 前景分离,已分离,48208,,,,BiRefNet 预估
+G06H,4,艺术文字,Overlay,ViTMatte 前景分离,已分离,1464,,,,BiRefNet 预估
+G06H,3,普通文字,Overlay,OCR 与字体匹配,待核对,3740,©STUDIO,0.9649,Microsoft YaHei Regular,
+G06H,5,普通文字,Overlay,OCR 与字体匹配,已重排,1635,2026.06,0.9995,Microsoft YaHei Regular,
+H04H,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,9898,,,,亮色笔画
+H06L,2,普通文字,Overlay,OCR 与字体匹配,已重排,10186,2026.06.18,0.9977,Impact Regular,
+H06M,2,艺术文字,Overlay,ViTMatte 前景分离,已分离,4796,,,,亮色笔画
+H06H,2,图形标识,Overlay,ViTMatte 前景分离,已分离,971,,,,BiRefNet 预估
+H06H,3,品牌字标,Overlay,ViTMatte 前景分离,已分离,579,,,,形态学笔画
+H06H,4,普通文字,Overlay,OCR 与字体匹配,空蒙版,0,,0.0,,

@@ -1,0 +1,35 @@
+{
+  "file": "0.jpg",
+  "size": [
+    1440,
+    1920
+  ],
+  "sha": "35081e0f85d44eb1d86485f15003e67b7d17f4a7044f7cb1c8324f0d678a2052",
+  "geom": {
+    "photo": [
+      0,
+      0,
+      1440,
+      1920
+    ],
+    "fields": [],
+    "has_layer": false,
+    "edit": null
+  },
+  "visual": {
+    "photo": [
+      0,
+      0,
+      1440,
+      1920
+    ],
+    "fields": [],
+    "has_layer": false,
+    "edit": null
+  },
+  "candidates": [],
+  "match": null,
+  "geoedit": null,
+  "hybrid": "vis",
+  "aspect": null
+}

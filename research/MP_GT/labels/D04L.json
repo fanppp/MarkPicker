@@ -1,0 +1,43 @@
+{
+  "id": "D04L",
+  "scene": "中文签名",
+  "difficulty": "低",
+  "case": "姓名",
+  "source_type": "合成示意",
+  "sources": [
+    "baboon.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T06",
+      "name": "艺术文字",
+      "bbox_xyxy": [
+        401,
+        620,
+        675,
+        757
+      ],
+      "relation": "Overlay",
+      "detail": "江南",
+      "route": "精细抠图保留笔画"
+    }
+  ]
+}

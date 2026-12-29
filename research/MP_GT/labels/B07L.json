@@ -1,0 +1,43 @@
+{
+  "id": "B07L",
+  "scene": "时间地点",
+  "difficulty": "低",
+  "case": "单一日期时间",
+  "source_type": "原成片人工框",
+  "sources": [
+    "local1.jpg"
+  ],
+  "note": "",
+  "width": 1500,
+  "height": 2000,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1500,
+        2000
+      ],
+      "relation": "Window",
+      "detail": "",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        60,
+        1890,
+        635,
+        1945
+      ],
+      "relation": "Overlay",
+      "detail": "",
+      "route": "OCR与内置字体近似匹配"
+    }
+  ]
+}

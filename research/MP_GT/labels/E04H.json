@@ -1,0 +1,155 @@
+{
+  "id": "E04H",
+  "scene": "几何图形",
+  "difficulty": "高",
+  "case": "多重透明几何",
+  "source_type": "合成示意",
+  "sources": [
+    "butterfly.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        221,
+        265,
+        592,
+        636
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 3,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        254,
+        249,
+        657,
+        652
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 4,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        287,
+        233,
+        722,
+        668
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 5,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        320,
+        217,
+        787,
+        684
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 6,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        353,
+        201,
+        852,
+        700
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 7,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        386,
+        185,
+        917,
+        716
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 8,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        419,
+        169,
+        982,
+        732
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 9,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        452,
+        153,
+        1047,
+        748
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    },
+    {
+      "id": 10,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        70,
+        450,
+        1011,
+        454
+      ],
+      "relation": "Overlay",
+      "detail": "矩形",
+      "route": "轮廓拟合"
+    }
+  ]
+}

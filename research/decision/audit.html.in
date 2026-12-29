@@ -1,0 +1,21 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><title>整图复刻评级复核</title><style>
+body{font:16px/1.65 "Microsoft YaHei",sans-serif;background:#f4f6f8;color:#202e3c;margin:24px auto;max-width:1380px;padding:0 20px}section{background:white;padding:16px 22px;border-radius:10px;margin:12px 0}h1,h2,p{margin:6px 0}b{color:#b01824}button,select,input{font:inherit;background:white;color:inherit;border:1px solid #acb9c3;padding:5px 10px;border-radius:6px;margin:4px}button,select{cursor:pointer}table{border-collapse:collapse;width:100%}td,th{text-align:left;border-bottom:1px solid #ddd;padding:6px}main{display:grid;grid-template-columns:1fr 1fr;gap:10px}img{width:100%;height:48vh;object-fit:contain;background:#eef1f4}small{color:#556678}#why{width:52%}</style>
+<h1>水印复刻 · 逐图评级复核</h1>
+<p>原始 AI 初评为 57 张高保真、33 张基本可用、29 张部分还原、29 张失败。分母为 148 张已知区域的带水印成片。以下是建议复核规则，原始初评没有逐项执行这些门槛。</p>
+<section><table><tr><th>等级</th><th>建议判定规则（先检查失败与部分还原，再区分前两档）</th><th>计入可用</th></tr>
+<tr><td>高保真复刻</td><td>文字、符号、图案、层级完整，位置、比例和字形无明显差异，放大后无需修正。</td><td>是</td></tr>
+<tr><td>基本可用</td><td>核心信息无误，只有轻微字重、字距、位置或边缘差异，至多一次现有控件调整即可使用。</td><td>是</td></tr>
+<tr><td>部分还原</td><td>主体仍可辨，但有错漏字、关键符号丢失、排列变形或需要局部修补和重排。</td><td>否</td></tr>
+<tr><td>复刻失败</td><td>主体标识、签名或结构缺失，或带入大面积原照片，必须重新制作。</td><td>否</td></tr></table>
+<small>先看两张整图，再点击原图按原尺寸复核。核对固定文字、数字、单位和标点。未测编辑成本或无法判断时标为待核实，不强行判定。仅评视觉复刻，不评价换图后动态字段更新。照片窗口内正常更换的画面不算偏差。</small></section>
+<section><select id=filter><option>全部</option><option>建议重点复核</option><option>高保真复刻</option><option>基本可用</option><option>部分还原</option><option>复刻失败</option><option>含图内处理</option><option>仅画框复用</option><option>原成片人工框</option></select><button onclick="nav(-1)">上一张</button><select id=pick></select><button onclick="nav(1)">下一张</button><label><input type=checkbox id=blind>隐藏初评与提示</label>
+<h2 id=head></h2><main><div>参考成片<a target=_blank id=a><img id=im1></a></div><div>复刻结果<a target=_blank id=b><img id=im2></a></div></main>
+<div id=detail></div><p>独立复评<select id=g><option>未评</option><option>高保真复刻</option><option>基本可用</option><option>部分还原</option><option>复刻失败</option><option>待核实</option></select><input id=why placeholder="记录位置、缺陷和修正动作"></p><span id=cnt></span><button id=exp>导出复评 CSV</button><small>仅在本页暂存，刷新前请导出。原始记录保持不变。</small></section>
+<script>
+const all=ALLDATA,$=id=>document.getElementById(id);let items=[],answers={},current;
+function update(){let f=$('filter').value;items=all.filter(r=>f==='全部'||(f==='建议重点复核'&&r.提示)||[r.整图初评,r.分支,r.来源].includes(f));$('pick').replaceChildren(...items.map((r,i)=>new Option((i+1)+' / '+items.length+'　'+r.场景+' · '+r.具体设计,i)));show()}
+function nav(d){$('pick').selectedIndex=($('pick').selectedIndex+d+items.length)%items.length;show()}
+function show(){let r=items[$('pick').selectedIndex];current=r.追溯编号;$('head').textContent=[r.场景组,r.具体设计,r.复杂度+'复杂度',r.来源,r.分支].join('　');$('a').href=$('im1').src='MP_GT/images/'+current+'.jpg';$('b').href=$('im2').src='MP_GT/'+r.结果;$('detail').hidden=$('blind').checked;$('detail').innerHTML='<p>原始初评　<b>'+r.整图初评+'</b>　'+r.观察依据+'</p><b>'+r.提示+'</b>';for(let [a,b] of r.文字){let p=document.createElement('p');p.textContent='合成原文　'+a+'　　 OCR　'+b;$('detail').append(p)}let [g,m]=answers[current]||['未评',''];$('g').value=g;$('why').value=m;count()}
+function count(){let ar=Object.values(answers).filter(([v])=>v!='未评'&&v!='待核实');$('cnt').textContent='已定级 '+ar.length+' / 148　其中前两档 '+ar.filter(([v])=>['高保真复刻','基本可用'].includes(v)).length+' 张　'}
+$('g').onchange=$('why').oninput=()=>{answers[current]=[$('g').value,$('why').value];count()};$('blind').onchange=show;$('filter').onchange=update;$('pick').onchange=show;
+$('exp').onclick=()=>{let lines=[['场景','设计','编号','原始初评','原始依据','复核提示','复评','原因'],...all.map(r=>[r.场景,r.具体设计,r.追溯编号,r.整图初评,r.观察依据,r.提示,...(answers[r.追溯编号]||['未评',''])])];let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+lines.map(line=>line.map(v=>'"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv'}));a.download='整图复评.csv';a.click()};update()</script></html>

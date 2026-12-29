@@ -1,0 +1,99 @@
+{
+  "id": "B01L",
+  "scene": "华为XMAGE",
+  "difficulty": "低",
+  "case": "白色底栏",
+  "source_type": "原成片人工框",
+  "sources": [
+    "local3.jpg"
+  ],
+  "note": "",
+  "width": 1384,
+  "height": 2000,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1384,
+        1843
+      ],
+      "relation": "Window",
+      "detail": "",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        1843,
+        1384,
+        2000
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 3,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        55,
+        1894,
+        258,
+        1949
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "整块保留，需要编辑时再做匹配字标资源或分离"
+    },
+    {
+      "id": 4,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        263,
+        1894,
+        595,
+        1949
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "整块保留，需要编辑时再做OCR与内置字体近似匹配"
+    },
+    {
+      "id": 5,
+      "category": "T04",
+      "name": "品牌字标",
+      "bbox_xyxy": [
+        1204,
+        1871,
+        1324,
+        1903
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "整块保留，需要编辑时再做匹配字标资源或分离"
+    },
+    {
+      "id": 6,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        1024,
+        1908,
+        1329,
+        1972
+      ],
+      "relation": "Frame",
+      "detail": "",
+      "route": "整块保留，需要编辑时再做OCR与内置字体近似匹配"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "size": [
+    3312,
+    4828
+  ],
+  "photo_window": [
+    121,
+    121,
+    3191,
+    4217
+  ],
+  "edge_scores": [
+    0.9271070615034168,
+    0.846875,
+    0.929384965831435,
+    0.8453125
+  ],
+  "fields_1920": [
+    {
+      "box": [
+        347,
+        1757,
+        624,
+        38
+      ],
+      "text": "HUAWEI Mate80 Pro Max |XMAGE",
+      "ocr_confidence": 0.9228694428290639,
+      "location": "frame",
+      "color": [
+        5,
+        5,
+        5
+      ],
+      "replacement": "HUAWEI Mate91 Pro Max |XMAGE"
+    },
+    {
+      "box": [
+        423,
+        1811,
+        471,
+        25
+      ],
+      "text": "24mm F1.4 1/50s ISO125 | 2026/12/25 09:44",
+      "ocr_confidence": 0.9324235930675413,
+      "location": "frame",
+      "color": [
+        151,
+        151,
+        151
+      ],
+      "replacement": "35mm F2.5 2/61s ISO236 | 3137/23/36 10:55"
+    }
+  ],
+  "working_size": [
+    1317,
+    1920
+  ],
+  "asset": "v5-layer.png",
+  "edits": 2
+}

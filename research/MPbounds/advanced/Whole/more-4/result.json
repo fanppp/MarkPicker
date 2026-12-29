@@ -1,0 +1,158 @@
+{
+  "file": "more/4.jpg",
+  "size": [
+    1440,
+    1075
+  ],
+  "sha": "a0415a2fbb204e6292e86704a3424ab2c32cfa1189373cc801aadae0f2e26532",
+  "geom": {
+    "photo": [
+      0,
+      0,
+      1440,
+      961
+    ],
+    "fields": [],
+    "has_layer": true,
+    "edit": null
+  },
+  "visual": {
+    "photo": [
+      0,
+      0,
+      1440,
+      1075
+    ],
+    "fields": [
+      {
+        "box": [
+          682,
+          905,
+          759,
+          931
+        ],
+        "text": "极影相机",
+        "score": 0.9992603361606598
+      },
+      {
+        "box": [
+          53,
+          1003,
+          205,
+          1031
+        ],
+        "text": "iPhone 17 Pro",
+        "score": 0.9259999623665442
+      },
+      {
+        "box": [
+          1184,
+          1005,
+          1386,
+          1026
+        ],
+        "text": "1770 x 1180 JPG 1.8 MB",
+        "score": 0.8927621990442276
+      }
+    ],
+    "has_layer": true,
+    "edit": {
+      "box": [
+        53,
+        1003,
+        205,
+        1031
+      ],
+      "text": "iPhone 17 Pro",
+      "score": 0.9259999623665442
+    }
+  },
+  "candidates": [
+    [
+      0.28991,
+      "more-3"
+    ],
+    [
+      0.86187,
+      "more-0"
+    ],
+    [
+      1.18841,
+      "more-2"
+    ],
+    [
+      1.39336,
+      "3"
+    ],
+    [
+      1.7584,
+      "more-1"
+    ],
+    [
+      1.96208,
+      "5"
+    ],
+    [
+      2.05729,
+      "4"
+    ]
+  ],
+  "match": {
+    "source": "more-3",
+    "distance": 0.28991,
+    "result": {
+      "photo": [
+        0,
+        0,
+        1440,
+        960
+      ],
+      "fields": [],
+      "has_layer": true,
+      "edit": null
+    }
+  },
+  "geoedit": {
+    "box": [
+      53,
+      1003,
+      152,
+      28
+    ],
+    "text": "iPhone 17 Pro",
+    "ocr_confidence": 0.9259999623665442,
+    "location": "frame",
+    "color": [
+      255,
+      197,
+      162
+    ],
+    "replacement": "LUMEN 2026"
+  },
+  "hybrid": "geo",
+  "aspect": {
+    "size": [
+      1440,
+      2514
+    ],
+    "scale_y": 2.497398543184183,
+    "crop_retained": 0.4004
+  },
+  "retedit": {
+    "box": [
+      140,
+      990,
+      83,
+      26
+    ],
+    "text": "17Pro",
+    "ocr_confidence": 0.9967893958091736,
+    "location": "frame",
+    "color": [
+      255,
+      198,
+      162
+    ],
+    "replacement": "LUMEN 2026"
+  }
+}

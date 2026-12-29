@@ -1,0 +1,127 @@
+{
+  "id": "E03L",
+  "scene": "色条拼贴",
+  "difficulty": "低",
+  "case": "等宽色条",
+  "source_type": "合成示意",
+  "sources": [
+    "local0.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T02",
+      "name": "画框与底栏",
+      "bbox_xyxy": [
+        0,
+        718,
+        1080,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "排除窗口",
+      "route": "保留原框并排除窗口"
+    },
+    {
+      "id": 2,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        718
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 3,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        0,
+        718,
+        180,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "色块",
+      "route": "整块保留，需要编辑时再做色值与布局采样"
+    },
+    {
+      "id": 4,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        180,
+        718,
+        360,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "色块",
+      "route": "整块保留，需要编辑时再做色值与布局采样"
+    },
+    {
+      "id": 5,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        360,
+        718,
+        540,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "色块",
+      "route": "整块保留，需要编辑时再做色值与布局采样"
+    },
+    {
+      "id": 6,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        540,
+        718,
+        720,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "色块",
+      "route": "整块保留，需要编辑时再做色值与布局采样"
+    },
+    {
+      "id": 7,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        720,
+        718,
+        900,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "色块",
+      "route": "整块保留，需要编辑时再做色值与布局采样"
+    },
+    {
+      "id": 8,
+      "category": "T08",
+      "name": "色彩组件",
+      "bbox_xyxy": [
+        900,
+        718,
+        1080,
+        900
+      ],
+      "relation": "Frame",
+      "detail": "色块",
+      "route": "整块保留，需要编辑时再做色值与布局采样"
+    }
+  ]
+}

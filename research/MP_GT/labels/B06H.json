@@ -1,0 +1,85 @@
+{
+  "id": "B06H",
+  "scene": "摄影参数",
+  "difficulty": "高",
+  "case": "分区混合字号",
+  "source_type": "合成示意",
+  "sources": [
+    "baboon.jpg"
+  ],
+  "note": "",
+  "width": 1080,
+  "height": 900,
+  "regions": [
+    {
+      "id": 1,
+      "category": "T01",
+      "name": "照片窗口",
+      "bbox_xyxy": [
+        0,
+        0,
+        1080,
+        900
+      ],
+      "relation": "Window",
+      "detail": "窗口 角度0° 矩形",
+      "route": "窗口定位与换图"
+    },
+    {
+      "id": 2,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        133,
+        770,
+        671,
+        803
+      ],
+      "relation": "Overlay",
+      "detail": "35mm   F2.8    1/125s   ISO 100",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 3,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        169,
+        835,
+        464,
+        855
+      ],
+      "relation": "Overlay",
+      "detail": "2026.06.18   THURSDAY",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 4,
+      "category": "T03",
+      "name": "普通文字",
+      "bbox_xyxy": [
+        741,
+        80,
+        879,
+        103
+      ],
+      "relation": "Overlay",
+      "detail": "RAW   4:3",
+      "route": "OCR与内置字体近似匹配"
+    },
+    {
+      "id": 5,
+      "category": "T07",
+      "name": "几何图形",
+      "bbox_xyxy": [
+        971,
+        67,
+        1020,
+        116
+      ],
+      "relation": "Overlay",
+      "detail": "圆环",
+      "route": "轮廓拟合"
+    }
+  ]
+}

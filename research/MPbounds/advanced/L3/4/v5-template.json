@@ -1,0 +1,207 @@
+{
+  "size": [
+    3312,
+    5168
+  ],
+  "photo_window": [
+    121,
+    460,
+    3191,
+    4557
+  ],
+  "edge_scores": [
+    0.926829268292683,
+    0.790625,
+    0.9292682926829269,
+    0.7875
+  ],
+  "fields_1920": [
+    {
+      "box": [
+        250,
+        62,
+        730,
+        45
+      ],
+      "text": "HUAWEI Mate80 Pro Max |XMAGE",
+      "ocr_confidence": 0.9092326600636754,
+      "location": "frame",
+      "color": [
+        5,
+        5,
+        5
+      ],
+      "replacement": "HUAWEI Mate91 Pro Max |XMAGE"
+    },
+    {
+      "box": [
+        559,
+        1749,
+        111,
+        48
+      ],
+      "text": "原色",
+      "ocr_confidence": 0.9996522963047028,
+      "location": "frame",
+      "color": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "box": [
+        367,
+        1808,
+        45,
+        28
+      ],
+      "text": "125",
+      "ocr_confidence": 0.9998753468195597,
+      "location": "frame",
+      "color": [
+        130,
+        130,
+        130
+      ],
+      "replacement": "236"
+    },
+    {
+      "box": [
+        518,
+        1808,
+        39,
+        29
+      ],
+      "text": "1.4",
+      "ocr_confidence": 0.999828040599823,
+      "location": "frame",
+      "color": [
+        133,
+        133,
+        133
+      ],
+      "replacement": "2.5"
+    },
+    {
+      "box": [
+        667,
+        1808,
+        36,
+        30
+      ],
+      "text": "24",
+      "ocr_confidence": 0.9998801052570343,
+      "location": "frame",
+      "color": [
+        133,
+        133,
+        133
+      ],
+      "replacement": "35"
+    },
+    {
+      "box": [
+        813,
+        1807,
+        52,
+        30
+      ],
+      "text": "1/50",
+      "ocr_confidence": 0.999756470322609,
+      "location": "frame",
+      "color": [
+        130,
+        130,
+        130
+      ],
+      "replacement": "2/61"
+    },
+    {
+      "box": [
+        752,
+        1823,
+        18,
+        25
+      ],
+      "text": "|",
+      "ocr_confidence": 0.9586344957351685,
+      "location": "frame",
+      "color": [
+        141,
+        141,
+        141
+      ]
+    },
+    {
+      "box": [
+        366,
+        1831,
+        45,
+        33
+      ],
+      "text": "ISO",
+      "ocr_confidence": 0.9951344529787699,
+      "location": "frame",
+      "color": [
+        130,
+        130,
+        130
+      ]
+    },
+    {
+      "box": [
+        526,
+        1834,
+        22,
+        26
+      ],
+      "text": "F",
+      "ocr_confidence": 0.9963566064834595,
+      "location": "frame",
+      "color": [
+        128,
+        128,
+        128
+      ]
+    },
+    {
+      "box": [
+        664,
+        1837,
+        42,
+        24
+      ],
+      "text": "mm",
+      "ocr_confidence": 0.9991593658924103,
+      "location": "frame",
+      "color": [
+        125,
+        125,
+        125
+      ]
+    },
+    {
+      "box": [
+        829,
+        1839,
+        19,
+        21
+      ],
+      "text": "s",
+      "ocr_confidence": 0.6903263330459595,
+      "location": "frame",
+      "color": [
+        129,
+        129,
+        129
+      ]
+    }
+  ],
+  "working_size": [
+    1230,
+    1920
+  ],
+  "asset": "v5-layer.png",
+  "edits": 5
+}
